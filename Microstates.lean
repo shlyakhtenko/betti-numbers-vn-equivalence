@@ -889,6 +889,7 @@ import Microstates.RotationSeries
 import Microstates.RotationStable
 import Microstates.RotationTests
 import Microstates.RoundSpectrum
+import Microstates.RouteValue
 import Microstates.RowApproximation
 import Microstates.RowClosure
 import Microstates.RowDensity
@@ -914,6 +915,7 @@ import Microstates.SemicirclePhase
 import Microstates.SemicircularPacking
 import Microstates.SemifiniteLoss
 import Microstates.Separation
+import Microstates.ShapeChoice
 import Microstates.ShiftPast
 import Microstates.ShiftProduct
 import Microstates.ShiftRange
@@ -1095,6 +1097,9 @@ import Microstates.Transvection
 import Microstates.TreeAverage
 import Microstates.TreeConstraints
 import Microstates.TreeDivergence
+import Microstates.TreeLabels
+import Microstates.TreePotential
+import Microstates.TreeRoute
 import Microstates.TreeSlope
 import Microstates.TreeWalk
 import Microstates.Treeability

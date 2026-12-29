@@ -2,7 +2,7 @@
 
 Lean formalization of Dima Shlyakhtenko’s *Vanishing of the first L²-Betti number and W∗-equivalence*.
 
-- [LyX manuscript](paper/Microstates.lyx) and [LaTeX export](paper/Microstates.tex) from 28 December 2026.
+- [LyX manuscript](paper/Microstates.lyx), [LaTeX export](paper/Microstates.tex) and [PDF](paper/Microstates.pdf) from 28 December 2026.
 - [Proof dashboard](index.html). Download this standalone file and open it in a browser. Each row contains the source passage, the precise Lean types, proof code, dependencies, and open work.
 - [Read the strategy](PLAN.md). All five sections are active. Theorem B is restated as Theorem 5.1.
 - [Inspect the target map](targets.json) and [the public declaration audit](proofs.json).

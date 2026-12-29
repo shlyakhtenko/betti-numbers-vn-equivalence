@@ -10,7 +10,7 @@ def bundle():
     files={ROOT/f for f in ['.gitattributes','.gitignore','README.md','PLAN.md','Makefile','lakefile.toml',
             'lake-manifest.json','lean-toolchain','proofs.json','targets.json','reuse.json',
             'Microstates.lean','site/template.html','site/checkpoint.txt','.githooks/pre-commit','index.html',
-            'paper/Microstates.lyx','paper/Microstates.tex','paper/references.json']}
+            'paper/Microstates.lyx','paper/Microstates.tex','paper/Microstates.pdf','paper/references.json']}
     for d in ['Microstates','FreeComplements','Complementation','CStarAbsorption']:
         files.update((ROOT/d).rglob('*.lean'))
     for glob in ['*.py','*.js']:

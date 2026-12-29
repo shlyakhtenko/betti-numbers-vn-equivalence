@@ -85,19 +85,19 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere}
 <defs><g id="arm" stroke="currentColor" stroke-width="1.45"><path d="M0 0H53M53 0L84 -31M53 0H97M53 0L84 31M84 -31H106M84 -31V-54M84 -31L100 -47M97 0H122M97 0L113 -16M97 0L113 16M84 31V54M84 31H106M84 31L100 47"/>
 <g fill="currentColor"><circle cx="53" r="4"/><circle cx="84" cy="-31" r="3"/><circle cx="84" cy="31" r="3"/><circle cx="97" r="3"/><circle cx="122" r="2"/></g></g></defs>
 <g transform="translate(145 92) scale(.95 .70) rotate(45)"><use href="#arm" color="#80e4bb"/><use href="#arm" color="#6797a0" transform="rotate(90)"/><use href="#arm" color="#80e4bb" transform="rotate(180)"/><use href="#arm" color="#6797a0" transform="rotate(270)"/></g><circle cx="145" cy="92" r="4" fill="white"/></svg></div>
-<div class="counts"><span><b>4410</b> active proofs</span><span><b>1168</b> Lean files with active proofs</span><span><b>31 / 32</b> active targets checked</span><span><b>1</b> partial</span>
+<div class="counts"><span><b>4421</b> active proofs</span><span><b>1173</b> Lean files with active proofs</span><span><b>31 / 32</b> active targets checked</span><span><b>1</b> partial</span>
 <a href="#rC">Theorem C ↘</a></div></div></header>
 <div class="wrap"><div class="layout">
 <aside><h3>Contents</h3><nav aria-label="Sections"><a href="#s1"><span>1</span>Main results and notation</a><a href="#s2"><span>2</span>Cocycles and the universal inequality</a><a href="#s3"><span>3</span>Free stochastic integration</a><a href="#s4"><span>4</span>The microstates dimension estimate</a><a href="#s5"><span>5</span>Proof of Theorem B</a></nav>
 <div class="audit"><h3>Verification</h3>
-<p class="fine">Last verified<br>28 Dec 2026 · 17:32 UTC-0800</p>
-<p class="fine">Git checkpoint<br>29 Dec 2026 · 01:33:10 UTC</p>
+<p class="fine">Last verified<br>28 Dec 2026 · 17:39 UTC-0800</p>
+<p class="fine">Git checkpoint<br>29 Dec 2026 · 01:39:29 UTC</p>
 <p><b>Lean 4.30.0</b> · Build passed<br>Mathlib <code>c5ea00351c</code></p>
-<p>The axiom audit covers all 8097 public theorems in the active build, including 3687 reused theorems from 559 files. All 560 upstream source files are stored in Git and checked against their recorded hashes. The header counts proofs from Sections 1–5 and the distinct Lean files containing them. Open a row to inspect its assumptions, Lean source and dependencies.</p>
+<p>The axiom audit covers all 8108 public theorems in the active build, including 3687 reused theorems from 559 files. All 560 upstream source files are stored in Git and checked against their recorded hashes. The header counts proofs from Sections 1–5 and the distinct Lean files containing them. Open a row to inspect its assumptions, Lean source and dependencies.</p>
 <p><b>Reading the totals</b></p><p>The header counts public theorems and active manuscript targets separately. A partial target has checked steps and open obligations. Theorem C and Theorem 4.2 count once. See <a href="#r2.4">Lemma 2.4</a> for the vector form of the universal inequality.</p>
 <p><a href="#rB">Theorem B</a> is restated as Theorem 5.1. Its two examples use the same stages with different connecting maps.</p>
-<p><b>Next step</b></p><p><a href="#rB">Theorem B · Theorem 5.1</a> · Construct the path shapes and potentials from an invariant random spanning tree. Then use sparse marks to obtain almost invariant root distributions and hence an invariant mean.</p>
-<p class="fine">Lean source fingerprint<br><code>dc4b2b6bf807e407</code></p></div>
+<p><b>Next step</b></p><p><a href="#rB">Theorem B · Theorem 5.1</a> · Apply the outgoing bound to a forest directed toward sparse marks. Bound the probability of a discarded edge and obtain an invariant mean from root distributions.</p>
+<p class="fine">Lean source fingerprint<br><code>1e906451d3a6f8f7</code></p></div>
 </aside>
 <main>
 <div class="tools"><input type="search" id="query" placeholder="Search by number, topic or Lean name" aria-label="Search statements">
@@ -118,7 +118,7 @@ In fact, for every infinite finitely presented sofic group $G$,
 \[
 \beta_{1}^{(2)}(G)=0\quad\Longleftrightarrow\quad L(G)\text{ is strongly \ensuremath{1}-bounded}.
 \]
-\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 169–186</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:invariance}]
+\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 171–188</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:invariance}]
 Let $G$ be an infinite finitely presented sofic group. If $\beta_{1}^{(2)}(G)=0$,
 then $L(G)$ is strongly $1$-bounded by \cite[Theorem~3.2]{Sh} (see
 also \cite{HJK}). Conversely, if $L(G)$ is strongly $1$-bounded,
@@ -9690,12 +9690,14 @@ def coord (c u : Mat N) := field (star c * u)</pre></details><h3 style="margin-t
 <details class="entry" id="rC" data-state="checked">
 <summary><span class="head"><span class="ref">Theorem C · Theorem 4.2</span><span class="badge checked">Checked</span>
 <span class="page">pp. 2, 15</span></span><span class="title">The microstates dimension formula</span>
-<span class="claim">For an infinite finitely presented group G whose group von Neumann algebra embeds trace preservingly into an ultrapower of the hyperfinite II₁ factor, take X to be the real and imaginary parts of a finite symmetric generating set.</span><span class="formula">δ₀(X) = δ₀(ℂG) = 1 + β₁⁽²⁾(G)</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r2.8">Corollary 2.8</a><a class="dep" href="#r3.4">Lemma 3.4</a><a class="dep" href="#r4.1">Proposition 4.1</a><a class="dep" href="#rbetti">Betti number · identification</a></div><h3>Proved in Lean</h3><p>TheoremC.of_embedding proves δ₀(X) = 1 + β₁⁽²⁾(G) for an infinite finitely presented group and any finite symmetric generating tuple, in Jung’s packing convention. The embedding is specified by a trace-preserving map to a quotient of bounded sequences over an L²-dense matrix tower, with the trace given by the filter limit. TheoremC.equality needs only microstate approximability and TheoremC.sofic supplies it from soficity. TransferRelators.finite changes presentations. FlowLower.lower uses the concrete deformation and filtration equality directly, without the general free-product identification of Theorem 3.1. EntropyComparison.comparison proves the integrated bound via Gaussian translation and polynomial prediction. The Fox rank computation supplies the upper coefficient without the determinant conjecture. GroupAlgebraValue.singleton proves that all admissible finite symmetric group generating tuples give the same value. This establishes the group algebra notation in this setting without invoking general invariance under algebraic changes of variables.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 154–167</summary><pre class="tex">unitary. Put
+<span class="claim">For an infinite finitely presented group G whose group von Neumann algebra embeds trace preservingly into an ultrapower of the hyperfinite II₁ factor, take X to be the real and imaginary parts of a finite symmetric generating set.</span><span class="formula">δ₀(X) = δ₀(ℂG) = 1 + β₁⁽²⁾(G)</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r2.8">Corollary 2.8</a><a class="dep" href="#r3.4">Lemma 3.4</a><a class="dep" href="#r4.1">Proposition 4.1</a><a class="dep" href="#rbetti">Betti number · identification</a></div><h3>Proved in Lean</h3><p>TheoremC.of_embedding proves δ₀(X) = 1 + β₁⁽²⁾(G) for an infinite finitely presented group and any finite symmetric generating tuple, in Jung’s packing convention. The embedding is specified by a trace-preserving map to a quotient of bounded sequences over an L²-dense matrix tower, with the trace given by the filter limit. TheoremC.equality needs only microstate approximability and TheoremC.sofic supplies it from soficity. TransferRelators.finite changes presentations. FlowLower.lower uses the concrete deformation and filtration equality directly, without the general free-product identification of Theorem 3.1. EntropyComparison.comparison proves the integrated bound via Gaussian translation and polynomial prediction. The Fox rank computation supplies the upper coefficient without the determinant conjecture. GroupAlgebraValue.singleton proves that all admissible finite symmetric group generating tuples give the same value. This establishes the group algebra notation in this setting without invoking general invariance under algebraic changes of variables.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 154–169</summary><pre class="tex">unitary. Put
 \[
 U=(g)_{g\in F},\qquad X=(\operatorname{Re}U,\operatorname{Im}U).
 \]
-Recall that $\delta_{0}(X)$ depends only on the unital $*$-algebra
-generated by $X$ \cite{Voi}, which in our case is $\mathbb{C}G$.
+Recall that Voiculescu&#x27;s free entropy dimension $\delta_{0}(X)$ \cite{VoiII,VoiIII}
+depends only on the unital $*$-algebra generated by $X$ \cite{Voi},
+which in our case is $\mathbb{C}G$. We use Jung&#x27;s formulation in
+terms of packing numbers \cite[Corollary~2.4]{Jung}.
 \begin{mainresult}[Theorem~\ref{thm:dimension}]
 \label{thm:main} Let $G$ be an infinite finitely presented group.
 Assume that $L(G)$ embeds, trace preservingly, into an ultrapower
@@ -9703,7 +9705,7 @@ of the hyperfinite $\mathrm{II}_{1}$ factor. Then
 \[
 \delta_{0}(X)=\delta_{0}(\mathbb{C}G)=1+\beta_{1}^{(2)}(G).
 \]
-\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1162–1208</summary><pre class="tex">\begin{thm}
+\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1164–1210</summary><pre class="tex">\begin{thm}
 \label{thm:dimension} Let $G$ be an infinite finitely presented
 group. Assume that $L(G)$ embeds, trace preservingly, into an ultrapower
 of the hyperfinite $\mathrm{II}_{1}$ factor. For a finite symmetric
@@ -15149,7 +15151,7 @@ def velocity := parts (Z φ ht u s D) (adjZ φ u s D)</pre></details><h3 style="
 <details class="entry" id="rcoeff" data-state="checked">
 <summary><span class="head"><span class="ref">Notation · §1</span><span class="badge checked">Checked</span>
 <span class="page">pp. 2–3, 6</span></span><span class="title">Group coefficients and their total mass</span>
-<span class="claim">The coefficient τ(xg*) is the g-coordinate of xδₑ. For a finite family of entries, the total squared coefficient mass is the sum of their squared L² norms.</span><span class="formula">∑<sub>h</sub> μ<sub>X</sub>(h) = ∑<sub>g,j</sub> τ(X<sub>g,j</sub>* X<sub>g,j</sub>)</span></summary><div class="more"><h3>Proved in Lean</h3><p>The coefficient formula, Parseval and the total mass identity hold in the concrete matrix representation. The matrix trace is cyclic, monotone and faithful on positive elements. The real-linear coefficient map into ℓ²(G × (F × F)) is injective on the matrix algebra. Commuting with the right regular action is equivalent to membership in L(G).</p><details class="code"><summary>Manuscript · Microstates.tex, lines 216–226</summary><pre class="tex">For a finite set $I$ we write $M_{I}(L(G))$ for the algebra of $|I|\times|I|$
+<span class="claim">The coefficient τ(xg*) is the g-coordinate of xδₑ. For a finite family of entries, the total squared coefficient mass is the sum of their squared L² norms.</span><span class="formula">∑<sub>h</sub> μ<sub>X</sub>(h) = ∑<sub>g,j</sub> τ(X<sub>g,j</sub>* X<sub>g,j</sub>)</span></summary><div class="more"><h3>Proved in Lean</h3><p>The coefficient formula, Parseval and the total mass identity hold in the concrete matrix representation. The matrix trace is cyclic, monotone and faithful on positive elements. The real-linear coefficient map into ℓ²(G × (F × F)) is injective on the matrix algebra. Commuting with the right regular action is equivalent to membership in L(G).</p><details class="code"><summary>Manuscript · Microstates.tex, lines 218–228</summary><pre class="tex">For a finite set $I$ we write $M_{I}(L(G))$ for the algebra of $|I|\times|I|$
 matrices over $L(G)$ indexed by $I$. We use the trace $\operatorname{Tr}_{G}=\operatorname{Tr}_{M_{I}}\otimes\tau$,
 where $\operatorname{Tr}_{M_{I}}$ is the unnormalized trace on $M_{I}(\mathbb{C})$.
 We omit the subscript $M_{I}$ when the index set is clear. Thus $\operatorname{Tr}_{G}(A)=\sum_{i\in I}\tau(A_{i,i})$
@@ -15159,7 +15161,7 @@ We write
 A_{i,j}(g)=\tau(A_{i,j}g^{*}),\qquad\|A\|_{2}^{2}=\operatorname{Tr}_{G}(A^{*}A)=\sum_{i,j,g}|A_{i,j}(g)|^{2}.
 \]
 We call $A$ real if $A_{i,j}(g)\in\mathbb{R}$ for all $i,j\in I$
-and $g\in G$.</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 496–501</summary><pre class="tex">For $X\in L^{2}(M_{F}(L(G)))$ write
+and $g\in G$.</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 498–503</summary><pre class="tex">For $X\in L^{2}(M_{F}(L(G)))$ write
 \[
 X=\sum_{h\in G}X(h)h,\qquad\mu_{X}(h)=\operatorname{Tr}(X(h)^{*}X(h))=\sum_{g,j\in F}|X_{g,j}(h)|^{2},
 \]
@@ -16011,7 +16013,7 @@ def Equivariant (D : HF →L[ℂ] HJ) : Prop :=
 </section><section id="s2"><h2><small>§ 2</small>Cocycles and the universal inequality</h2><details class="entry" id="rfox" data-state="checked">
 <summary><span class="head"><span class="ref">Equations (2.1)–(2.2)</span><span class="badge checked">Checked</span>
 <span class="page">pp. 5–6</span></span><span class="title">Cocycles from the relator kernel</span>
-<span class="claim">A tuple on the generators extends uniquely to a 1-cocycle exactly when the relator rows vanish.</span><span class="formula">Z¹(G, λ) = ker 𝒥</span></summary><div class="more"><h3>Proved in Lean</h3><p>Lean proves the word formula and the linear kernel criterion for every compatible additive action. The kernel of the free presentation must be the normal closure of the relators. The argument includes signed words. The result is specialized to the earlier project’s left regular action on complex ℓ²(G). Each relator gives a continuous row. The kernel is closed and invariant under the diagonal commutant and coefficientwise conjugation.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 440–466</summary><pre class="tex">\label{sec:coc}
+<span class="claim">A tuple on the generators extends uniquely to a 1-cocycle exactly when the relator rows vanish.</span><span class="formula">Z¹(G, λ) = ker 𝒥</span></summary><div class="more"><h3>Proved in Lean</h3><p>Lean proves the word formula and the linear kernel criterion for every compatible additive action. The kernel of the free presentation must be the normal closure of the relators. The argument includes signed words. The result is specialized to the earlier project’s left regular action on complex ℓ²(G). Each relator gives a continuous row. The kernel is closed and invariant under the diagonal commutant and coefficientwise conjugation.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 442–468</summary><pre class="tex">\label{sec:coc}
 
 \subsection{The cocycle space}
 
@@ -16407,8 +16409,8 @@ def space : Submodule ℂ H := LinearMap.ker (jacobian q rels).toLinearMap</pre>
 <details class="entry" id="rcolumns" data-state="checked">
 <summary><span class="head"><span class="ref">Projection and equation (2.4)</span><span class="badge checked">Checked</span>
 <span class="page">p. 6</span></span><span class="title">The real kernel projection and its columns</span>
-<span class="claim">The kernel projection P belongs to the real part of the matrix algebra. Every real 0 ≤ A ≤ P yields real regular cocycles with the prescribed generator values.</span><span class="formula">c<sub>j</sub>(q(i)) = A<sub>i,j</sub> δₑ</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rfox">Equations (2.1)–(2.2)</a></div><h3>Proved in Lean</h3><p>Commutant invariance puts each block of P in L(G). Conjugation invariance gives real entries. The equation PA = A is equivalent to membership of all identity-vector columns in the kernel. Positivity gives this equation, and uniqueness propagates reality to every group element.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 467–468</summary><pre class="tex">Let $P$ be the orthogonal projection onto $Z^{1}(G,\lambda)$. Then
-$P$ is a real element of $M_{F}(L(G))$. Since $G$ is infinite,</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 478–485</summary><pre class="tex">Suppose that $A\in M_{F}(L(G))$ is real. Then $PA=A$ if and only
+<span class="claim">The kernel projection P belongs to the real part of the matrix algebra. Every real 0 ≤ A ≤ P yields real regular cocycles with the prescribed generator values.</span><span class="formula">c<sub>j</sub>(q(i)) = A<sub>i,j</sub> δₑ</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rfox">Equations (2.1)–(2.2)</a></div><h3>Proved in Lean</h3><p>Commutant invariance puts each block of P in L(G). Conjugation invariance gives real entries. The equation PA = A is equivalent to membership of all identity-vector columns in the kernel. Positivity gives this equation, and uniqueness propagates reality to every group element.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 469–470</summary><pre class="tex">Let $P$ be the orthogonal projection onto $Z^{1}(G,\lambda)$. Then
+$P$ is a real element of $M_{F}(L(G))$. Since $G$ is infinite,</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 480–487</summary><pre class="tex">Suppose that $A\in M_{F}(L(G))$ is real. Then $PA=A$ if and only
 if each column of $A$ belongs to $Z^{1}(G,\lambda)$. If $0\leq A\leq P$,
 then $PA=A$, so there are real cocycles $(c_{j})_{j\in F}$ with
 \begin{equation}
@@ -16659,7 +16661,7 @@ noncomputable def diag (T : Op) (x : W) : W := toLp 2 fun i =&gt; T (x i)</pre><
 <details class="entry" id="rdim" data-state="checked">
 <summary><span class="head"><span class="ref">Equation (2.3)</span><span class="badge checked">Checked</span>
 <span class="page">p. 6</span></span><span class="title">The dimension of the regular cocycle space</span>
-<span class="claim">For infinite G the closure of the coboundaries has dimension one. Use the harmonic model of reduced cohomology for a fixed generating tuple q.</span><span class="formula">Tr<sub>G</sub> P = 1 + β₁⁽²⁾(q)</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rfox">Equations (2.1)–(2.2)</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a></div><h3>Proved in Lean</h3><p>The injective coboundary map has an equivariant polar isometry onto the closure of its range. The tracial identity for a column gives this projection trace one. The complement within the regular cocycles is ker 𝒥 ∩ ker ∂*. Its trace defines firstBetti q using all relations. The equality holds for any presentation on this tuple.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 467–476</summary><pre class="tex">Let $P$ be the orthogonal projection onto $Z^{1}(G,\lambda)$. Then
+<span class="claim">For infinite G the closure of the coboundaries has dimension one. Use the harmonic model of reduced cohomology for a fixed generating tuple q.</span><span class="formula">Tr<sub>G</sub> P = 1 + β₁⁽²⁾(q)</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rfox">Equations (2.1)–(2.2)</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a></div><h3>Proved in Lean</h3><p>The injective coboundary map has an equivariant polar isometry onto the closure of its range. The tracial identity for a column gives this projection trace one. The complement within the regular cocycles is ker 𝒥 ∩ ker ∂*. Its trace defines firstBetti q using all relations. The equality holds for any presentation on this tuple.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 469–478</summary><pre class="tex">Let $P$ be the orthogonal projection onto $Z^{1}(G,\lambda)$. Then
 $P$ is a real element of $M_{F}(L(G))$. Since $G$ is infinite,
 the map
 \[
@@ -17101,7 +17103,7 @@ In fact, for every infinite finitely presented sofic group $G$,
 \[
 \beta_{1}^{(2)}(G)=0\quad\Longleftrightarrow\quad L(G)\text{ is strongly \ensuremath{1}-bounded}.
 \]
-\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 467–476</summary><pre class="tex">Let $P$ be the orthogonal projection onto $Z^{1}(G,\lambda)$. Then
+\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 469–478</summary><pre class="tex">Let $P$ be the orthogonal projection onto $Z^{1}(G,\lambda)$. Then
 $P$ is a real element of $M_{F}(L(G))$. Since $G$ is infinite,
 the map
 \[
@@ -17342,7 +17344,7 @@ def changeMap : H₁ →L[ℂ] H₂ :=
 <details class="entry" id="rcompact" data-state="checked">
 <summary><span class="head"><span class="ref">Proposition 2.3 · compactness</span><span class="badge checked">Checked</span>
 <span class="page">p. 9</span></span><span class="title">Weak compactness of the admissible matrices</span>
-<span class="claim">Real matrices in [0,P] with a given upper bound on the trace loss form a weakly compact convex set in coefficient space.</span><span class="formula">0 ≤ X ≤ P     ·     Tr<sub>G</sub>(P − X) ≤ b</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a></div><h3>Proved in Lean</h3><p>Coefficient convergence gives Cauchy convergence on the group basis. The uniform bound gives strong convergence everywhere. The limit is still real, satisfies the order bounds and belongs to the same matrix algebra. The trace converges. Reflexivity and weak closedness yield compactness.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 705–713</summary><pre class="tex">\begin{proof}[Proof of Proposition~\ref{prop:kernel}]
+<span class="claim">Real matrices in [0,P] with a given upper bound on the trace loss form a weakly compact convex set in coefficient space.</span><span class="formula">0 ≤ X ≤ P     ·     Tr<sub>G</sub>(P − X) ≤ b</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a></div><h3>Proved in Lean</h3><p>Coefficient convergence gives Cauchy convergence on the group basis. The uniform bound gives strong convergence everywhere. The limit is still real, satisfies the order bounds and belongs to the same matrix algebra. The trace converges. Reflexivity and weak closedness yield compactness.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 707–715</summary><pre class="tex">\begin{proof}[Proof of Proposition~\ref{prop:kernel}]
 With $Y$ and $r$ as in Lemma~\ref{lem:cuttrace}, put $C=1+\sqrt{2}\,r\sum_{g\in Y}|g|_{F}$.
 Fix $K&gt;0$ and consider the weakly compact convex subset of $L^{2}(M)$
 given by
@@ -17726,7 +17728,7 @@ def basisSet (F G : Type*) [DecidableEq F] : Set (PiLp 2 (fun _ : F ↦ GroupHil
 <details class="entry" id="raverage" data-state="checked">
 <summary><span class="head"><span class="ref">Proposition 2.3 · averaging</span><span class="badge checked">Checked</span>
 <span class="page">p. 9</span></span><span class="title">Passing to full support</span>
-<span class="claim">Given real admissible matrices at all positive tolerances k with trace loss ≤ C/k, obtain support P and the same vector bound at K with trace loss ≤ 2C/K.</span><span class="formula">A = ∑<sub>n≥1</sub> 2⁻ⁿ X<sub>nK/2</sub></span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a></div><h3>Proved in Lean</h3><p>The norm-convergent dyadic series has the common kernel of its summands. Its support dominates every summand, so equality of traces and faithfulness force full support. Jensen’s inequality bounds all displacement tests at once.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 741–752</summary><pre class="tex">Lemma~\ref{lem:separate} now gives an $X_{K}\in\mathcal{C}_{K}$
+<span class="claim">Given real admissible matrices at all positive tolerances k with trace loss ≤ C/k, obtain support P and the same vector bound at K with trace loss ≤ 2C/K.</span><span class="formula">A = ∑<sub>n≥1</sub> 2⁻ⁿ X<sub>nK/2</sub></span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a></div><h3>Proved in Lean</h3><p>The norm-convergent dyadic series has the common kernel of its summands. Its support dominates every summand, so equality of traces and faithfulness force full support. Jensen’s inequality bounds all displacement tests at once.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 743–754</summary><pre class="tex">Lemma~\ref{lem:separate} now gives an $X_{K}\in\mathcal{C}_{K}$
 with $\mathcal{L}_{\mu_{X_{K}}}\leq K\mathcal{L}_{F}$. It remains
 to arrange that $A$ has support $P$. Put $A=\sum_{n\geq1}2^{-n}X_{nK/2}$.
 Then $A$ is real, $0\leq A\leq P$ and by convexity
@@ -18273,7 +18275,7 @@ noncomputable def projection (A : H →L[ℂ] H) : H →L[ℂ] H :=
 <details class="entry" id="r2.3" data-state="checked">
 <summary><span class="head"><span class="ref">Proposition 2.3</span><span class="badge checked">Checked</span>
 <span class="page">pp. 6–9</span></span><span class="title">The universal operator inequality</span>
-<span class="claim">For every K &gt; 0, construct a real 0 ≤ A ≤ P of support P for the kernel of a finite rectangular matrix over ℝG.</span><span class="formula">ℒ<sub>μ<sub>A</sub></sub> ≤ K ℒ<sub>F</sub>     ·     Tr<sub>G</sub>(P − A) ≤ C<sub>𝒥</sub> / K</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcompact">Proposition 2.3 · compactness</a><a class="dep" href="#raverage">Proposition 2.3 · averaging</a><a class="dep" href="#r2.4">Lemma 2.4</a></div><h3>Proved in Lean</h3><p>KernelInequality.universal proves the inequality in the maximal group C*-algebra for every real rectangular group-ring matrix. The trace constant is chosen before K. CutSelection.estimates constructs the Gaussian witnesses. The proof uses the concrete cases of Lemmas 2.5–2.7 and does not require their abstract semifinite generalizations.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 502–510</summary><pre class="tex">\begin{prop}
+<span class="claim">For every K &gt; 0, construct a real 0 ≤ A ≤ P of support P for the kernel of a finite rectangular matrix over ℝG.</span><span class="formula">ℒ<sub>μ<sub>A</sub></sub> ≤ K ℒ<sub>F</sub>     ·     Tr<sub>G</sub>(P − A) ≤ C<sub>𝒥</sub> / K</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcompact">Proposition 2.3 · compactness</a><a class="dep" href="#raverage">Proposition 2.3 · averaging</a><a class="dep" href="#r2.4">Lemma 2.4</a></div><h3>Proved in Lean</h3><p>KernelInequality.universal proves the inequality in the maximal group C*-algebra for every real rectangular group-ring matrix. The trace constant is chosen before K. CutSelection.estimates constructs the Gaussian witnesses. The proof uses the concrete cases of Lemmas 2.5–2.7 and does not require their abstract semifinite generalizations.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 504–512</summary><pre class="tex">\begin{prop}
 \label{prop:kernel} Let $I$ be a finite set, let $\mathcal{J}\in M_{I\times F}(\mathbb{R}G)$
 and let $P\in M_{F}(L(G))$ be the projection onto $\ker\mathcal{J}$.
 There is a constant $C_{\mathcal{J}}&lt;\infty$ such that for each $K&gt;0$
@@ -18281,7 +18283,7 @@ there is a real $A\in M_{F}(L(G))$ of support $P$ with
 \begin{equation}
 0\leq A\leq P,\qquad\mathcal{L}_{\mu_{A}}\leq K\mathcal{L}_{F},\qquad\operatorname{Tr}_{G}(P-A)\leq C_{\mathcal{J}}/K.\label{eq:kernelbound}
 \end{equation}
-\end{prop}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 705–752</summary><pre class="tex">\begin{proof}[Proof of Proposition~\ref{prop:kernel}]
+\end{prop}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 707–754</summary><pre class="tex">\begin{proof}[Proof of Proposition~\ref{prop:kernel}]
 With $Y$ and $r$ as in Lemma~\ref{lem:cuttrace}, put $C=1+\sqrt{2}\,r\sum_{g\in Y}|g|_{F}$.
 Fix $K&gt;0$ and consider the weakly compact convex subset of $L^{2}(M)$
 given by
@@ -18909,7 +18911,7 @@ def constant (F Y : Finset G) (r : ℝ) : ℝ :=
 <details class="entry" id="r2.4" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 2.4</span><span class="badge checked">Checked</span>
 <span class="page">pp. 6–7</span></span><span class="title">One vector at a time</span>
-<span class="claim">Pass from a choice of X depending on an orthogonal representation and a vector to a single X satisfying the universal inequality.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a></div><h3>Proved in Lean</h3><p>Laplacian.simultaneous proves the maximal order conclusion on the coefficient Hilbert space. Separation and weak compactness give simultaneous vector tests. Each complex representation is also a real orthogonal representation. The group unitaries span a dense subspace, and every unitary representation, in any universe, is bounded by this norm. DistanceTest.order_iff proves the converse for real orthogonal tests by complexification.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 517–561</summary><pre class="tex">\begin{lem}
+<span class="claim">Pass from a choice of X depending on an orthogonal representation and a vector to a single X satisfying the universal inequality.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a></div><h3>Proved in Lean</h3><p>Laplacian.simultaneous proves the maximal order conclusion on the coefficient Hilbert space. Separation and weak compactness give simultaneous vector tests. Each complex representation is also a real orthogonal representation. The group unitaries span a dense subspace, and every unitary representation, in any universe, is bounded by this norm. DistanceTest.order_iff proves the converse for real orthogonal tests by complexification.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 519–563</summary><pre class="tex">\begin{lem}
 \label{lem:separate} Let $K&gt;0$ and let $\mathcal{C}\subset\{X:0\leq X\leq P\}$
 be a nonempty convex set, weakly compact in $L^{2}(M)$. Suppose that
 for every orthogonal representation $\pi$ of $G$ and every vector
@@ -19875,7 +19877,7 @@ noncomputable def form (x : H) : Op →L[ℝ] ℂ :=
 <details class="entry" id="r2.5" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 2.5</span><span class="badge checked">Checked</span>
 <span class="page">pp. 7–8</span></span><span class="title">Exponential energy from Bessel’s inequality</span>
-<span class="claim">Estimate the coefficient mass of the contraction obtained from the intersection of P and 1 ⊗ p.</span><span class="formula">∑<sub>h</sub> (exp(ψ(h)) − 1) μ<sub>X</sub>(h) ≤ Tr<sub>G</sub>(X − X²) ≤ Tr<sub>G</sub>(P − X)</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a></div><h3>Proved in Lean</h3><p>AbstractEnergy.lemma25 constructs X in M_F(L(G)), proves 0 ≤ X ≤ P, verifies its trace pairing against every matrix entry and proves both inequalities. It applies to every projection below P and the diagonal amplification of p. The only trace properties used are the normalized overlap identity and cyclicity T(apb) = φ(ba) with φ the positive compressed state. CutDensity.exponential supplies the concrete real version for the Gaussian model.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 566–615</summary><pre class="tex">Let $L(G)\subset\mathcal{N}$ be a unital inclusion into a von Neumann
+<span class="claim">Estimate the coefficient mass of the contraction obtained from the intersection of P and 1 ⊗ p.</span><span class="formula">∑<sub>h</sub> (exp(ψ(h)) − 1) μ<sub>X</sub>(h) ≤ Tr<sub>G</sub>(X − X²) ≤ Tr<sub>G</sub>(P − X)</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a></div><h3>Proved in Lean</h3><p>AbstractEnergy.lemma25 constructs X in M_F(L(G)), proves 0 ≤ X ≤ P, verifies its trace pairing against every matrix entry and proves both inequalities. It applies to every projection below P and the diagonal amplification of p. The only trace properties used are the normalized overlap identity and cyclicity T(apb) = φ(ba) with φ the positive compressed state. CutDensity.exponential supplies the concrete real version for the Gaussian model.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 568–617</summary><pre class="tex">Let $L(G)\subset\mathcal{N}$ be a unital inclusion into a von Neumann
 algebra with a faithful normal semifinite trace $\operatorname{Tr}_{\mathcal{N}}$.
 Let $p\in\mathcal{N}$ be a projection with $\operatorname{Tr}_{\mathcal{N}}(p)=1$
 and put $q_{g}=\operatorname{Tr}_{\mathcal{N}}(p\ gpg^{*})$. We shall
@@ -21765,7 +21767,7 @@ def vec (a : N) : φ.GNS := ↑(φ.toPreGNS a)</pre></details><h3 style="margin-
 <details class="entry" id="r2.6" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 2.6</span><span class="badge checked">Checked</span>
 <span class="page">p. 8</span></span><span class="title">The trace lost on intersecting projections</span>
-<span class="claim">With commuting translates of p, bound the trace loss by the sum of the lost overlaps on the finite support Y of 𝒥.</span><span class="formula">Tr<sub>G</sub>(P − X) ≤ r ∑<sub>g∈Y</sub> (1 − q<sub>g</sub>)</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a></div><h3>Proved in Lean</h3><p>CutLoss.bound proves the stated trace loss for every finitely supported equivariant rectangular operator in the covariant cut model. It includes measurability and covariance of the polar field, the initial and final projection formulas, equality of integrated traces, and the translated compression estimates. CutSwap.cost computes the lost overlap in the compressed state, and CutSwap.sandwich moves a cut between the source and target of a partial isometry. SemifiniteLoss.bound proves the general inequality in a common amplification of two von Neumann algebras, using the cyclicity identity on the ideal of p and the prescribed overlap. The source projection F allows a rectangular operator. Both polar partial isometries are constructed inside the respective algebras.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 620–654</summary><pre class="tex">\begin{lem}
+<span class="claim">With commuting translates of p, bound the trace loss by the sum of the lost overlaps on the finite support Y of 𝒥.</span><span class="formula">Tr<sub>G</sub>(P − X) ≤ r ∑<sub>g∈Y</sub> (1 − q<sub>g</sub>)</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcoeff">Notation · §1</a></div><h3>Proved in Lean</h3><p>CutLoss.bound proves the stated trace loss for every finitely supported equivariant rectangular operator in the covariant cut model. It includes measurability and covariance of the polar field, the initial and final projection formulas, equality of integrated traces, and the translated compression estimates. CutSwap.cost computes the lost overlap in the compressed state, and CutSwap.sandwich moves a cut between the source and target of a partial isometry. SemifiniteLoss.bound proves the general inequality in a common amplification of two von Neumann algebras, using the cyclicity identity on the ideal of p and the prescribed overlap. The source projection F allows a rectangular operator. Both polar partial isometries are constructed inside the respective algebras.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 622–656</summary><pre class="tex">\begin{lem}
 \label{lem:cuttrace} Suppose that \eqref{eq:overlap} holds and that
 the translates $gpg^{*}$, $g\in G$, commute. Write $\mathcal{J}=\sum_{g\in Y}\mathcal{J}(g)g$,
 where $Y$ is a nonempty finite subset of $G$, and put $r=\operatorname{Tr}_{G}(1-P)$.
@@ -23302,7 +23304,7 @@ noncomputable def diagMap (F : Type*) {G : Type*} (T : GroupHilbert G →L[ℂ] 
 <details class="entry" id="r2.7" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 2.7</span><span class="badge checked">Checked</span>
 <span class="page">pp. 8–9</span></span><span class="title">Gaussian subgraphs and displacements</span>
-<span class="claim">For ψ(g) = ‖π(g)ξ − ξ‖² realize the required projection in a semifinite Gaussian crossed product.</span><span class="formula">1 − exp(−ψ(g)) ≤ 1 − q<sub>g</sub> ≤ √(2ψ(g))</span></summary><div class="more"><h3>Proved in Lean</h3><p>Lean constructs the Gaussian law on path space from independent coordinates on a Hilbert basis. It proves invariance under every orthogonal shift, equivariance and unit mass of the subgraphs, and both displacement bounds. The proof works for arbitrary real Hilbert spaces without a separability assumption. CutAction.exists_cuts gives the overlap bounds for every displacement test. The diagonal projections commute, transform by conjugation and preserve squared norms after integration. CutOverlap.overlap verifies (2.6) in this model for arbitrary constant operators. CutAction.exists_exhaustion realizes the same Gaussian cuts with an increasing exhaustion by invariant sets of finite measure. StripRegular.subgraph verifies conjugation in the regular crossed-product representation. StripAlgebra.tracial proves the finite strip trace identity for one element of the generated star algebra and one element of its bicommutant. GaussianCorner.exists_model realizes the regular crossed product, a normal injective spatial amplification of L(G), and a trace-one projection with commuting translates. StripLaw.law proves the faithful normal semifinite weight properties. StripOverlap.overlap computes the finite-ideal trace for every group von Neumann algebra element. StripDistance.displacement identifies the squared trace norm and gives both bounds.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 658–703</summary><pre class="tex">\begin{lem}
+<span class="claim">For ψ(g) = ‖π(g)ξ − ξ‖² realize the required projection in a semifinite Gaussian crossed product.</span><span class="formula">1 − exp(−ψ(g)) ≤ 1 − q<sub>g</sub> ≤ √(2ψ(g))</span></summary><div class="more"><h3>Proved in Lean</h3><p>Lean constructs the Gaussian law on path space from independent coordinates on a Hilbert basis. It proves invariance under every orthogonal shift, equivariance and unit mass of the subgraphs, and both displacement bounds. The proof works for arbitrary real Hilbert spaces without a separability assumption. CutAction.exists_cuts gives the overlap bounds for every displacement test. The diagonal projections commute, transform by conjugation and preserve squared norms after integration. CutOverlap.overlap verifies (2.6) in this model for arbitrary constant operators. CutAction.exists_exhaustion realizes the same Gaussian cuts with an increasing exhaustion by invariant sets of finite measure. StripRegular.subgraph verifies conjugation in the regular crossed-product representation. StripAlgebra.tracial proves the finite strip trace identity for one element of the generated star algebra and one element of its bicommutant. GaussianCorner.exists_model realizes the regular crossed product, a normal injective spatial amplification of L(G), and a trace-one projection with commuting translates. StripLaw.law proves the faithful normal semifinite weight properties. StripOverlap.overlap computes the finite-ideal trace for every group von Neumann algebra element. StripDistance.displacement identifies the squared trace norm and gives both bounds.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 660–705</summary><pre class="tex">\begin{lem}
 \label{lem:exponential} Let $\pi:G\to O(H)$ be an orthogonal representation,
 $\xi\in H$ and $\psi(g)=\|\pi(g)\xi-\xi\|^{2}$. One can choose $\mathcal{N}$
 and $p$ as above so that \eqref{eq:overlap} holds, the translates
@@ -26063,13 +26065,13 @@ def weight (v : ℕ → H) (T : Op) := ⨆ n, value (v n) T</pre></details><h3 s
 <details class="entry" id="r2.8" data-state="checked">
 <summary><span class="head"><span class="ref">Corollary 2.8</span><span class="badge checked">Checked</span>
 <span class="page">pp. 4, 10</span></span><span class="title">Cocycles of full rank</span>
-<span class="claim">Apply the universal estimate with K = 1 to the finite relator matrix to obtain real cocycles with the required total rank.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rbetti">Betti number · identification</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a><a class="dep" href="#r2.3">Proposition 2.3</a></div><h3>Proved in Lean</h3><p>For every finite presentation Lean constructs real regular cocycles with a positive group von Neumann algebra matrix of rank 1 + β₁⁽²⁾(G). KernelInequality.of_presentation gives the constant-one order inequality in the full group C*-algebra. The vector formulation is also available directly.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 339–345</summary><pre class="tex">Both \eqref{eq:recover} and \eqref{eq:rotation} are implied by the
+<span class="claim">Apply the universal estimate with K = 1 to the finite relator matrix to obtain real cocycles with the required total rank.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rbetti">Betti number · identification</a><a class="dep" href="#rcolumns">Projection and equation (2.4)</a><a class="dep" href="#r2.3">Proposition 2.3</a></div><h3>Proved in Lean</h3><p>For every finite presentation Lean constructs real regular cocycles with a positive group von Neumann algebra matrix of rank 1 + β₁⁽²⁾(G). KernelInequality.of_presentation gives the constant-one order inequality in the full group C*-algebra. The vector formulation is also available directly.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 341–347</summary><pre class="tex">Both \eqref{eq:recover} and \eqref{eq:rotation} are implied by the
 following operator inequality. Let $\mathcal{L}_{\nu}=\sum_{g}\nu(g)(1-g)^{*}(1-g)$
 and $\mathcal{L}_{F}=\mathcal{L}_{\mathbf{1}_{F}}$. We shall choose
 the cocycles so that for some $K&lt;\infty$
 \begin{equation}
 \mathcal{L}_{\mu}\leq K\mathcal{L}_{F}\quad\text{in }C_{\max}^{*}(G),\qquad\mu(h)=\sum_{g\in F}|c(g)(h)|^{2}.\label{eq:estimate}
-\end{equation}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 753–761</summary><pre class="tex">We now apply Proposition~\ref{prop:kernel} to $\mathcal{J}$ in
+\end{equation}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 755–763</summary><pre class="tex">We now apply Proposition~\ref{prop:kernel} to $\mathcal{J}$ in
 \eqref{eq:finite} with $K=1$. By \eqref{eq:columns}, $\mu_{A}(h)=\sum_{g\in F}|c(g)(h)|^{2}$.
 Thus \eqref{eq:kernelbound} and \eqref{eq:dimension} give the following.
 \begin{cor}
@@ -26217,19 +26219,19 @@ noncomputable def rank (A : M) : ℝ := tr (Support.projection A)</pre></details
 </section><section id="s3"><h2><small>§ 3</small>Free stochastic integration</h2><details class="entry" id="r3.1" data-state="checked">
 <summary><span class="head"><span class="ref">Theorem 3.1</span><span class="badge checked">Checked</span>
 <span class="page">pp. 3–4, 10–12</span></span><span class="title">Integration of regular cocycles</span>
-<span class="claim">Under (1.4) construct trace-preserving embeddings of L(G) into L(G) ∗ L(ℱ∞) with the prescribed first variation.</span><span class="formula">Φₜ(g) = g + i√t ∑ⱼ (Δ(cⱼ(g)) # Sⱼ)g + O(t) in L²</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r3.2">Lemma 3.2</a><a class="dep" href="#r3.3">Lemma 3.3</a><a class="dep" href="#r3.4">Lemma 3.4</a></div><h3>Proved in Lean</h3><p>CocycleRates.first_variation proves the O(t) error from the maximal inequality and the two free Itô norm identities. Gaussian vectors prove positivity of exp(−s‖c(g⁻¹h)‖²). RotationEstimate bounds the sum of squared rotation errors by Kt² times the total generator energy. GridError and FiniteRotationError prove the exact integrated rotation error for any finite set of coordinates. InfiniteError.variation proves the O(t) L² estimate for the concrete unitary path in the rotated noises, with the full infinite row. The finite error identity and the maximal group algebra bound control every truncation. The rotated series converges in operator norm by equality of moments. FixedVariation.exists_twist pulls the unitaries back through the rotation with their multiplication law, kernel membership and first variation. ScaledVariation.uniform scales the cocycles at time one to give an error at most Cε² uniformly over the generators. FlowEmbedding.exists_embedding gives trace-preserving injective star homomorphisms from L(G) in the concrete free product for arbitrary K, with a uniform Ct error for t positive. FlowSeries.series identifies the velocity by the norm-convergent diagonal series. TheoremFlow.integrate transports these embeddings to any generated tracial free product model with the prescribed group and countable semicircular family. FlowGraph.identify matches the two families pointwise. Only the rotation and action results of Lemma 3.2 enter this route, which uses Lemma 3.4 directly and does not require the separate crossed-product identification.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 260–266</summary><pre class="tex">Suppose that one can find a one-parameter family $(U_{g}(t))_{g\in F}$
+<span class="claim">Under (1.4) construct trace-preserving embeddings of L(G) into L(G) ∗ L(ℱ∞) with the prescribed first variation.</span><span class="formula">Φₜ(g) = g + i√t ∑ⱼ (Δ(cⱼ(g)) # Sⱼ)g + O(t) in L²</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r3.2">Lemma 3.2</a><a class="dep" href="#r3.3">Lemma 3.3</a><a class="dep" href="#r3.4">Lemma 3.4</a></div><h3>Proved in Lean</h3><p>CocycleRates.first_variation proves the O(t) error from the maximal inequality and the two free Itô norm identities. Gaussian vectors prove positivity of exp(−s‖c(g⁻¹h)‖²). RotationEstimate bounds the sum of squared rotation errors by Kt² times the total generator energy. GridError and FiniteRotationError prove the exact integrated rotation error for any finite set of coordinates. InfiniteError.variation proves the O(t) L² estimate for the concrete unitary path in the rotated noises, with the full infinite row. The finite error identity and the maximal group algebra bound control every truncation. The rotated series converges in operator norm by equality of moments. FixedVariation.exists_twist pulls the unitaries back through the rotation with their multiplication law, kernel membership and first variation. ScaledVariation.uniform scales the cocycles at time one to give an error at most Cε² uniformly over the generators. FlowEmbedding.exists_embedding gives trace-preserving injective star homomorphisms from L(G) in the concrete free product for arbitrary K, with a uniform Ct error for t positive. FlowSeries.series identifies the velocity by the norm-convergent diagonal series. TheoremFlow.integrate transports these embeddings to any generated tracial free product model with the prescribed group and countable semicircular family. FlowGraph.identify matches the two families pointwise. Only the rotation and action results of Lemma 3.2 enter this route, which uses Lemma 3.4 directly and does not require the separate crossed-product identification.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 262–268</summary><pre class="tex">Suppose that one can find a one-parameter family $(U_{g}(t))_{g\in F}$
 of unitaries in the free product $L(G)*L(\mathbb{F}_{\infty})$ such
 that
 \begin{align}
 (U_{g}(t))_{g\in F} &amp; \ \text{has the same \ensuremath{*}-distribution as }(g)_{g\in F},\nonumber \\
 U_{g}(t) &amp; =g+\mathrm{i}\sqrt{t}\,\sum_{j}(\Delta(c_{j}(g))\#S_{j})g+O(t)\quad\text{in }L^{2},\quad g\in F.\label{eq:intro}
-\end{align}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 331–337</summary><pre class="tex">Identifying $t^{-1/2}S_{e,j}(t)$ with $S_{j}$, we have $S_{h,j}(t)=\sqrt{t}\,hS_{j}h^{*}$.
+\end{align}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 333–339</summary><pre class="tex">Identifying $t^{-1/2}S_{e,j}(t)$ with $S_{j}$, we have $S_{h,j}(t)=\sqrt{t}\,hS_{j}h^{*}$.
 To obtain \eqref{eq:intro} for $U_{g}(t)=V_{g}(t)g$, it suffices
 to control the error in replacing $\widetilde{S}_{h,j}$ by $S_{h,j}$
 in the term of order $\sqrt{t}$. We need
 \begin{equation}
 \varepsilon_{g}(t)=\left\Vert \sum_{h,j}c_{j}(g)(h)\big(\widetilde{S}_{h,j}(t)-S_{h,j}(t)\big)\right\Vert _{2}=O(t),\qquad g\in F,\quad t\downarrow0.\label{eq:rotation}
-\end{equation}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 766–778</summary><pre class="tex">\label{sec:sde}
+\end{equation}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 768–780</summary><pre class="tex">\label{sec:sde}
 
 In this section $G$ is any group generated by a finite symmetric
 set $F$ and
@@ -26241,7 +26243,7 @@ We shall use the identities
 \begin{equation}
 c(g^{-1})(g^{-1}h)=-c(g)(h),\qquad\|c(g^{-1}h)\|^{2}=\|c(h)-c(g)\|^{2}.\label{eq:iden}
 \end{equation}
-</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 779–791</summary><pre class="tex">\begin{thm}
+</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 781–793</summary><pre class="tex">\begin{thm}
 \label{thm:flow} Assume that $c$ satisfies \eqref{eq:estimate}.
 Let $(S_{j})_{j\in J}$ be part of a countably infinite standard free
 semicircular family generating $L(\mathbb{F}_{\infty})$. There are
@@ -26253,7 +26255,7 @@ such that, as $t\downarrow0$,
 \begin{equation}
 \left\Vert \Phi_{t}(g)-g-\mathrm{i}\sqrt{t}\sum_{j}(\Delta(c_{j}(g))\#S_{j})g\right\Vert _{2}=O(t),\qquad g\in F.\label{eq:flow}
 \end{equation}
-\end{thm}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 945–976</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:flow}]
+\end{thm}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 947–978</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:flow}]
 Fix $t&gt;0$. By Lemmas~\ref{lem:unitary} and~\ref{lem:ident} we
 may identify $\mathcal{W}_{t}\rtimes_{\alpha}G$ with $L(G)*L(\mathbb{F}_{\infty})$,
 fixing $L(G)$ pointwise and sending $t^{-1/2}S_{e,j}(t)$ to $S_{j}$.
@@ -28137,7 +28139,7 @@ def driver (g : G) (t : ℝ) :=
 <details class="entry" id="r3.2" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 3.2</span><span class="badge checked">Checked</span>
 <span class="page">pp. 10–11</span></span><span class="title">Rotation of the free Brownian motions</span>
-<span class="claim">The rotated family remains free Brownian. The resulting action gives the multiplicative identity, a crossed-product embedding and a free-product identification fixing L(G).</span></summary><div class="more"><h3>Proved in Lean</h3><p>FreeConjugation.joint_trace and free_rotated prove preservation of freeness and joint moments on each time step. CrossedEmbedding.exists_embedding constructs the injective trace-preserving star homomorphism on L(G) for regular covariant coordinates, given the unitary multiplication law. A diagonal unitary conjugates a multiple of the regular representation to the twisted shifts. FieldSeries.map constructs the operator-norm convergent real linear semicircular field for square-summable coefficients. FieldLaw.standard proves its standard law on unit vectors. FieldJet.free proves joint freeness for a countable orthonormal family together with the given base algebra, via the scalar Schwinger–Dyson equations. BrownianNoise realizes the time processes inside the kernel algebra with the required values at time one. BrownianGrid.disjoint proves freeness of the normalized increments together with the group algebra for any countable collection of intervals disjoint within each channel. BrownianOrbit.free proves joint freeness of group translates of the increments. KernelAction.stable proves invariance of the kernel algebra. DriverPath realizes arbitrary real square-summable combinations as paths in that algebra, with the exact increment formula and operator-norm Hölder estimate. SplitTrace.quartic bounds the trace error when splitting an exponential into two unitary steps. SplitRefinement.bound estimates the accumulated trace error under an explicit factorization of the current block against the past. BlockFree.free proves freeness under regrouping disjoint sets of indices. BlockProduct.factors and ProductGrid.estimate discharge the past factorization for the square-summable Brownian paths on every strictly increasing nonnegative grid. DyadicLimit.V is the unitary limit of the ordered exponential products in the kernel algebra for every real square-summable coefficient vector. DyadicVariation.first bounds its L² error from 1+iT_w(t) by an explicit constant times t for the original noise. AdaptedLimit.adapted puts the unitary limits in the natural filtration. HistoryFree.free establishes joint freeness of future increments from the entire bounded past. BrownianLaw.law supplies the concrete hypotheses of the free Itô isometry for the original Brownian motions. ContinuousLimit.continuous proves L² continuity of the adapted limiting unitary on the entire nonnegative half-line, including zero, by locally uniform approximation. UnitaryMean.mean proves τ(V_w(t)) = exp(−t‖w‖²/2) directly for the dyadic limit, using the variance of each increment and the cubic remainder of the exponential. UnitaryCorrelation.correlation proves τ(V_w(t)* V_z(t)) = exp(−t‖z−w‖²/2), with * denoting adjoint, directly from the mixed dyadic products. CocyclePath.U specializes these paths to the regular cocycles, with adaptedness, continuity, first variation in the original noise, and τ(V_g(t)* V_h(t)) = τ(V_{g⁻¹h}(t)). CocyclePath.defect identifies the squared scalar defect used for the rotation estimate. RotatedGrid proves joint freeness of the rotated increments with the initial past and a uniform operator norm bound for the step sums on every strictly increasing nonnegative grid. RotatedLimit.motion constructs each adapted rotated coordinate as the L² limit of dyadic adapted sums in the concrete group von Neumann algebra, bounded by 2√t. RotationMoments.coordinate and trace prove equality of the joint *-moments of the original and rotated motions at arbitrary finite sets of times. RotationGraph proves L² isometry and independence from the polynomial expression. RotationMoments.polynomial_equiv gives the trace-preserving *-isomorphism of polynomial algebras up to each time. RotationHistory.free gives joint freeness of the rotated increments with the full original past. RotatedLaw.law verifies all assumptions of the step isometry. ReverseIntegral proves convergence of the inverse rotation and RotationRecovery.equal proves filtration equality provided the unitaries belong to the rotated filtration. DyadicPrefix.node identifies the limit of products stopped at each dyadic time with the unitary constructed directly on that interval. PrefixBound.uniform bounds their L² error by a constant times 2^(−d/2), uniformly in the stopping index on the grid of depth d. RotationMap.extend gives the trace-preserving isomorphism onto the rotated filtration at each time. ActionCandidate.alpha combines translation with rotation by the fixed path V_g. It preserves the trace, maps the past into itself, acts as prescribed on the original coordinates and agrees at different horizons. FusionLimit.rotated proves L² convergence of products rotated by discrete prefixes to V_g* V_gh. ShiftProduct.shift identifies the translated unitary path with the path driven by c(gh) − c(g). NormPair extends the discrete trace isometry to norm limits, including exponentials. ActionMultiplication.multiplication proves V_gh(t) = V_g(t) α_g(V_h(t)) for every regular cocycle and t ≥ 0. The proof uses uniform prefix estimates, the step isometry and distances to polynomials in dyadic Brownian coordinates to identify the discrete limit with the filtration map. BrownianAction.action is a group homomorphism into trace-preserving star automorphisms at each time. These actions agree on shorter intervals, shift the rotated Brownian motions, and satisfy the unitary cocycle identity. RotationStable.preserves verifies preservation of the rotated subalgebras. AllTimes.action extends the compatible automorphisms to the bounded L² closure of the increasing union, with the group law and trace preservation. GlobalAction verifies the restrictions, invariance of both filtrations, shift of the rotated motions, and the unitary cocycle identity. BrownianCrossed.embedding gives the twisted embedding in the regular crossed product. For the smaller crossed product the inverse rotation realizes the base algebra with the required covariance and canonical trace. OrbitCovariance.copy identifies the common copy of L(G). RotatedProduct.identification proves freeness and equality of the two generated algebras in this tracial realization, without filtration equality.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 808–850</summary><pre class="tex">\begin{lem}
+<span class="claim">The rotated family remains free Brownian. The resulting action gives the multiplicative identity, a crossed-product embedding and a free-product identification fixing L(G).</span></summary><div class="more"><h3>Proved in Lean</h3><p>FreeConjugation.joint_trace and free_rotated prove preservation of freeness and joint moments on each time step. CrossedEmbedding.exists_embedding constructs the injective trace-preserving star homomorphism on L(G) for regular covariant coordinates, given the unitary multiplication law. A diagonal unitary conjugates a multiple of the regular representation to the twisted shifts. FieldSeries.map constructs the operator-norm convergent real linear semicircular field for square-summable coefficients. FieldLaw.standard proves its standard law on unit vectors. FieldJet.free proves joint freeness for a countable orthonormal family together with the given base algebra, via the scalar Schwinger–Dyson equations. BrownianNoise realizes the time processes inside the kernel algebra with the required values at time one. BrownianGrid.disjoint proves freeness of the normalized increments together with the group algebra for any countable collection of intervals disjoint within each channel. BrownianOrbit.free proves joint freeness of group translates of the increments. KernelAction.stable proves invariance of the kernel algebra. DriverPath realizes arbitrary real square-summable combinations as paths in that algebra, with the exact increment formula and operator-norm Hölder estimate. SplitTrace.quartic bounds the trace error when splitting an exponential into two unitary steps. SplitRefinement.bound estimates the accumulated trace error under an explicit factorization of the current block against the past. BlockFree.free proves freeness under regrouping disjoint sets of indices. BlockProduct.factors and ProductGrid.estimate discharge the past factorization for the square-summable Brownian paths on every strictly increasing nonnegative grid. DyadicLimit.V is the unitary limit of the ordered exponential products in the kernel algebra for every real square-summable coefficient vector. DyadicVariation.first bounds its L² error from 1+iT_w(t) by an explicit constant times t for the original noise. AdaptedLimit.adapted puts the unitary limits in the natural filtration. HistoryFree.free establishes joint freeness of future increments from the entire bounded past. BrownianLaw.law supplies the concrete hypotheses of the free Itô isometry for the original Brownian motions. ContinuousLimit.continuous proves L² continuity of the adapted limiting unitary on the entire nonnegative half-line, including zero, by locally uniform approximation. UnitaryMean.mean proves τ(V_w(t)) = exp(−t‖w‖²/2) directly for the dyadic limit, using the variance of each increment and the cubic remainder of the exponential. UnitaryCorrelation.correlation proves τ(V_w(t)* V_z(t)) = exp(−t‖z−w‖²/2), with * denoting adjoint, directly from the mixed dyadic products. CocyclePath.U specializes these paths to the regular cocycles, with adaptedness, continuity, first variation in the original noise, and τ(V_g(t)* V_h(t)) = τ(V_{g⁻¹h}(t)). CocyclePath.defect identifies the squared scalar defect used for the rotation estimate. RotatedGrid proves joint freeness of the rotated increments with the initial past and a uniform operator norm bound for the step sums on every strictly increasing nonnegative grid. RotatedLimit.motion constructs each adapted rotated coordinate as the L² limit of dyadic adapted sums in the concrete group von Neumann algebra, bounded by 2√t. RotationMoments.coordinate and trace prove equality of the joint *-moments of the original and rotated motions at arbitrary finite sets of times. RotationGraph proves L² isometry and independence from the polynomial expression. RotationMoments.polynomial_equiv gives the trace-preserving *-isomorphism of polynomial algebras up to each time. RotationHistory.free gives joint freeness of the rotated increments with the full original past. RotatedLaw.law verifies all assumptions of the step isometry. ReverseIntegral proves convergence of the inverse rotation and RotationRecovery.equal proves filtration equality provided the unitaries belong to the rotated filtration. DyadicPrefix.node identifies the limit of products stopped at each dyadic time with the unitary constructed directly on that interval. PrefixBound.uniform bounds their L² error by a constant times 2^(−d/2), uniformly in the stopping index on the grid of depth d. RotationMap.extend gives the trace-preserving isomorphism onto the rotated filtration at each time. ActionCandidate.alpha combines translation with rotation by the fixed path V_g. It preserves the trace, maps the past into itself, acts as prescribed on the original coordinates and agrees at different horizons. FusionLimit.rotated proves L² convergence of products rotated by discrete prefixes to V_g* V_gh. ShiftProduct.shift identifies the translated unitary path with the path driven by c(gh) − c(g). NormPair extends the discrete trace isometry to norm limits, including exponentials. ActionMultiplication.multiplication proves V_gh(t) = V_g(t) α_g(V_h(t)) for every regular cocycle and t ≥ 0. The proof uses uniform prefix estimates, the step isometry and distances to polynomials in dyadic Brownian coordinates to identify the discrete limit with the filtration map. BrownianAction.action is a group homomorphism into trace-preserving star automorphisms at each time. These actions agree on shorter intervals, shift the rotated Brownian motions, and satisfy the unitary cocycle identity. RotationStable.preserves verifies preservation of the rotated subalgebras. AllTimes.action extends the compatible automorphisms to the bounded L² closure of the increasing union, with the group law and trace preservation. GlobalAction verifies the restrictions, invariance of both filtrations, shift of the rotated motions, and the unitary cocycle identity. BrownianCrossed.embedding gives the twisted embedding in the regular crossed product. For the smaller crossed product the inverse rotation realizes the base algebra with the required covariance and canonical trace. OrbitCovariance.copy identifies the common copy of L(G). RotatedProduct.identification proves freeness and equality of the two generated algebras in this tracial realization, without filtration equality.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 810–852</summary><pre class="tex">\begin{lem}
 \label{lem:unitary} The $S_{h,j}$ are freely independent free Brownian
 motions for the filtration $(\mathcal{W}_{t})_{t}$. There is a trace
 preserving action $\alpha$ of $G$ on $\bigvee_{t\geq0}\mathcal{W}_{t}$
@@ -36537,7 +36539,7 @@ def action (hc : Compatible hm α) : Actions G (stages hm) where
 <details class="entry" id="r3.3" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 3.3</span><span class="badge checked">Checked</span>
 <span class="page">p. 11</span></span><span class="title">The Jones projection estimate</span>
-<span class="claim">Distance squared to an invariant subalgebra is symmetric and satisfies the same weighted estimate as a squared displacement.</span><span class="formula">½ ‖ρ(g)e − e‖² = dist₂(V<sub>g</sub>(t), D)²</span></summary><div class="more"><h3>Proved in Lean</h3><p>Inclusion.jones proves symmetry and the weighted distance bound for every unitary family satisfying the multiplication identity in the concrete tracial representation. Lean constructs the expectation by weak compactness and separation, then realizes the cyclic kernel from the expected Gram matrix. BrownianJones.estimate specializes the estimate to the constructed action for any invariant subalgebra of the time stage closed under bounded L² limits. This uses the verified action and cocycle of Lemma 3.2 independently of its crossed-product conclusions.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 862–893</summary><pre class="tex">\begin{lem}
+<span class="claim">Distance squared to an invariant subalgebra is symmetric and satisfies the same weighted estimate as a squared displacement.</span><span class="formula">½ ‖ρ(g)e − e‖² = dist₂(V<sub>g</sub>(t), D)²</span></summary><div class="more"><h3>Proved in Lean</h3><p>Inclusion.jones proves symmetry and the weighted distance bound for every unitary family satisfying the multiplication identity in the concrete tracial representation. Lean constructs the expectation by weak compactness and separation, then realizes the cyclic kernel from the expected Gram matrix. BrownianJones.estimate specializes the estimate to the constructed action for any invariant subalgebra of the time stage closed under bounded L² limits. This uses the verified action and cocycle of Lemma 3.2 independently of its crossed-product conclusions.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 864–895</summary><pre class="tex">\begin{lem}
 \label{lem:jones} Assume that \eqref{eq:estimate} holds. Let $t\geq0$
 and let $\mathcal{D}\subset\mathcal{W}_{t}$ be an $\alpha$-invariant
 von Neumann subalgebra. Then the function $g\mapsto\operatorname{dist}_{2}(V_{g}(t),\mathcal{D})^{2}$
@@ -37786,13 +37788,13 @@ def contractions (M : VonNeumannAlgebra H) : Set (H → W) :=
 <details class="entry" id="r3.4" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 3.4</span><span class="badge checked">Checked</span>
 <span class="page">pp. 4, 11–12</span></span><span class="title">Recovery of the filtration</span>
-<span class="claim">The universal inequality forces equality of the original and rotated filtrations.</span><span class="formula">ℬₜ = 𝒲ₜ</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r3.3">Lemma 3.3</a></div><h3>Proved in Lean</h3><p>MildIdentity.filtration proves ℬₜ = 𝒲ₜ for the constructed processes from the real regular cocycles and universal Laplacian inequality, with a symmetric finite generating set. MildIdentity.mild proves convergence of the rotated sums by controlling finite changes of coordinates and choosing a diagonal sequence using the uniform L² tail estimate. The recovery argument uses the verified action and Brownian laws of Lemma 3.2, the distance estimate, free future projection, and Gronwall. No crossed-product identification is needed.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 323–329</summary><pre class="tex">Suppose that we can recover the $V_{g}(t)$ from the rotated free
+<span class="claim">The universal inequality forces equality of the original and rotated filtrations.</span><span class="formula">ℬₜ = 𝒲ₜ</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r3.3">Lemma 3.3</a></div><h3>Proved in Lean</h3><p>MildIdentity.filtration proves ℬₜ = 𝒲ₜ for the constructed processes from the real regular cocycles and universal Laplacian inequality, with a symmetric finite generating set. MildIdentity.mild proves convergence of the rotated sums by controlling finite changes of coordinates and choosing a diagonal sequence using the uniform L² tail estimate. The recovery argument uses the verified action and Brownian laws of Lemma 3.2, the distance estimate, free future projection, and Gronwall. No crossed-product identification is needed.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 325–331</summary><pre class="tex">Suppose that we can recover the $V_{g}(t)$ from the rotated free
 Brownian motion alone, i.e., that
 \begin{equation}
 V_{g}(t)\in\mathcal{B}_{t},\qquad g\in G,\quad t&gt;0.\label{eq:recover}
 \end{equation}
 The map $g\mapsto V_{g}(t)g$ then extends to a trace preserving embedding
-of $L(G)$ into this free product.</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 894–943</summary><pre class="tex">\begin{lem}
+of $L(G)$ into this free product.</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 896–945</summary><pre class="tex">\begin{lem}
 \label{lem:ident} Equation \eqref{eq:estimate} implies that $\mathcal{B}_{t}=\mathcal{W}_{t}$
 for every $t\geq0$.
 \end{lem}
@@ -40902,7 +40904,7 @@ def pair (D : StarSubalgebra ℂ A) (s t : ℝ) : Option Unit → StarSubalgebra
 <details class="entry" id="r3.5" data-state="checked">
 <summary><span class="head"><span class="ref">Remark 3.5</span><span class="badge checked">Checked</span>
 <span class="page">pp. 12–13</span></span><span class="title">Explosion and the distance to the rotated algebra</span>
-<span class="claim">The explosion probability equals the squared distance from Vg(t) to the rotated algebra. This interpretation is independent of the proof of Theorem 3.1.</span><span class="formula">ℙ<sub>g</sub>(Jₜ = ∞) = dist₂(V<sub>g</sub>(t), ℬₜ)²</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r3.2">Lemma 3.2</a></div><h3>Proved in Lean</h3><p>Marked splits preserve the ordered product and increase length by one. The cocycle rows give the total rate. Deleting identities intertwines the full and suppressed generators on bounded tests. The first-jump law and no-jump atom sum to one, even at zero rate. Conditioning on the first split defines unique measurable finite-count masses by convolution of the two descendant laws. Their sum is at most one. The resulting count distribution assigns the remaining mass to infinity. The scalar trace square is the zero-split probability. Simple Wigner integrals are orthogonal by degree and by position of the latest increment, even across different partitions. Each positive degree is spanned by its position subspaces. Parseval holds for the closures by position and by degree. Given equality of the degree masses with the count law, the explosion probability is the squared distance to the closed span of simple Wigner integrals. For self-adjoint increments satisfying the covariance and Brownian norm bound, dyadic cancellation gives equality of the closed spans of simple integrals and Brownian polynomials. The rotated process satisfies these hypotheses by moment comparison. The closed chaos span is its past in tracial L². Projection to a fixed degree stabilizes once the input is adapted. The projected Itô isometry holds for every position, first on finite step sums and then in the limit under continuity and a summable bound. Equivariance identifies the right coefficient. Summing over positions gives the split recursion and hence the count probability in every degree. The atom at infinity equals the squared distance, independently of the universal inequality. Zero explosion probability is equivalent to membership in the rotated algebra.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 977–1007</summary><pre class="tex">\begin{rem}
+<span class="claim">The explosion probability equals the squared distance from Vg(t) to the rotated algebra. This interpretation is independent of the proof of Theorem 3.1.</span><span class="formula">ℙ<sub>g</sub>(Jₜ = ∞) = dist₂(V<sub>g</sub>(t), ℬₜ)²</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r3.2">Lemma 3.2</a></div><h3>Proved in Lean</h3><p>Marked splits preserve the ordered product and increase length by one. The cocycle rows give the total rate. Deleting identities intertwines the full and suppressed generators on bounded tests. The first-jump law and no-jump atom sum to one, even at zero rate. Conditioning on the first split defines unique measurable finite-count masses by convolution of the two descendant laws. Their sum is at most one. The resulting count distribution assigns the remaining mass to infinity. The scalar trace square is the zero-split probability. Simple Wigner integrals are orthogonal by degree and by position of the latest increment, even across different partitions. Each positive degree is spanned by its position subspaces. Parseval holds for the closures by position and by degree. Given equality of the degree masses with the count law, the explosion probability is the squared distance to the closed span of simple Wigner integrals. For self-adjoint increments satisfying the covariance and Brownian norm bound, dyadic cancellation gives equality of the closed spans of simple integrals and Brownian polynomials. The rotated process satisfies these hypotheses by moment comparison. The closed chaos span is its past in tracial L². Projection to a fixed degree stabilizes once the input is adapted. The projected Itô isometry holds for every position, first on finite step sums and then in the limit under continuity and a summable bound. Equivariance identifies the right coefficient. Summing over positions gives the split recursion and hence the count probability in every degree. The atom at infinity equals the squared distance, independently of the universal inequality. Zero explosion probability is equivalent to membership in the rotated algebra.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 979–1009</summary><pre class="tex">\begin{rem}
 Consider the continuous-time Markov process on finite sequences in
 $G$ in which each entry $g$ splits into $(h,h^{-1}g)$ at rate $|c(g)(h)|^{2}$,
 with independent Poisson clocks. Each split preserves the ordered
@@ -43304,7 +43306,7 @@ def reduced (f : List G → ℝ) : List G → G → ℝ
 </section><section id="s4"><h2><small>§ 4</small>The microstates dimension estimate</h2><p class="fine">Theorem 4.2 is tracked with <a href="#rC">Theorem C</a>.</p><details class="entry" id="r4.1" data-state="checked">
 <summary><span class="head"><span class="ref">Proposition 4.1</span><span class="badge checked">Checked</span>
 <span class="page">pp. 13–15</span></span><span class="title">The microstates packing estimate</span>
-<span class="claim">For a self-adjoint tuple in an embeddable tracial algebra, a law-preserving perturbation with quadratic remainder gives a lower bound by the rank of its semicircular first variation.</span><span class="formula">δ₀(X) ≥ rank<sub>B</sub> T</span></summary><div class="more"><h3>Proved in Lean</h3><p>Proposition41.packing obtains microstates from the trace-preserving embedding, transports the closed row span onto the generated bimodule, and proves the support trace equals its dimension and is at most δ₀. Spatial matrices use strong closure in the product-trace representation. δ₀ uses Jung’s fixed-cutoff packing definition. The equivalence with the entropy-volume definition is outside this convention.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1010–1038</summary><pre class="tex">\section{Proof of Theorem~\ref{thm:main}}\label{sec:pack}
+<span class="claim">For a self-adjoint tuple in an embeddable tracial algebra, a law-preserving perturbation with quadratic remainder gives a lower bound by the rank of its semicircular first variation.</span><span class="formula">δ₀(X) ≥ rank<sub>B</sub> T</span></summary><div class="more"><h3>Proved in Lean</h3><p>Proposition41.packing obtains microstates from the trace-preserving embedding, transports the closed row span onto the generated bimodule, and proves the support trace equals its dimension and is at most δ₀. Spatial matrices use strong closure in the product-trace representation. δ₀ uses Jung’s fixed-cutoff packing definition. The equivalence with the entropy-volume definition is outside this convention.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1012–1040</summary><pre class="tex">\section{Proof of Theorem~\ref{thm:main}}\label{sec:pack}
 
 Given the results of \S\ref{sec:sde}, Theorem~\ref{thm:main} can
 be deduced from \cite[Theorem~16]{Lower}. For completeness, we give
@@ -43332,7 +43334,7 @@ By freeness the map $(b_{j})_{j=1}^{\ell}\mapsto\sum_{j=1}^{\ell}b_{j}\#S_{j}$
 is an isometry from $L^{2}(B)^{\ell}$ onto the closed $M$-bimodule
 generated by $S_{1},\ldots,S_{\ell}$. It identifies the closed bimodule
 generated by the $V_{i}$ with the closed left $B$-span of the rows
-of $T$, of dimension $(\operatorname{Tr}\otimes\tau_{B})(\operatorname{supp}|T|)=\operatorname{rank}_{B}T$.</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1040–1161</summary><pre class="tex">Fix $R_{0}&gt;\max\{2,\|X_{1}\|,\ldots,\|X_{n}\|\}$. Denote by $\operatorname{tr}_{N}$
+of $T$, of dimension $(\operatorname{Tr}\otimes\tau_{B})(\operatorname{supp}|T|)=\operatorname{rank}_{B}T$.</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1042–1163</summary><pre class="tex">Fix $R_{0}&gt;\max\{2,\|X_{1}\|,\ldots,\|X_{n}\|\}$. Denote by $\operatorname{tr}_{N}$
 the normalized trace on $N\times N$ matrices. For $m\in\mathbb{N}$
 and $\gamma&gt;0$ let
 \[
@@ -52367,7 +52369,7 @@ def derivative (Y : Fin (n+r) → Mat N) (j : Fin r) (a b : Fin N) (w : List (Fi
 <details class="entry" id="rfinite" data-state="checked">
 <summary><span class="head"><span class="ref">Subsection 4.3 · cases (1) and (2)</span><span class="badge checked">Checked</span>
 <span class="page">p. 16</span></span><span class="title">Two criteria for a finite relator test</span>
-<span class="claim">Each of the rational relation module and discrete kernel dimension hypotheses gives a finite set of relators determining all regular cocycles.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcolumns">Projection and equation (2.4)</a><a class="dep" href="#rfox">Equations (2.1)–(2.2)</a></div><h3>Proved in Lean</h3><p>In case (1), finite generation means that the translates of finitely many vectors span the rationalized abelianization. Tensor induction replaces these vectors by actual relator images. In case (2), the signed Fox rows are realized over ℤG. Strict trace increase on nested kernels lets us minimize the scaled dimension over finite subsystems.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1210–1238</summary><pre class="tex">\subsection{A weakening of the requirement of finite presentation}\label{sec:extensions}
+<span class="claim">Each of the rational relation module and discrete kernel dimension hypotheses gives a finite set of relators determining all regular cocycles.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rcolumns">Projection and equation (2.4)</a><a class="dep" href="#rfox">Equations (2.1)–(2.2)</a></div><h3>Proved in Lean</h3><p>In case (1), finite generation means that the translates of finitely many vectors span the rationalized abelianization. Tensor induction replaces these vectors by actual relator images. In case (2), the signed Fox rows are realized over ℤG. Strict trace increase on nested kernels lets us minimize the scaled dimension over finite subsystems.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1212–1240</summary><pre class="tex">\subsection{A weakening of the requirement of finite presentation}\label{sec:extensions}
 
 The proofs of Corollary~\ref{cor:cocycles} and Theorem~\ref{thm:dimension}
 use finite presentation of $G$ only to obtain \eqref{eq:finite}.
@@ -52945,7 +52947,7 @@ noncomputable def rationalInduced : RationalRelations q →ₗ[ℚ] E :=
 <details class="entry" id="r4.3" data-state="checked">
 <summary><span class="head"><span class="ref">Subsection 4.3 · application</span><span class="badge checked">Checked</span>
 <span class="page">p. 16</span></span><span class="title">Weakening finite presentation</span>
-<span class="claim">A finite test for regular cocycles can replace finite presentation in the applicable dimension statements.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rfinite">Subsection 4.3 · cases (1) and (2)</a><a class="dep" href="#r2.8">Corollary 2.8</a><a class="dep" href="#r3.4">Lemma 3.4</a><a class="dep" href="#r4.1">Proposition 4.1</a></div><h3>Proved in Lean</h3><p>KernelInequality.cocycles supplies the full-rank cocycles and the maximal operator inequality under the weaker finite test. The selected words need not present the group. FinitePacking.lower uses the test in the lower bound. FiniteDimensionFormula.equality combines it with the entropy upper bound for the same test. The rational and discrete cases follow without logarithmic integrability.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1210–1238</summary><pre class="tex">\subsection{A weakening of the requirement of finite presentation}\label{sec:extensions}
+<span class="claim">A finite test for regular cocycles can replace finite presentation in the applicable dimension statements.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rfinite">Subsection 4.3 · cases (1) and (2)</a><a class="dep" href="#r2.8">Corollary 2.8</a><a class="dep" href="#r3.4">Lemma 3.4</a><a class="dep" href="#r4.1">Proposition 4.1</a></div><h3>Proved in Lean</h3><p>KernelInequality.cocycles supplies the full-rank cocycles and the maximal operator inequality under the weaker finite test. The selected words need not present the group. FinitePacking.lower uses the test in the lower bound. FiniteDimensionFormula.equality combines it with the entropy upper bound for the same test. The rational and discrete cases follow without logarithmic integrability.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1212–1240</summary><pre class="tex">\subsection{A weakening of the requirement of finite presentation}\label{sec:extensions}
 
 The proofs of Corollary~\ref{cor:cocycles} and Theorem~\ref{thm:dimension}
 use finite presentation of $G$ only to obtain \eqref{eq:finite}.
@@ -53172,7 +53174,7 @@ def HasFiniteTest : Prop :=
 <details class="entry" id="r4.4" data-state="checked">
 <summary><span class="head"><span class="ref">Corollary 4.4</span><span class="badge checked">Checked</span>
 <span class="page">p. 16</span></span><span class="title">The determinant-conjecture version</span>
-<span class="claim">For infinite finitely generated G with a finite relator criterion, embeddability and the determinant conjecture, β₁⁽²⁾ vanishes exactly when L(G) is strongly 1-bounded.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r4.3">Subsection 4.3 · application</a></div><h3>Proved in Lean</h3><p>FiniteCriterion.criterion proves the equivalence with finite orbital packing. FiniteCriterion.generators gives the ordinary packing bound for every finite self-adjoint generating tuple. DeterminantCriterion.of_embedding derives both from an embedding and the finite cocycle test. The only determinant input is logarithmic integrability on the positive spectrum of integral matrices, a weaker assumption than the determinant conjecture.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1239–1260</summary><pre class="tex">\begin{cor}
+<span class="claim">For infinite finitely generated G with a finite relator criterion, embeddability and the determinant conjecture, β₁⁽²⁾ vanishes exactly when L(G) is strongly 1-bounded.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r4.3">Subsection 4.3 · application</a></div><h3>Proved in Lean</h3><p>FiniteCriterion.criterion proves the equivalence with finite orbital packing. FiniteCriterion.generators gives the ordinary packing bound for every finite self-adjoint generating tuple. DeterminantCriterion.of_embedding derives both from an embedding and the finite cocycle test. The only determinant input is logarithmic integrability on the positive spectrum of integral matrices, a weaker assumption than the determinant conjecture.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1241–1262</summary><pre class="tex">\begin{cor}
 \label{cor:det} Let $G$ be infinite and finitely generated. Suppose
 that \eqref{eq:finite} holds, that $L(G)$ embeds into $R^{\omega}$
 and that $G$ satisfies the determinant conjecture. Then
@@ -53296,7 +53298,7 @@ and hence sofic.
 \item $\Gamma$ is a strictly increasing union of finitely generated virtually
 free groups.
 \end{itemize}
-\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1262–1275</summary><pre class="tex">\section{Proof of Theorem~\ref{thm:counter}}\label{sec:examples}
+\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1264–1277</summary><pre class="tex">\section{Proof of Theorem~\ref{thm:counter}}\label{sec:examples}
 \begin{thm}
 \label{thm:examples} There exist countable ICC groups $\Lambda$
 and $\Gamma$ with the following properties.
@@ -53309,7 +53311,7 @@ and hence sofic.
 \item $\Gamma$ is a strictly increasing union of finitely generated virtually
 free groups.
 \end{itemize}
-\end{thm}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1331–1348</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:examples}]
+\end{thm}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1333–1350</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:examples}]
 By Lemmas~\ref{lem:connecting} and~\ref{lem:intertwine} we can
 choose the two sequences of connecting maps so that the limits satisfy
 \[
@@ -53844,7 +53846,7 @@ def Invariance : Prop :=
 <details class="entry" id="rB" data-state="partial">
 <summary><span class="head"><span class="ref">Theorem B · Theorem 5.1</span><span class="badge partial">Partial</span>
 <span class="page">pp. 1, 16–17</span></span><span class="title">Two groups with the same free group factor</span>
-<span class="claim">Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rBprime">Theorem B′ · core of Theorem 5.1</a></div><h3>Proved in Lean</h3><p>TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths.</p><div class="next"><h3>Remaining work</h3>Construct the path shapes and potentials from an invariant random spanning tree. Then use sparse marks to obtain almost invariant root distributions and hence an invariant mean.</div><details class="code"><summary>Manuscript · Microstates.tex, lines 112–124</summary><pre class="tex">\begin{mainresult}[Theorem~\ref{thm:examples}]
+<span class="claim">Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rBprime">Theorem B′ · core of Theorem 5.1</a></div><h3>Proved in Lean</h3><p>TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths. TreeLabels.bound proves the outgoing probability bound for finite equivariantly labeled edges of an invariant random tree. The potential and measurable walk constructions are proved directly.</p><div class="next"><h3>Remaining work</h3>Apply the outgoing bound to a forest directed toward sparse marks. Bound the probability of a discarded edge and obtain an invariant mean from root distributions.</div><details class="code"><summary>Manuscript · Microstates.tex, lines 112–124</summary><pre class="tex">\begin{mainresult}[Theorem~\ref{thm:examples}]
 \label{thm:counter} There exist countable ICC groups $\Lambda$
 and $\Gamma$ with the following properties.
 \begin{itemize}
@@ -53856,7 +53858,7 @@ and hence sofic.
 \item $\Gamma$ is a strictly increasing union of finitely generated virtually
 free groups.
 \end{itemize}
-\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1262–1275</summary><pre class="tex">\section{Proof of Theorem~\ref{thm:counter}}\label{sec:examples}
+\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1264–1277</summary><pre class="tex">\section{Proof of Theorem~\ref{thm:counter}}\label{sec:examples}
 \begin{thm}
 \label{thm:examples} There exist countable ICC groups $\Lambda$
 and $\Gamma$ with the following properties.
@@ -53869,7 +53871,7 @@ and hence sofic.
 \item $\Gamma$ is a strictly increasing union of finitely generated virtually
 free groups.
 \end{itemize}
-\end{thm}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1331–1348</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:examples}]
+\end{thm}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1333–1350</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:examples}]
 By Lemmas~\ref{lem:connecting} and~\ref{lem:intertwine} we can
 choose the two sequences of connecting maps so that the limits satisfy
 \[
@@ -53943,6 +53945,21 @@ def K (ω : Ω) := (⨆ s, space a T S ω s).topologicalClosure
 def generators (ω : Ω) : Set HF :=
   {u | ∃ i x, a.act x ω ∈ S i ∧ u = diagMap F (rightRegularOperator x⁻¹) (v i)}
 
+-- RouteValue.atom  · line 12
+def atom (x : G) : Option F → HF
+  | none =&gt; 0
+  | some i =&gt; PiLp.single 2 i (groupDelta x)
+
+-- RouteValue.vector  · line 16
+def vector : G → Code → HF
+  | _, [] =&gt; 0
+  | x, (y,i,j)::l =&gt; atom x i - atom y j + vector y l
+
+-- RouteValue.read  · line 34
+def read (w : HF) (x : G) : Option F → ℂ
+  | none =&gt; 0
+  | some i =&gt; w i x
+
 -- TranslateColumn.Represents  · line 17
 def Represents (v : HF) (T : GroupHilbert G →L[ℂ] HF) :=
   T (groupDelta 1) = v ∧ ∀ g x, T (rightRegularOperator g x) =
@@ -53951,6 +53968,15 @@ def Represents (v : HF) (T : GroupHilbert G →L[ℂ] HF) :=
 -- TreeAverage.avg  · line 11
 def avg (n : ℕ) : (V → ℝ) →ₗ[ℝ] (V → ℝ) :=
   (n : ℝ)⁻¹ • ∑ i ∈ Finset.range n, P^i
+
+-- TreePotential.integral  · line 9
+def integral {x y : G} (p : T.Walk x y) :=
+  (p.darts.map (fun d =&gt; w d.fst d.snd)).sum
+
+-- TreeRoute.Valid  · line 11
+def Valid (ω : Ω) (z : G) : G → List (G × L) → Prop
+  | x, [] =&gt; x = z
+  | x, (y,l) :: rest =&gt; (T ω).Adj x y ∧ label ω x y = l ∧ Valid ω z y rest
 
 -- TreeWalk.Copy  · line 7
 def Copy (x y : V) : Prop := ∀ f, P f x = f y
@@ -53972,7 +53998,7 @@ def Criterion : Prop :=
 
 -- Treeability.TheoremB  · line 21
 def TheoremB : Prop :=
-  ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ</pre></details><h3 style="margin-top:18px">Lean declarations · 67</h3><details class="code"><summary><code>Treeability.nonamenable</code></summary>
+  ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ</pre></details><h3 style="margin-top:18px">Lean declarations · 78</h3><details class="code"><summary><code>Treeability.nonamenable</code></summary>
 <div class="source">Microstates/Treeability.lean · line 11 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.Treeability.nonamenable (G : Type) [Group G] (h : Microstates.Examples.Common G) :
   ¬Microstates.Treeability.Amenable G</pre>
@@ -55191,11 +55217,197 @@ def TheoremB : Prop :=
     simp [fun i =&gt; measure_add_measure_compl (μ := a.μ) (hs i)]
   by_contra! h1
   have hf : (∑ i, a.μ (S i)ᶜ) ≠ ∞ := ENNReal.sum_ne_top.mpr fun i _ =&gt; measure_ne_top _ _
-  exact (not_lt_of_ge h0) ((ENNReal.add_lt_add_left hf h1).trans_eq e)</pre></details></div></details>
+  exact (not_lt_of_ge h0) ((ENNReal.add_lt_add_left hf h1).trans_eq e)</pre></details><details class="code"><summary><code>TreePotential.append</code></summary>
+<div class="source">Microstates/TreePotential.lean · line 12 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreePotential.append.{u_1} {G : Type u_1} {T : SimpleGraph G} (w : G → G → ℂ) {x y z : G} (p : T.Walk x y)
+  (h : T.Adj y z) : Microstates.TreePotential.integral w (p.concat h) = Microstates.TreePotential.integral w p + w y z</pre>
+<h3>Proof source</h3><pre>theorem append {x y z : G} (p : T.Walk x y) (h : T.Adj y z) :
+    integral w (p.concat h) = integral w p + w y z := by
+  simp [integral,Walk.darts_concat]</pre></details><details class="code"><summary><code>TreePotential.potential</code></summary>
+<div class="source">Microstates/TreePotential.lean · line 16 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreePotential.potential.{u_1} {G : Type u_1} {T : SimpleGraph G} (w : G → G → ℂ) (root : G) (ht : T.IsTree)
+  (hw : ∀ (x y : G), T.Adj x y → w y x = -w x y) : ∃ f, ∀ (x y : G), T.Adj x y → f y - f x = w x y</pre>
+<h3>Proof source</h3><pre>theorem potential (root : G) (ht : T.IsTree)
+    (hw : ∀ x y, T.Adj x y → w y x = -w x y) :
+    ∃ f : G → ℂ, ∀ x y, T.Adj x y → f y - f x = w x y := by
+  choose p hp using fun x =&gt; (ht.existsUnique_path root x).exists
+  refine ⟨fun x =&gt; integral w (p x),?_⟩
+  intro x y h
+  dsimp only
+  by_cases hx : x ∈ (p y).support
+  · rw [ht.isAcyclic.path_concat (hp x) (hp y) h hx,append,add_sub_cancel_left]
+  · have hy := ht.isAcyclic.mem_support_of_ne_mem_support_of_adj_of_isPath (hp x) (hp y) h hx
+    rw [ht.isAcyclic.path_concat (hp y) (hp x) h.symm hy,append,hw x y h]
+    simp</pre></details><details class="code"><summary><code>ShapeChoice.select</code></summary>
+<div class="source">Microstates/ShapeChoice.lean · line 5 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ShapeChoice.select.{u_1, u_2} {Ω : Type u_1} {J : Type u_2} [MeasurableSpace Ω] [Countable J] [Nonempty J]
+  (p : Ω → J → Prop) (hm : ∀ (j : J), MeasurableSet {ω | p ω j}) (hex : ∀ (ω : Ω), ∃ j, p ω j) :
+  ∃ shape, (∀ (ω : Ω), p ω (shape ω)) ∧ ∀ (j : J), MeasurableSet {ω | shape ω = j}</pre>
+<h3>Proof source</h3><pre>theorem select {Ω J : Type*} [MeasurableSpace Ω] [Countable J] [Nonempty J]
+    (p : Ω → J → Prop) (hm : ∀ j, MeasurableSet {ω | p ω j}) (hex : ∀ ω, ∃ j, p ω j) :
+    ∃ shape : Ω → J, (∀ ω, p ω (shape ω)) ∧ ∀ j, MeasurableSet {ω | shape ω = j} := by
+  classical
+  obtain ⟨q,hq⟩ := exists_surjective_nat J
+  have h (ω) : ∃ n : ℕ, p ω (q n) := by
+    obtain ⟨j,hj⟩ := hex ω
+    obtain ⟨n,rfl⟩ := hq j
+    exact ⟨n,hj⟩
+  refine ⟨fun ω =&gt; q (Nat.find (h ω)),fun ω =&gt; Nat.find_spec (h ω),fun j =&gt; ?_⟩
+  have m : Measurable (fun ω =&gt; Nat.find (h ω)) :=
+    measurable_find (p := fun ω n =&gt; p ω (q n)) h (fun n =&gt; hm (q n))
+  exact m (show MeasurableSet {n | q n = j} from Set.to_countable _ |&gt;.measurableSet)</pre></details><details class="code"><summary><code>TreeRoute.exists_code</code></summary>
+<div class="source">Microstates/TreeRoute.lean · line 15 · Axioms · none</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreeRoute.exists_code.{u_1, u_2, u_3} {Ω : Type u_1} {G : Type u_2} {L : Type u_3} [MeasurableSpace Ω]
+  (T : Ω → SimpleGraph G) (label : Ω → G → G → L) (ω : Ω) {x z : G} (p : (T ω).Walk x z) :
+  ∃ l, Microstates.TreeRoute.Valid T label ω z x l</pre>
+<h3>Proof source</h3><pre>theorem exists_code (ω : Ω) {x z : G} (p : (T ω).Walk x z) :
+    ∃ l, Valid T label ω z x l := by
+  induction p with
+  | nil =&gt; exact ⟨[],rfl⟩
+  | @cons x y z h p ih =&gt;
+    obtain ⟨l,hl⟩ := ih
+    exact ⟨(y,label ω x y)::l,h,rfl,hl⟩</pre></details><details class="code"><summary><code>TreeRoute.measurable</code></summary>
+<div class="source">Microstates/TreeRoute.lean · line 23 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreeRoute.measurable.{u_1, u_2, u_3} {Ω : Type u_1} {G : Type u_2} {L : Type u_3} [MeasurableSpace Ω]
+  (T : Ω → SimpleGraph G) (label : Ω → G → G → L) (ht : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})
+  (hl : ∀ (x y : G) (l : L), MeasurableSet {ω | label ω x y = l}) (z x : G) (l : List (G × L)) :
+  MeasurableSet {ω | Microstates.TreeRoute.Valid T label ω z x l}</pre>
+<h3>Proof source</h3><pre>theorem measurable (ht : ∀ x y, MeasurableSet {ω | (T ω).Adj x y})
+    (hl : ∀ x y l, MeasurableSet {ω | label ω x y = l}) (z x : G) (l : List (G × L)) :
+    MeasurableSet {ω | Valid T label ω z x l} := by
+  induction l generalizing x with
+  | nil =&gt; simp only [Valid]; by_cases h : x = z &lt;;&gt; simp [h]
+  | cons p l ih =&gt;
+    obtain ⟨y,i⟩ := p
+    exact (ht x y).inter ((hl x y i).inter (ih y))</pre></details><details class="code"><summary><code>TreeRoute.choose_route</code></summary>
+<div class="source">Microstates/TreeRoute.lean · line 32 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreeRoute.choose_route.{u_1, u_2, u_3} {Ω : Type u_1} {G : Type u_2} {L : Type u_3} [MeasurableSpace Ω]
+  (T : Ω → SimpleGraph G) (label : Ω → G → G → L) [Countable G] [Countable L]
+  (ht : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y}) (hl : ∀ (x y : G) (l : L), MeasurableSet {ω | label ω x y = l})
+  (hc : ∀ (ω : Ω), (T ω).Connected) (x z : G) :
+  ∃ shape,
+    (∀ (ω : Ω), Microstates.TreeRoute.Valid T label ω z x (shape ω)) ∧
+      ∀ (j : List (G × L)), MeasurableSet {ω | shape ω = j}</pre>
+<h3>Proof source</h3><pre>theorem choose_route [Countable G] [Countable L]
+    (ht : ∀ x y, MeasurableSet {ω | (T ω).Adj x y})
+    (hl : ∀ x y l, MeasurableSet {ω | label ω x y = l})
+    (hc : ∀ ω, (T ω).Connected) (x z : G) :
+    ∃ shape : Ω → List (G × L), (∀ ω, Valid T label ω z x (shape ω)) ∧
+      ∀ j, MeasurableSet {ω | shape ω = j} := by
+  refine ShapeChoice.select (fun ω =&gt; Valid T label ω z x)
+    (measurable T label ht hl z x) ?_
+  intro ω
+  obtain ⟨p⟩ := (hc ω).preconnected x z
+  exact exists_code T label ω p</pre></details><details class="code"><summary><code>RouteValue.finiteAtom</code></summary>
+<div class="source">Microstates/RouteValue.lean · line 20 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RouteValue.finiteAtom {G F : Type} [Group G] [Fintype F] (x : G) (i : Option F) :
+  Microstates.RouteValue.atom x i ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)</pre>
+<h3>Proof source</h3><pre>theorem finiteAtom (x : G) (i : Option F) :
+    atom x i ∈ Submodule.span ℂ (basisSet F G) := by
+  cases i with
+  | none =&gt; exact Submodule.zero_mem _
+  | some j =&gt; exact Submodule.subset_span ⟨j,x,rfl⟩</pre></details><details class="code"><summary><code>RouteValue.finite</code></summary>
+<div class="source">Microstates/RouteValue.lean · line 26 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RouteValue.finite {G F : Type} [Group G] [Fintype F] (x : G) (l : List (G × Option F × Option F)) :
+  Microstates.RouteValue.vector x l ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)</pre>
+<h3>Proof source</h3><pre>theorem finite (x : G) (l : Code) :
+    vector x l ∈ Submodule.span ℂ (basisSet F G) := by
+  induction l generalizing x with
+  | nil =&gt; exact Submodule.zero_mem _
+  | cons a l ih =&gt;
+    obtain ⟨y,i,j⟩ := a
+    exact Submodule.add_mem _ (Submodule.sub_mem _ (finiteAtom x i) (finiteAtom y j)) (ih y)</pre></details><details class="code"><summary><code>RouteValue.pairing</code></summary>
+<div class="source">Microstates/RouteValue.lean · line 38 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RouteValue.pairing {G F : Type} [Group G] [Fintype F]
+  (w : PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (x k : G) (i : Option F) :
+  inner ℂ
+      ((Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator k⁻¹)) (Microstates.RouteValue.atom x i))
+      w =
+    Microstates.RouteValue.read w (x * k) i</pre>
+<h3>Proof source</h3><pre>theorem pairing (w : HF) (x k : G) (i : Option F) :
+    inner ℂ (diagMap F (rightRegularOperator k⁻¹) (atom x i)) w = read w (x*k) i := by
+  cases i with
+  | none =&gt; simp [atom,read]
+  | some i =&gt;
+    change inner ℂ (Reducing.diag (rightRegularOperator k⁻¹)
+      (PiLp.single 2 i (groupDelta x) : HF)) w = _
+    rw [Reducing.diag_single]
+    change inner ℂ (PiLp.single 2 i (rightRegular k⁻¹ (groupDelta x)) : HF) w = _
+    rw [rightRegular_delta,inv_inv,← Blocks.adjoint_proj_apply,ContinuousLinearMap.adjoint_inner_left,
+      groupDelta_inner]
+    rfl</pre></details><details class="code"><summary><code>RouteValue.telescope</code></summary>
+<div class="source">Microstates/RouteValue.lean · line 51 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RouteValue.telescope {G F Ω : Type} [Group G] [Fintype F] (T : Ω → SimpleGraph G)
+  (label : Ω → G → G → Option F × Option F) (ω : Ω) (w : PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (k : G)
+  (p : G → ℂ)
+  (hp :
+    ∀ (x y : G),
+      (T ω).Adj x y →
+        p (y * k) - p (x * k) =
+          Microstates.RouteValue.read w (x * k) (label ω x y).1 - Microstates.RouteValue.read w (y * k) (label ω x y).2)
+  (z x : G) (l : List (G × Option F × Option F)) (h : Microstates.TreeRoute.Valid T label ω z x l) :
+  Microstates.PathCoefficient.evaluate (Microstates.RouteValue.vector x) w l k = p (z * k) - p (x * k)</pre>
+<h3>Proof source</h3><pre>theorem telescope (T : Ω → SimpleGraph G) (label : Ω → G → G → Option F × Option F)
+    (ω : Ω) (w : HF) (k : G) (p : G → ℂ)
+    (hp : ∀ x y, (T ω).Adj x y → p (y*k) - p (x*k) =
+      read w (x*k) (label ω x y).1 - read w (y*k) (label ω x y).2)
+    (z x : G) (l : Code) (h : TreeRoute.Valid T label ω z x l) :
+    evaluate (vector x) w l k = p (z*k) - p (x*k) := by
+  induction l generalizing x with
+  | nil =&gt;
+    have e : x = z := h
+    simp [evaluate,vector,e]
+  | cons a l ih =&gt;
+    obtain ⟨y,i,j⟩ := a
+    obtain ⟨hxy,he,hr⟩ := h
+    have e := hp x y hxy
+    rw [he] at e
+    have h&#x27; := ih y hr
+    unfold evaluate at *
+    rw [vector,map_add,map_sub,inner_add_left,inner_sub_left,pairing,pairing,h&#x27;,← e]
+    abel</pre></details><details class="code"><summary><code>TreeLabels.bound</code></summary>
+<div class="source">Microstates/TreeLabels.lean · line 22 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreeLabels.bound {G F Ω : Type} [Group G] [Fintype F] [MeasurableSpace Ω] [Countable G]
+  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)
+  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) (L : Ω → G → G → Option F)
+  (hl : ∀ (x y : G) (i : Option F), MeasurableSet {ω | L ω x y = i})
+  (he : ∀ (ω : Ω) (x y k : G), L (a.act k ω) x y = L ω (x * k) (y * k)) (f : F → G) (S : F → Set Ω)
+  (hs : ∀ (i : F), MeasurableSet (S i))
+  (ha : ∀ (i : F), ∀ ω ∈ S i, (T ω).Adj 1 (f i)⁻¹ ∧ L ω 1 (f i)⁻¹ = some i ∧ L ω (f i)⁻¹ 1 = none)
+  (h : Microstates.Examples.Vanishes G) : ∑ i, a.μ (S i) ≤ 1</pre>
+<h3>Proof source</h3><pre>theorem bound (h : Vanishes G) : (∑ i, a.μ (S i)) ≤ 1 := by
+  let label := fun ω x y =&gt; (L ω x y,L ω y x)
+  have lab (x y : G) (l : Option F × Option F) : MeasurableSet {ω | label ω x y = l} := by
+    obtain ⟨i,j⟩ := l
+    simp only [label,Prod.mk.injEq]
+    exact (hl x y i).inter (hl y x j)
+  choose shape valid meas using fun g : G =&gt;
+    TreeRoute.choose_route T label hm lab (fun ω =&gt; (ht ω).connected) 1 g⁻¹
+  refine TreeConstraints.outgoing a f S hs shape meas (vector 1) (finite 1) h ?_ ?_
+  · intro ω w
+    let d := fun x y =&gt; RouteValue.read w x (L ω x y) - RouteValue.read w y (L ω y x)
+    obtain ⟨p,hp⟩ := TreePotential.potential d 1 (ht ω) (fun x y _ =&gt; by simp [d])
+    refine ⟨p,fun g k =&gt; ?_⟩
+    have step (x y : G) (hxy : (T (a.act k ω)).Adj x y) :
+        p (y*k) - p (x*k) = RouteValue.read w (x*k) (label (a.act k ω) x y).1 -
+          RouteValue.read w (y*k) (label (a.act k ω) x y).2 := by
+      simpa only [label,he,d] using hp _ _ ((hc ω x y k).mp hxy)
+    simpa only [one_mul] using telescope T label _ w k p step _ _ _ (valid g (a.act k ω))
+  · intro ω w i k hk
+    let d := fun x y =&gt; RouteValue.read w x (L ω x y) - RouteValue.read w y (L ω y x)
+    obtain ⟨p,hp⟩ := TreePotential.potential d 1 (ht ω) (fun x y _ =&gt; by simp [d])
+    have step (x y : G) (hxy : (T (a.act k ω)).Adj x y) :
+        p (y*k) - p (x*k) = RouteValue.read w (x*k) (label (a.act k ω) x y).1 -
+          RouteValue.read w (y*k) (label (a.act k ω) x y).2 := by
+      simpa only [label,he,d] using hp _ _ ((hc ω x y k).mp hxy)
+    obtain ⟨hxy,hi,hj⟩ := ha i _ hk
+    rw [telescope T label _ w k p step _ _ _ (valid (f i) (a.act k ω)),step _ _ hxy]
+    simp [label,hi,hj,RouteValue.read]</pre></details></div></details>
 <details class="entry" id="r5.2" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 5.2</span><span class="badge checked">Checked</span>
 <span class="page">pp. 16–18, 20–21</span></span><span class="title">Connecting maps</span>
-<span class="claim">The virtually free stages Gₙ have factor L(ℱ₂). On every finite subset of the group algebra a trace-preserving isomorphism can be approximated in L² by the linear extension of a connecting map of either type extending the prescribed inclusion of Aₙ.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r5.9">Lemma 5.9</a><a class="dep" href="#r5.10">Lemma 5.10</a></div><h3>Proved in Lean</h3><p>FreshIso.connecting proves the full connecting lemma. A normalized self-adjoint change of matrix entries compresses a generating free semicircular family to one corner. The character projections have equal trace, so in the ICC base they can all be moved to this corner. The rank isomorphism gives the second stage. For the finite base, doubling the three letters gives a second presentation with an ICC base and leaves the factor unchanged. Finite conjugacy and the shuffle then give both types of one-step approximation on finite group algebra tests.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1277–1311</summary><pre class="tex">We shall construct $\Lambda$ and $\Gamma$ as inductive limits of
+<span class="claim">The virtually free stages Gₙ have factor L(ℱ₂). On every finite subset of the group algebra a trace-preserving isomorphism can be approximated in L² by the linear extension of a connecting map of either type extending the prescribed inclusion of Aₙ.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r5.9">Lemma 5.9</a><a class="dep" href="#r5.10">Lemma 5.10</a></div><h3>Proved in Lean</h3><p>FreshIso.connecting proves the full connecting lemma. A normalized self-adjoint change of matrix entries compresses a generating free semicircular family to one corner. The character projections have equal trace, so in the ICC base they can all be moved to this corner. The rank isomorphism gives the second stage. For the finite base, doubling the three letters gives a second presentation with an ICC base and leaves the factor unchanged. Finite conjugacy and the shuffle then give both types of one-step approximation on finite group algebra tests.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1279–1313</summary><pre class="tex">We shall construct $\Lambda$ and $\Gamma$ as inductive limits of
 the same sequence of groups
 \[
 G_{n}=\langle A_{n},g,g&#x27;\mid[g,D_{n}]=[g&#x27;,D_{n+1}]=1\rangle,\qquad n\geq0.
@@ -55229,7 +55441,7 @@ and an isomorphism $\sigma:L(G_{n})\to L(G_{n+1})$ such that
 \end{equation}
 We may choose $\rho$ to be surjective or to be injective with proper
 image.
-\end{lem}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1419–1451</summary><pre class="tex">\subsection{The finite stages}
+\end{lem}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1421–1453</summary><pre class="tex">\subsection{The finite stages}
 
 We verify the first assertion of Lemma~\ref{lem:connecting}.
 
@@ -55261,7 +55473,7 @@ faithful since the intersection of the conjugates of $D_{n}$ is trivial.
 Indeed any nonidentity element of $D_{n}$ has a conjugate moving
 a point outside $\{1,\ldots,2n\}$.
 
-Thus $G_{n}$ is finitely generated and virtually free with $L(G_{n})\cong L(\mathbb{F}_{2})$.</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1610–1692</summary><pre class="tex">\subsection{Construction of the connecting maps}
+Thus $G_{n}$ is finitely generated and virtually free with $L(G_{n})\cong L(\mathbb{F}_{2})$.</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1612–1694</summary><pre class="tex">\subsection{Construction of the connecting maps}
 \begin{proof}[Proof of Lemma~\ref{lem:connecting}]
 Fix $n,E,\varepsilon$ as in the statement. Write $g,g&#x27;$ for the
 two triples at stage $n$ and $g&#x27;,g&#x27;&#x27;$ for those at stage $n+1$.
@@ -65362,14 +65574,14 @@ def change : G n →* G n :=
 <details class="entry" id="r5.3" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 5.3</span><span class="badge checked">Checked</span>
 <span class="page">pp. 17–18</span></span><span class="title">Passage to the limit</span>
-<span class="claim">Recursive choices of finite tests and tolerances give L(Λ) ≅ L(Γ) ≅ L(ℱ₂).</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r5.2">Lemma 5.2</a></div><h3>Proved in Lean</h3><p>ConnectingLimits applies the checked one-step estimates to the two recursive systems. The resulting limit isomorphisms preserve the canonical traces. The Hilbert basis of limits of group elements intertwines the regular actions, identifying both group factors with L(ℱ₂).</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1313–1320</summary><pre class="tex">\begin{lem}[Passage to the limit]
+<span class="claim">Recursive choices of finite tests and tolerances give L(Λ) ≅ L(Γ) ≅ L(ℱ₂).</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r5.2">Lemma 5.2</a></div><h3>Proved in Lean</h3><p>ConnectingLimits applies the checked one-step estimates to the two recursive systems. The resulting limit isomorphisms preserve the canonical traces. The Hilbert basis of limits of group elements intertwines the regular actions, identifying both group factors with L(ℱ₂).</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1315–1322</summary><pre class="tex">\begin{lem}[Passage to the limit]
 \label{lem:intertwine} The finite sets $E$ and tolerances $\varepsilon$
 in Lemma~\ref{lem:connecting} can be chosen recursively so that
 the resulting inductive limits satisfy
 \[
 L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2}).
 \]
-\end{lem}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1384–1417</summary><pre class="tex">\subsection{Passage to the limit}
+\end{lem}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1386–1419</summary><pre class="tex">\subsection{Passage to the limit}
 \begin{proof}[Proof of Lemma~\ref{lem:intertwine}]
 The argument is the same for both limits. We construct the homomorphisms
 $\rho_{n}:G_{n}\to G_{n+1}$ and the isomorphisms $\pi_{n}:L(G_{n})\to L(\mathbb{F}_{2})$
@@ -66748,13 +66960,13 @@ def embed (u : U τ) : TraceHilbert (faithfulTraceOfState τ) :=
 <details class="entry" id="r5.4" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 5.4</span><span class="badge checked">Checked</span>
 <span class="page">p. 17</span></span><span class="title">Cohomology of the limits</span>
-<span class="claim">Both limits have vanishing first L²-Betti number for every choice of the indicated connecting maps.</span></summary><div class="more"><h3>Proved in Lean</h3><p>Averaging on Aₙ gives an explicit primitive. The six residual values are Dₙ-fixed and together with the primitive determine the restriction. The projection onto the seven coordinates has trace 1 + 6·2⁻ⁿ. The same upper bound holds for the rank of every bounded equivariant restriction map into these coordinates. Evaluation on any finite tuple in the stage image factors through seven coordinates by a bounded equivariant map. The closed space of restrictions has trace at most 1 + 6·2⁻ⁿ. Each Aₙ embeds in the limit. Every fixed finite tuple lies in all sufficiently late stage images. If the tuple generates an infinite subgroup, its closed coboundaries have trace one and exhaust the closed space of restrictions by faithfulness. For finite subgroups averaging suffices. Lean proves uniform approximation by coboundaries on every finite set for all systems agreeing on Aₙ. The numerical dimension is the supremum over finite tuples of the dimension of closed cocycle restrictions modulo closed coboundaries. Lean proves vanishing equivalent to uniform approximation on finite sets, proves agreement with the generating tuple definition for finitely generated groups, and obtains zero for both limits.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1323–1329</summary><pre class="tex">\begin{lem}[Cohomology of the limits]
+<span class="claim">Both limits have vanishing first L²-Betti number for every choice of the indicated connecting maps.</span></summary><div class="more"><h3>Proved in Lean</h3><p>Averaging on Aₙ gives an explicit primitive. The six residual values are Dₙ-fixed and together with the primitive determine the restriction. The projection onto the seven coordinates has trace 1 + 6·2⁻ⁿ. The same upper bound holds for the rank of every bounded equivariant restriction map into these coordinates. Evaluation on any finite tuple in the stage image factors through seven coordinates by a bounded equivariant map. The closed space of restrictions has trace at most 1 + 6·2⁻ⁿ. Each Aₙ embeds in the limit. Every fixed finite tuple lies in all sufficiently late stage images. If the tuple generates an infinite subgroup, its closed coboundaries have trace one and exhaust the closed space of restrictions by faithfulness. For finite subgroups averaging suffices. Lean proves uniform approximation by coboundaries on every finite set for all systems agreeing on Aₙ. The numerical dimension is the supremum over finite tuples of the dimension of closed cocycle restrictions modulo closed coboundaries. Lean proves vanishing equivalent to uniform approximation on finite sets, proves agreement with the generating tuple definition for finitely generated groups, and obtains zero for both limits.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1325–1331</summary><pre class="tex">\begin{lem}[Cohomology of the limits]
 \label{lem:limitcohom} For any choice of the connecting maps as
 in Lemma~\ref{lem:connecting},
 \[
 \beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0.
 \]
-\end{lem}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1352–1382</summary><pre class="tex">\subsection{Cohomology of the limits}
+\end{lem}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1354–1384</summary><pre class="tex">\subsection{Cohomology of the limits}
 \begin{proof}[Proof of Lemma~\ref{lem:limitcohom}]
 Let $G=\varinjlim(G_{n},\rho_{n})$ be either limit. Each $A_{n}$
 embeds in $G$ since $\rho_{n}|_{A_{n}}=\iota_{n}$. Put $\mathcal{H}=\ell^{2}(G)$,
@@ -67619,7 +67831,7 @@ def flips (n : ℕ) := (base r n).comp (D (n+3) n).subtype</pre></details><h3 st
 <details class="entry" id="rlef" data-state="checked">
 <summary><span class="head"><span class="ref">Theorem 5.1 · LEF step</span><span class="badge checked">Checked</span>
 <span class="page">p. 17</span></span><span class="title">Local embeddings into finite groups</span>
-<span class="claim">Every sequential direct limit of residually finite groups is locally embeddable into finite groups. Every LEF group is sofic. Both stage systems therefore have LEF and sofic limits.</span></summary><div class="more"><h3>Proved in Lean</h3><p>Lift the finite multiplication table to a common stage, move forward until all required products agree, then separate the distinct entries in a finite quotient. The finite quotient acts by left translation. The resulting permutations have zero multiplication errors and zero coincidences for distinct test elements. A finite path in the free group extends to permutations separating the given word from the identity. Multiplying subgroup indices transfers residual finiteness to virtually free groups. Residual.limits requires no assumption on the stage maps beyond the directed system laws.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1339–1347</summary><pre class="tex">\cite[Proposition~6.10]{Gab}.
+<span class="claim">Every sequential direct limit of residually finite groups is locally embeddable into finite groups. Every LEF group is sofic. Both stage systems therefore have LEF and sofic limits.</span></summary><div class="more"><h3>Proved in Lean</h3><p>Lift the finite multiplication table to a common stage, move forward until all required products agree, then separate the distinct entries in a finite quotient. The finite quotient acts by left translation. The resulting permutations have zero multiplication errors and zero coincidences for distinct test elements. A finite path in the free group extends to permutations separating the given word from the identity. Multiplying subgroup indices transfers residual finiteness to virtually free groups. Residual.limits requires no assumption on the stage maps beyond the directed system laws.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1341–1349</summary><pre class="tex">\cite[Proposition~6.10]{Gab}.
 
 Since direct limits of residually finite groups are locally embeddable
 into finite groups, both $\Lambda$ and $\Gamma$ are locally embeddable
@@ -67914,7 +68126,7 @@ def IsSofic (G : Type u) [Group G] : Prop :=
 <details class="entry" id="r5.9" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 5.9</span><span class="badge checked">Checked</span>
 <span class="page">pp. 18–19</span></span><span class="title">Approximation over a finite-dimensional algebra</span>
-<span class="claim">For copies P and Q of L(ℱ∞) containing B with the same trace, the inclusion Q → P ∗_B Q is a pointwise L² limit of trace-preserving isomorphisms fixing B.</span></summary><div class="more"><h3>Proved in Lean</h3><p>FiniteApproximation.pointwise proves Lemma 5.9 for any common finite-dimensional tracial algebra. FiniteApproximation.model provides the generating free complement. The hypotheses on the target specify the tracial von Neumann amalgamated free product by joint generation, freeness over the base, and completeness of its bounded trace GNS realization. Explicit reindexing of two countable free bases fixes any prescribed initial segment. The corresponding free group isomorphisms eventually agree on every word. With the trace-preserving extensions, density of the polynomial algebra gives simultaneous approximation on finite sets. For group amalgams with specified relative free complements, the shuffle extends to a tracial isomorphism fixing the base and approximating the inclusion on any prescribed finite set of group-ring tests. In an ICC group factor the finite subgroup representations admit a nonzero intertwiner between commuting corners with matching characters and nonzero common trace. FiniteConjugacy.conjugate proves unitary conjugacy for finite group representations of equal character in an ICC group factor. ShufflePointwise.pointwise gives a sequence of base-fixing tracial isomorphisms converging in L² on the entire algebra to the canonical inclusion for countable ICC group amalgams with abstract tracial identifications of both sides with L(B ∗ ℱ∞). ScalarDiagram.reference verifies the scalar free product decomposition of the reference group factor. Mixed centered moments extend to the ambient L² closures of both sets by separate trace duality. ScalarSeparation.reference realizes the reference factor for any finite group in the same corner framework as the stages, with a single projection of weight one. The shared compression and closure proofs are counted once under Lemma 5.2. The joint law comparison under 5.2 includes a one-element family with unit projection, so it also applies to ordinary free products. ScalarAttachment.reference and FamilyExtension.unique apply the shared normal extension theorem to the scalar reference model. The shared extension theorem is counted under Lemma 5.2. BundleApplications.reference checks the same combination theorem for the scalar reference with unit support. The proof is counted under 5.2. BundleComparison.compare now handles uniqueness directly from the group generators at unit support. FiniteInside.free constructs trace-preserving embeddings of L(B) for every finite group B into any nonabelian free group factor. FiniteAlignment.align proves unitary conjugacy for arbitrary embeddings with the same trace into an ICC group factor. FreePartner.rankTwo and countableRank give a freely independent copy of L(ℱ∞) for every prescribed trace-preserving copy of a finite group algebra in either factor. ScalarGeneration.identify proves the desired comparison if the joint algebra approximates the ambient generators. AmalgamShuffle.pointwise proves the full approximation step over any tracial base once generating free complements are given, using scalar vanishing on alternating products centered over the base and normal tracial realizations. It fixes the base pointwise and gives one sequence converging on every element. BasisFromCopy.present obtains the group presentation from a generating free copy. BaseConjugacy.conjugate proves unitary conjugacy of equal-trace embeddings of arbitrary finite-dimensional tracial algebras in ICC group factors by averaging over a trace-orthonormal basis. BasisTransport.factor and RelativeApproximation.pointwise reduce the two choices of complements to one model for the given base and trace. TraceOnto.transport supplies the trace GNS identification of Q. Repack.generates recovers the original generators after shifting diagonal blocks. CutCovariance.recombine proves the scalar Schwinger–Dyson equations for the new family from the block equations for the initial variable and scalar equations for the rest. JetUnion.combine extends local integration by parts through free independence. JetRepack.equations applies the extension to the diagonal and scalar variables with the Section 3 definition of freeness. AbelianShift.repack proves the scalar trace equations, self-adjointness and recovery over an abelian base from ordinary semicircular moments and freeness, with variance equal to the trace of each diagonal block. WickOutput.free derives algebraic freeness from the scalar Schwinger–Dyson identity. AbelianWick.complement produces a free standard semicircular family with the same generated star algebra over the base under the abelian input moment and independence hypotheses. WickMoments identifies Wick and Fock moments. WickNorm and WickCalculus give the trace-preserving circle calculus. WickHaar.haar and WickGeneration.generates turn each standard semicircular variable into a Haar unitary and recover the variable in the L² closure of its powers. WickBasis.exists_group converts a generating countable semicircular complement over any base into a free group complement. AbelianBasis.complement combines this with block rearrangement under the abelian input assumptions, reusing the reduced free group words from 5.2. UniformCircle.convert_generator replaces any Haar generator by a standard semicircular variable with precisely the same tracial closure, using bounded measurable circle calculus and completeness. CountableWick.family realizes a generating free semicircular family in L(ℱ∞). FirstCoordinate.complement reduces the finite abelian case to a weighted partition and a corner variable recovering the first Haar unitary. AbelianApproximation.pointwise proves the assertion for every finite-dimensional commutative base with faithful trace. Weighted circle intervals give projections with the prescribed traces. Scaled quantiles satisfy the corner Wick identities and recover the original generator. Gelfand duality removes the diagonalization hypothesis. EdgeFamily.split separates one off-diagonal pair from a family satisfying the scalar Schwinger–Dyson equations. The shifted semicircular family is free from the enlarged base, with joint generation unchanged. EdgeCalculus.normalized proves the standard semicircular law of the normalized off-diagonal operator against each of the two equal-weight corner traces. EdgeBound.bound and EdgeCalculus.circleTrace extend the computation to continuous functions. EdgeUnit.split obtains a matrix unit v with vv*=p and v*v=q and a self-adjoint variable whose p-corner has the semicircular law. Together they recover the original normalized operator in tracial closure. MatrixRow.attach joins an isolated projection to a minimal projection of the same trace, preserving minimality of the latter and a generating free semicircular family over the enlarged algebra. MatrixAssembly.assemble and WeightedBlocks.build construct all prescribed blocks in the countably generated free group factor, with their diagonal traces, linking partial isometries and generating free semicircular family.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1453–1479</summary><pre class="tex">\subsection{Approximation by group words}\label{sec:words}
+<span class="claim">For copies P and Q of L(ℱ∞) containing B with the same trace, the inclusion Q → P ∗_B Q is a pointwise L² limit of trace-preserving isomorphisms fixing B.</span></summary><div class="more"><h3>Proved in Lean</h3><p>FiniteApproximation.pointwise proves Lemma 5.9 for any common finite-dimensional tracial algebra. FiniteApproximation.model provides the generating free complement. The hypotheses on the target specify the tracial von Neumann amalgamated free product by joint generation, freeness over the base, and completeness of its bounded trace GNS realization. Explicit reindexing of two countable free bases fixes any prescribed initial segment. The corresponding free group isomorphisms eventually agree on every word. With the trace-preserving extensions, density of the polynomial algebra gives simultaneous approximation on finite sets. For group amalgams with specified relative free complements, the shuffle extends to a tracial isomorphism fixing the base and approximating the inclusion on any prescribed finite set of group-ring tests. In an ICC group factor the finite subgroup representations admit a nonzero intertwiner between commuting corners with matching characters and nonzero common trace. FiniteConjugacy.conjugate proves unitary conjugacy for finite group representations of equal character in an ICC group factor. ShufflePointwise.pointwise gives a sequence of base-fixing tracial isomorphisms converging in L² on the entire algebra to the canonical inclusion for countable ICC group amalgams with abstract tracial identifications of both sides with L(B ∗ ℱ∞). ScalarDiagram.reference verifies the scalar free product decomposition of the reference group factor. Mixed centered moments extend to the ambient L² closures of both sets by separate trace duality. ScalarSeparation.reference realizes the reference factor for any finite group in the same corner framework as the stages, with a single projection of weight one. The shared compression and closure proofs are counted once under Lemma 5.2. The joint law comparison under 5.2 includes a one-element family with unit projection, so it also applies to ordinary free products. ScalarAttachment.reference and FamilyExtension.unique apply the shared normal extension theorem to the scalar reference model. The shared extension theorem is counted under Lemma 5.2. BundleApplications.reference checks the same combination theorem for the scalar reference with unit support. The proof is counted under 5.2. BundleComparison.compare now handles uniqueness directly from the group generators at unit support. FiniteInside.free constructs trace-preserving embeddings of L(B) for every finite group B into any nonabelian free group factor. FiniteAlignment.align proves unitary conjugacy for arbitrary embeddings with the same trace into an ICC group factor. FreePartner.rankTwo and countableRank give a freely independent copy of L(ℱ∞) for every prescribed trace-preserving copy of a finite group algebra in either factor. ScalarGeneration.identify proves the desired comparison if the joint algebra approximates the ambient generators. AmalgamShuffle.pointwise proves the full approximation step over any tracial base once generating free complements are given, using scalar vanishing on alternating products centered over the base and normal tracial realizations. It fixes the base pointwise and gives one sequence converging on every element. BasisFromCopy.present obtains the group presentation from a generating free copy. BaseConjugacy.conjugate proves unitary conjugacy of equal-trace embeddings of arbitrary finite-dimensional tracial algebras in ICC group factors by averaging over a trace-orthonormal basis. BasisTransport.factor and RelativeApproximation.pointwise reduce the two choices of complements to one model for the given base and trace. TraceOnto.transport supplies the trace GNS identification of Q. Repack.generates recovers the original generators after shifting diagonal blocks. CutCovariance.recombine proves the scalar Schwinger–Dyson equations for the new family from the block equations for the initial variable and scalar equations for the rest. JetUnion.combine extends local integration by parts through free independence. JetRepack.equations applies the extension to the diagonal and scalar variables with the Section 3 definition of freeness. AbelianShift.repack proves the scalar trace equations, self-adjointness and recovery over an abelian base from ordinary semicircular moments and freeness, with variance equal to the trace of each diagonal block. WickOutput.free derives algebraic freeness from the scalar Schwinger–Dyson identity. AbelianWick.complement produces a free standard semicircular family with the same generated star algebra over the base under the abelian input moment and independence hypotheses. WickMoments identifies Wick and Fock moments. WickNorm and WickCalculus give the trace-preserving circle calculus. WickHaar.haar and WickGeneration.generates turn each standard semicircular variable into a Haar unitary and recover the variable in the L² closure of its powers. WickBasis.exists_group converts a generating countable semicircular complement over any base into a free group complement. AbelianBasis.complement combines this with block rearrangement under the abelian input assumptions, reusing the reduced free group words from 5.2. UniformCircle.convert_generator replaces any Haar generator by a standard semicircular variable with precisely the same tracial closure, using bounded measurable circle calculus and completeness. CountableWick.family realizes a generating free semicircular family in L(ℱ∞). FirstCoordinate.complement reduces the finite abelian case to a weighted partition and a corner variable recovering the first Haar unitary. AbelianApproximation.pointwise proves the assertion for every finite-dimensional commutative base with faithful trace. Weighted circle intervals give projections with the prescribed traces. Scaled quantiles satisfy the corner Wick identities and recover the original generator. Gelfand duality removes the diagonalization hypothesis. EdgeFamily.split separates one off-diagonal pair from a family satisfying the scalar Schwinger–Dyson equations. The shifted semicircular family is free from the enlarged base, with joint generation unchanged. EdgeCalculus.normalized proves the standard semicircular law of the normalized off-diagonal operator against each of the two equal-weight corner traces. EdgeBound.bound and EdgeCalculus.circleTrace extend the computation to continuous functions. EdgeUnit.split obtains a matrix unit v with vv*=p and v*v=q and a self-adjoint variable whose p-corner has the semicircular law. Together they recover the original normalized operator in tracial closure. MatrixRow.attach joins an isolated projection to a minimal projection of the same trace, preserving minimality of the latter and a generating free semicircular family over the enlarged algebra. MatrixAssembly.assemble and WeightedBlocks.build construct all prescribed blocks in the countably generated free group factor, with their diagonal traces, linking partial isometries and generating free semicircular family.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1455–1481</summary><pre class="tex">\subsection{Approximation by group words}\label{sec:words}
 
 We shall use the following observation twice.
 \begin{lem}
@@ -77010,7 +77222,7 @@ def Vanish (τ : A →ₗ[ℂ] ℂ) (B : Set A) (s : ℕ → A) (N : ℕ) : Prop
 <details class="entry" id="r5.10" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 5.10</span><span class="badge checked">Checked</span>
 <span class="page">pp. 19–20</span></span><span class="title">Approximation by group words</span>
-<span class="claim">For N = L(ℱ₉ ⋊ Sym(3)), an isomorphism N → N ∗ L(ℱ₃) fixing L(Sym(3)) can approximately fix the three original letters while taking three words in the free subgroup near the new generators.</span></summary><div class="more"><h3>Proved in Lean</h3><p>WordIsomorphism.simultaneous proves both estimates for arbitrary positive tolerance in the joint regular representation. WordAssembly.strip keeps the words in the free subgroup. The trace preserving isomorphism fixes the whole finite base. HaarLog.logarithm constructs the centered skew-adjoint logarithms by bounded strong limits. The proof derives relative AAP directly and does not depend on Lemma 5.9. RepresentedGroup.regularIso identifies the source with L(G_*) on every group unitary. WordEndpoint.words gives the two strict estimates for the resulting trace-preserving isomorphism to L(G_* ∗ ℱ₃), the group model of the free product.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1480–1608</summary><pre class="tex">To approximate the new generators by images of words we shall integrate
+<span class="claim">For N = L(ℱ₉ ⋊ Sym(3)), an isomorphism N → N ∗ L(ℱ₃) fixing L(Sym(3)) can approximately fix the three original letters while taking three words in the free subgroup near the new generators.</span></summary><div class="more"><h3>Proved in Lean</h3><p>WordIsomorphism.simultaneous proves both estimates for arbitrary positive tolerance in the joint regular representation. WordAssembly.strip keeps the words in the free subgroup. The trace preserving isomorphism fixes the whole finite base. HaarLog.logarithm constructs the centered skew-adjoint logarithms by bounded strong limits. The proof derives relative AAP directly and does not depend on Lemma 5.9. RepresentedGroup.regularIso identifies the source with L(G_*) on every group unitary. WordEndpoint.words gives the two strict estimates for the resulting trace-preserving isomorphism to L(G_* ∗ ℱ₃), the group model of the free product.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 1482–1610</summary><pre class="tex">To approximate the new generators by images of words we shall integrate
 regular cocycles using the proof of \cite[Lemma~2.4]{Semicirc} with
 the argument of a Haar unitary in place of the semicircular variable.
 For related constructions see OpenAI \cite[Proposition~3.1]{Iso}
@@ -81384,7 +81596,7 @@ def controlled : Subgroup G where
   exact ⟨w,p,Eq.mpr (congrArg (estimates ε w) (funext val)) hh⟩</pre></details></div></details>
 </section>
 </main></div>
-<footer><span>Source · Microstates.lyx · 22 pages · 31eea23ba0df</span><a href="#start">Back to top ↑</a></footer></div>
+<footer><span>Source · Microstates.lyx · 22 pages · acae856b22d3</span><a href="#start">Back to top ↑</a></footer></div>
 <script>
 const $=id=>document.getElementById(id), rows=Array.from(document.querySelectorAll('.entry'));
 const text=rows.map(el=>el.innerText+' '+el.textContent);

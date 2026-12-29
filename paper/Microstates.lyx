@@ -861,8 +861,16 @@ U=(g)_{g\in F},\qquad X=(\operatorname{Re}U,\operatorname{Im}U).
 
 \end_inset
 
-Recall that 
+Recall that Voiculescu's free entropy dimension 
 \begin_inset Formula $\delta_{0}(X)$
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "VoiII,VoiIII"
+literal "false"
+
 \end_inset
 
  depends only on the unital 
@@ -884,6 +892,16 @@ literal "false"
 ,
  which in our case is 
 \begin_inset Formula $\mathbb{C}G$
+\end_inset
+
+.
+ We use Jung's formulation in terms of packing numbers 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Corollary~2.4"
+key "Jung"
+literal "false"
+
 \end_inset
 
 .
@@ -2429,16 +2447,13 @@ The group
 \begin_inset Formula $G$
 \end_inset
 
-
  to the images of the 
 \begin_inset Formula $G_{n}$
 \end_inset
 
-
  and letting 
 \begin_inset Formula $n\to\infty$
 \end_inset
-
 
  gives 
 \begin_inset Formula $\beta_{1}^{(2)}(G)=0$
@@ -7979,109 +7994,91 @@ Put
 \begin_inset Formula $M=L(G)$
 \end_inset
 
-
  and let 
 \begin_inset Formula $E\simeq pM^{k}$
 \end_inset
-
 
  be a finitely generated projective right 
 \begin_inset Formula $M$
 \end_inset
 
-
 -submodule of 
 \begin_inset Formula $Z^{1}(G,\mathcal{H})$
 \end_inset
-
 
 .
  The kernel of restriction of 
 \begin_inset Formula $E$
 \end_inset
 
-
  to the image of 
 \begin_inset Formula $G_{n}$
 \end_inset
-
 
  is of the form 
 \begin_inset Formula $p_{n}M^{k}$
 \end_inset
 
-
  for a projection 
 \begin_inset Formula $p_{n}\leq p$
 \end_inset
-
 
  in 
 \begin_inset Formula $M_{k}(M)$
 \end_inset
 
-
 .
- Indeed, each evaluation on 
+ Indeed,
+ each evaluation on 
 \begin_inset Formula $E$
 \end_inset
-
 
  is multiplication by a row 
 \begin_inset Formula $a$
 \end_inset
 
-
  over 
 \begin_inset Formula $L^{2}(M)$
 \end_inset
-
 
  with 
 \begin_inset Formula $ap=a$
 \end_inset
 
-
-, and its kernel is 
+,
+ and its kernel is 
 \begin_inset Formula $(p-\operatorname{supp}(a^{*}a))M^{k}$
 \end_inset
-
 
 .
  Since the images of the 
 \begin_inset Formula $G_{n}$
 \end_inset
 
-
  increase to 
 \begin_inset Formula $G$
 \end_inset
 
-
-, we have 
+,
+ we have 
 \begin_inset Formula $p_{n}\downarrow0$
 \end_inset
-
 
 .
  Pullback along 
 \begin_inset Formula $G_{n}\to G$
 \end_inset
 
-
  embeds 
 \begin_inset Formula $E/p_{n}M^{k}$
 \end_inset
-
 
  into 
 \begin_inset Formula $Z^{1}(G_{n},\mathcal{H})$
 \end_inset
 
-
 .
  Thus by normality of the trace,
-
 \begin_inset Formula 
 \[
 \dim_{M}E=\lim_{n\to\infty}\dim_{M}(E/p_{n}M^{k})\leq\liminf_{n\to\infty}\dim_{M}Z^{1}(G_{n},\mathcal{H})\leq1.
@@ -8089,12 +8086,9 @@ Put
 
 \end_inset
 
-
-
 Taking the supremum over 
 \begin_inset Formula $E$
 \end_inset
-
 
  gives 
 \begin_inset Formula $\dim_{M}Z^{1}(G,\mathcal{H})\leq1$
@@ -10960,6 +10954,73 @@ literal "true"
 
 ,
  arXiv:2610.19590v2 (2026).
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "VoiII"
+literal "false"
+
+\end_inset
+
+ D.
+\begin_inset space ~
+\end_inset
+
+Voiculescu,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{The analogues of entropy and of Fisher's information measure in free probability theory, II}"
+target "https://doi.org/10.1007/BF01231539"
+literal "true"
+
+\end_inset
+
+,
+ Invent.
+ Math.
+ 
+\series bold
+118
+\series default
+ (1994),
+ 411–440.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "VoiIII"
+literal "false"
+
+\end_inset
+
+ D.
+\begin_inset space ~
+\end_inset
+
+Voiculescu,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{The analogues of entropy and of Fisher's information measure in free probability theory III: The absence of Cartan subalgebras}"
+target "https://doi.org/10.1007/BF02246772"
+literal "true"
+
+\end_inset
+
+,
+ Geom.
+ Funct.
+ Anal.
+ 
+\series bold
+6
+\series default
+ (1996),
+ 172–199.
 \end_layout
 
 \begin_layout Bibliography

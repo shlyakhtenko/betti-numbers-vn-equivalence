@@ -2,8 +2,9 @@
   "date": "28 December 2026",
   "pages": 22,
   "manuscript": {
-    "paper/Microstates.lyx": "31eea23ba0dfd7cfaa51a8ac9f0ad9fbb752d3a94d6791614ff95c58b1f5ce18",
-    "paper/Microstates.tex": "419bdc23b770903cc2e9752afbe4f191950891c29fa15d3ab1278440958e5dbb"
+    "paper/Microstates.lyx": "acae856b22d3206d3c9121004eb119dab3691bb120d8da1bc9478703c43af81d",
+    "paper/Microstates.tex": "5ab9712cbfe3d4a576c4e7cb4e9965258960c11f80797b061c04b122266a74b4",
+    "paper/Microstates.pdf": "d165fe13cbc21dd844742f0c1bb33cdf2752989a886dd8445ff9bf336df1d939"
   },
   "priority": [
     "4.3",
@@ -194,8 +195,8 @@
           102
         ],
         [
-          169,
-          186
+          171,
+          188
         ]
       ],
       "formula": "",
@@ -325,11 +326,11 @@
       "source": [
         [
           154,
-          167
+          169
         ],
         [
-          1162,
-          1208
+          1164,
+          1210
         ]
       ],
       "formula": "δ₀(X) = δ₀(ℂG) = 1 + β₁⁽²⁾(G)",
@@ -374,12 +375,12 @@
       ],
       "source": [
         [
-          216,
-          226
+          218,
+          228
         ],
         [
-          496,
-          501
+          498,
+          503
         ]
       ],
       "formula": "∑_h μ_X(h) = ∑_{g,j} τ(X_{g,j}* X_{g,j})",
@@ -404,8 +405,8 @@
       ],
       "source": [
         [
-          440,
-          466
+          442,
+          468
         ]
       ],
       "formula": "Z¹(G, λ) = ker 𝒥",
@@ -443,12 +444,12 @@
       ],
       "source": [
         [
-          467,
-          468
+          469,
+          470
         ],
         [
-          478,
-          485
+          480,
+          487
         ]
       ],
       "formula": "c_j(q(i)) = A_{i,j} δₑ",
@@ -489,8 +490,8 @@
       ],
       "source": [
         [
-          467,
-          476
+          469,
+          478
         ]
       ],
       "formula": "Tr_G P = 1 + β₁⁽²⁾(q)",
@@ -534,8 +535,8 @@
           102
         ],
         [
-          467,
-          476
+          469,
+          478
         ]
       ],
       "formula": "Tr_G P = 1 + β₁⁽²⁾(G)     for infinite G",
@@ -565,8 +566,8 @@
       ],
       "source": [
         [
-          705,
-          713
+          707,
+          715
         ]
       ],
       "formula": "0 ≤ X ≤ P     ·     Tr_G(P − X) ≤ b",
@@ -601,8 +602,8 @@
       ],
       "source": [
         [
-          741,
-          752
+          743,
+          754
         ]
       ],
       "formula": "A = ∑_{n≥1} 2⁻ⁿ X_{nK/2}",
@@ -639,12 +640,12 @@
       ],
       "source": [
         [
-          502,
-          510
+          504,
+          512
         ],
         [
-          705,
-          752
+          707,
+          754
         ]
       ],
       "formula": "ℒ_{μ_A} ≤ K ℒ_F     ·     Tr_G(P − A) ≤ C_𝒥 / K",
@@ -687,8 +688,8 @@
       ],
       "source": [
         [
-          517,
-          561
+          519,
+          563
         ]
       ],
       "formula": "",
@@ -741,8 +742,8 @@
       ],
       "source": [
         [
-          566,
-          615
+          568,
+          617
         ]
       ],
       "formula": "∑_h (exp(ψ(h)) − 1) μ_X(h) ≤ Tr_G(X − X²) ≤ Tr_G(P − X)",
@@ -788,8 +789,8 @@
       ],
       "source": [
         [
-          620,
-          654
+          622,
+          656
         ]
       ],
       "formula": "Tr_G(P − X) ≤ r ∑_{g∈Y} (1 − q_g)",
@@ -848,8 +849,8 @@
       ],
       "source": [
         [
-          658,
-          703
+          660,
+          705
         ]
       ],
       "formula": "1 − exp(−ψ(g)) ≤ 1 − q_g ≤ √(2ψ(g))",
@@ -885,12 +886,12 @@
       ],
       "source": [
         [
-          339,
-          345
+          341,
+          347
         ],
         [
-          753,
-          761
+          755,
+          763
         ]
       ],
       "formula": "",
@@ -955,24 +956,24 @@
       ],
       "source": [
         [
-          260,
-          266
+          262,
+          268
         ],
         [
-          331,
-          337
+          333,
+          339
         ],
         [
-          766,
-          778
+          768,
+          780
         ],
         [
-          779,
-          791
+          781,
+          793
         ],
         [
-          945,
-          976
+          947,
+          978
         ]
       ],
       "formula": "Φₜ(g) = g + i√t ∑ⱼ (Δ(cⱼ(g)) # Sⱼ)g + O(t) in L²",
@@ -1140,8 +1141,8 @@
       ],
       "source": [
         [
-          808,
-          850
+          810,
+          852
         ]
       ],
       "formula": "",
@@ -1192,8 +1193,8 @@
       ],
       "source": [
         [
-          862,
-          893
+          864,
+          895
         ]
       ],
       "formula": "½ ‖ρ(g)e − e‖² = dist₂(V_g(t), D)²",
@@ -1264,12 +1265,12 @@
       ],
       "source": [
         [
-          323,
-          329
+          325,
+          331
         ],
         [
-          894,
-          943
+          896,
+          945
         ]
       ],
       "formula": "ℬₜ = 𝒲ₜ",
@@ -1336,8 +1337,8 @@
       ],
       "source": [
         [
-          977,
-          1007
+          979,
+          1009
         ]
       ],
       "formula": "ℙ_g(Jₜ = ∞) = dist₂(V_g(t), ℬₜ)²",
@@ -1463,12 +1464,12 @@
       ],
       "source": [
         [
-          1010,
-          1038
+          1012,
+          1040
         ],
         [
-          1040,
-          1161
+          1042,
+          1163
         ]
       ],
       "formula": "δ₀(X) ≥ rank_B T",
@@ -1518,8 +1519,8 @@
       ],
       "source": [
         [
-          1210,
-          1238
+          1212,
+          1240
         ]
       ],
       "formula": "",
@@ -1552,8 +1553,8 @@
       ],
       "source": [
         [
-          1210,
-          1238
+          1212,
+          1240
         ]
       ],
       "formula": "",
@@ -1584,8 +1585,8 @@
       ],
       "source": [
         [
-          1239,
-          1260
+          1241,
+          1262
         ]
       ],
       "formula": "",
@@ -1636,12 +1637,12 @@
           124
         ],
         [
-          1262,
-          1275
+          1264,
+          1277
         ],
         [
-          1331,
-          1348
+          1333,
+          1350
         ]
       ],
       "anchors": {}
@@ -1652,7 +1653,7 @@
       "ref": "Theorem B · Theorem 5.1",
       "title": "Two groups with the same free group factor",
       "claim": "Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.",
-      "todo": "Construct the path shapes and potentials from an invariant random spanning tree. Then use sparse marks to obtain almost invariant root distributions and hence an invariant mean.",
+      "todo": "Apply the outgoing bound to a forest directed toward sparse marks. Bound the probability of a discarded edge and obtain an invariant mean from root distributions.",
       "deps": [
         "Bprime"
       ],
@@ -1681,9 +1682,14 @@
         "ExceptionalPaths",
         "TreeDivergence",
         "PathBudget",
-        "TreeConstraints"
+        "TreeConstraints",
+        "TreePotential",
+        "ShapeChoice",
+        "TreeRoute",
+        "RouteValue",
+        "TreeLabels"
       ],
-      "proved": "TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths.",
+      "proved": "TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths. TreeLabels.bound proves the outgoing probability bound for finite equivariantly labeled edges of an invariant random tree. The potential and measurable walk constructions are proved directly.",
       "endpoints": [],
       "formula": "",
       "pages": "1, 16–17",
@@ -1693,12 +1699,12 @@
           124
         ],
         [
-          1262,
-          1275
+          1264,
+          1277
         ],
         [
-          1331,
-          1348
+          1333,
+          1350
         ]
       ],
       "anchors": {
@@ -1883,16 +1889,16 @@
       "pages": "16–18, 20–21",
       "source": [
         [
-          1277,
-          1311
+          1279,
+          1313
         ],
         [
-          1419,
-          1451
+          1421,
+          1453
         ],
         [
-          1610,
-          1692
+          1612,
+          1694
         ]
       ],
       "anchors": {
@@ -1942,12 +1948,12 @@
       "pages": "17–18",
       "source": [
         [
-          1313,
-          1320
+          1315,
+          1322
         ],
         [
-          1384,
-          1417
+          1386,
+          1419
         ]
       ],
       "anchors": {
@@ -1988,12 +1994,12 @@
       "pages": "17",
       "source": [
         [
-          1323,
-          1329
+          1325,
+          1331
         ],
         [
-          1352,
-          1382
+          1354,
+          1384
         ]
       ],
       "anchors": {
@@ -2024,8 +2030,8 @@
       "pages": "17",
       "source": [
         [
-          1339,
-          1347
+          1341,
+          1349
         ]
       ],
       "anchors": {}
@@ -2182,8 +2188,8 @@
       "pages": "18–19",
       "source": [
         [
-          1453,
-          1479
+          1455,
+          1481
         ]
       ],
       "anchors": {
@@ -2277,8 +2283,8 @@
       "pages": "19–20",
       "source": [
         [
-          1480,
-          1608
+          1482,
+          1610
         ]
       ],
       "anchors": {

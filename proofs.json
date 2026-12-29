@@ -1,7 +1,7 @@
 {
   "toolchain": "leanprover/lean4:v4.30.0",
   "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
-  "sha256": "dc4b2b6bf807e407b87c7c064ceaa680f81259cc5672859d0cc43b0d59070def",
+  "sha256": "1e906451d3a6f8f7852366d4700a52b2e700087cab3dd73f93bfda5388f00129",
   "reuse": "e631363ef3f3aa9360db4d58a9c0daba19233dc4",
   "theorems": {
     "Microstates.AbelianApproximation.model": {
@@ -37163,6 +37163,50 @@
         "propext"
       ]
     },
+    "Microstates.RouteValue.finiteAtom": {
+      "file": "Microstates/RouteValue.lean",
+      "line": 20,
+      "root": "Microstates",
+      "signature": "Microstates.RouteValue.finiteAtom {G F : Type} [Group G] [Fintype F] (x : G) (i : Option F) :\n  Microstates.RouteValue.atom x i ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RouteValue.finite": {
+      "file": "Microstates/RouteValue.lean",
+      "line": 26,
+      "root": "Microstates",
+      "signature": "Microstates.RouteValue.finite {G F : Type} [Group G] [Fintype F] (x : G) (l : List (G × Option F × Option F)) :\n  Microstates.RouteValue.vector x l ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RouteValue.pairing": {
+      "file": "Microstates/RouteValue.lean",
+      "line": 38,
+      "root": "Microstates",
+      "signature": "Microstates.RouteValue.pairing {G F : Type} [Group G] [Fintype F]\n  (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (x k : G) (i : Option F) :\n  inner ℂ\n      ((Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator k⁻¹)) (Microstates.RouteValue.atom x i))\n      w =\n    Microstates.RouteValue.read w (x * k) i",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RouteValue.telescope": {
+      "file": "Microstates/RouteValue.lean",
+      "line": 51,
+      "root": "Microstates",
+      "signature": "Microstates.RouteValue.telescope {G F Ω : Type} [Group G] [Fintype F] (T : Ω → SimpleGraph G)\n  (label : Ω → G → G → Option F × Option F) (ω : Ω) (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (k : G)\n  (p : G → ℂ)\n  (hp :\n    ∀ (x y : G),\n      (T ω).Adj x y →\n        p (y * k) - p (x * k) =\n          Microstates.RouteValue.read w (x * k) (label ω x y).1 - Microstates.RouteValue.read w (y * k) (label ω x y).2)\n  (z x : G) (l : List (G × Option F × Option F)) (h : Microstates.TreeRoute.Valid T label ω z x l) :\n  Microstates.PathCoefficient.evaluate (Microstates.RouteValue.vector x) w l k = p (z * k) - p (x * k)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
     "Microstates.RowApproximation.in_rows": {
       "file": "Microstates/RowApproximation.lean",
       "line": 16,
@@ -38026,6 +38070,17 @@
       "line": 84,
       "root": "Microstates",
       "signature": "Microstates.Separation.simultaneous_le_weak.{u_1, u_2} {B : Type u_1} [AddCommGroup B] [Module ℝ B] [PartialOrder B]\n  [IsOrderedAddMonoid B] [TopologicalSpace B] {E : Type u_2} [TopologicalSpace E] [IsTopologicalAddGroup B]\n  [ContinuousSMul ℝ B] [LocallyConvexSpace ℝ B] [PosSMulMono ℝ B] [AddCommGroup E] [Module ℝ E]\n  [IsTopologicalAddGroup E] [ContinuousSMul ℝ E] [LocallyConvexSpace ℝ E] [OrderClosedTopology B] [SeparatingDual ℝ E]\n  {C : Set E} (hc : IsCompact (⇑(toWeakSpace ℝ E) '' C)) {f : E → B} (hf : ConvexOn ℝ C f) (hcont : Continuous f)\n  (b : B) (ht : ∀ (φ : StrongDual ℝ B), (∀ (z : B), 0 ≤ z → 0 ≤ φ z) → ∃ x ∈ C, φ (f x) ≤ φ b) : ∃ x ∈ C, f x ≤ b",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ShapeChoice.select": {
+      "file": "Microstates/ShapeChoice.lean",
+      "line": 5,
+      "root": "Microstates",
+      "signature": "Microstates.ShapeChoice.select.{u_1, u_2} {Ω : Type u_1} {J : Type u_2} [MeasurableSpace Ω] [Countable J] [Nonempty J]\n  (p : Ω → J → Prop) (hm : ∀ (j : J), MeasurableSet {ω | p ω j}) (hex : ∀ (ω : Ω), ∃ j, p ω j) :\n  ∃ shape, (∀ (ω : Ω), p ω (shape ω)) ∧ ∀ (j : J), MeasurableSet {ω | shape ω = j}",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -45788,6 +45843,68 @@
       "line": 38,
       "root": "Microstates",
       "signature": "Microstates.TreeDivergence.zero {G F : Type} [Group G] [Fintype F] (f : F → G) (h : Microstates.Examples.Vanishes G)\n  (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (hw : ∀ (x : G), inner ℂ ((Microstates.Coboundary.boundary (FreeGroup.lift f)) (Complementation.groupDelta x)) w = 0)\n  (b : G → ↥(Complementation.GroupHilbert G)) (hb : FreeComplements.IsRegularCocycle b)\n  (he : ∀ (i : F) (x : G), ↑(w.ofLp i) x = 0 ∨ ↑(b (f i)) x = ↑(w.ofLp i) x) : w = 0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeLabels.bound": {
+      "file": "Microstates/TreeLabels.lean",
+      "line": 22,
+      "root": "Microstates",
+      "signature": "Microstates.TreeLabels.bound {G F Ω : Type} [Group G] [Fintype F] [MeasurableSpace Ω] [Countable G]\n  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)\n  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) (L : Ω → G → G → Option F)\n  (hl : ∀ (x y : G) (i : Option F), MeasurableSet {ω | L ω x y = i})\n  (he : ∀ (ω : Ω) (x y k : G), L (a.act k ω) x y = L ω (x * k) (y * k)) (f : F → G) (S : F → Set Ω)\n  (hs : ∀ (i : F), MeasurableSet (S i))\n  (ha : ∀ (i : F), ∀ ω ∈ S i, (T ω).Adj 1 (f i)⁻¹ ∧ L ω 1 (f i)⁻¹ = some i ∧ L ω (f i)⁻¹ 1 = none)\n  (h : Microstates.Examples.Vanishes G) : ∑ i, a.μ (S i) ≤ 1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreePotential.append": {
+      "file": "Microstates/TreePotential.lean",
+      "line": 12,
+      "root": "Microstates",
+      "signature": "Microstates.TreePotential.append.{u_1} {G : Type u_1} {T : SimpleGraph G} (w : G → G → ℂ) {x y z : G} (p : T.Walk x y)\n  (h : T.Adj y z) : Microstates.TreePotential.integral w (p.concat h) = Microstates.TreePotential.integral w p + w y z",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreePotential.potential": {
+      "file": "Microstates/TreePotential.lean",
+      "line": 16,
+      "root": "Microstates",
+      "signature": "Microstates.TreePotential.potential.{u_1} {G : Type u_1} {T : SimpleGraph G} (w : G → G → ℂ) (root : G) (ht : T.IsTree)\n  (hw : ∀ (x y : G), T.Adj x y → w y x = -w x y) : ∃ f, ∀ (x y : G), T.Adj x y → f y - f x = w x y",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeRoute.exists_code": {
+      "file": "Microstates/TreeRoute.lean",
+      "line": 15,
+      "root": "Microstates",
+      "signature": "Microstates.TreeRoute.exists_code.{u_1, u_2, u_3} {Ω : Type u_1} {G : Type u_2} {L : Type u_3} [MeasurableSpace Ω]\n  (T : Ω → SimpleGraph G) (label : Ω → G → G → L) (ω : Ω) {x z : G} (p : (T ω).Walk x z) :\n  ∃ l, Microstates.TreeRoute.Valid T label ω z x l",
+      "axioms": []
+    },
+    "Microstates.TreeRoute.measurable": {
+      "file": "Microstates/TreeRoute.lean",
+      "line": 23,
+      "root": "Microstates",
+      "signature": "Microstates.TreeRoute.measurable.{u_1, u_2, u_3} {Ω : Type u_1} {G : Type u_2} {L : Type u_3} [MeasurableSpace Ω]\n  (T : Ω → SimpleGraph G) (label : Ω → G → G → L) (ht : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})\n  (hl : ∀ (x y : G) (l : L), MeasurableSet {ω | label ω x y = l}) (z x : G) (l : List (G × L)) :\n  MeasurableSet {ω | Microstates.TreeRoute.Valid T label ω z x l}",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeRoute.choose_route": {
+      "file": "Microstates/TreeRoute.lean",
+      "line": 32,
+      "root": "Microstates",
+      "signature": "Microstates.TreeRoute.choose_route.{u_1, u_2, u_3} {Ω : Type u_1} {G : Type u_2} {L : Type u_3} [MeasurableSpace Ω]\n  (T : Ω → SimpleGraph G) (label : Ω → G → G → L) [Countable G] [Countable L]\n  (ht : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y}) (hl : ∀ (x y : G) (l : L), MeasurableSet {ω | label ω x y = l})\n  (hc : ∀ (ω : Ω), (T ω).Connected) (x z : G) :\n  ∃ shape,\n    (∀ (ω : Ω), Microstates.TreeRoute.Valid T label ω z x (shape ω)) ∧\n      ∀ (j : List (G × L)), MeasurableSet {ω | shape ω = j}",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -88757,5 +88874,5 @@
       ]
     }
   },
-  "checked_at": "2026-12-28T17:32:54-08:00"
+  "checked_at": "2026-12-28T17:39:13-08:00"
 }
