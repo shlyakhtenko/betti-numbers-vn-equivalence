@@ -85,19 +85,19 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere}
 <defs><g id="arm" stroke="currentColor" stroke-width="1.45"><path d="M0 0H53M53 0L84 -31M53 0H97M53 0L84 31M84 -31H106M84 -31V-54M84 -31L100 -47M97 0H122M97 0L113 -16M97 0L113 16M84 31V54M84 31H106M84 31L100 47"/>
 <g fill="currentColor"><circle cx="53" r="4"/><circle cx="84" cy="-31" r="3"/><circle cx="84" cy="31" r="3"/><circle cx="97" r="3"/><circle cx="122" r="2"/></g></g></defs>
 <g transform="translate(145 92) scale(.95 .70) rotate(45)"><use href="#arm" color="#80e4bb"/><use href="#arm" color="#6797a0" transform="rotate(90)"/><use href="#arm" color="#80e4bb" transform="rotate(180)"/><use href="#arm" color="#6797a0" transform="rotate(270)"/></g><circle cx="145" cy="92" r="4" fill="white"/></svg></div>
-<div class="counts"><span><b>4457</b> active proofs</span><span><b>1186</b> Lean files with active proofs</span><span><b>31 / 31</b> active targets checked</span><span><b>0</b> partial</span>
+<div class="counts"><span><b>4456</b> active proofs</span><span><b>1186</b> Lean files with active proofs</span><span><b>31 / 31</b> active targets checked</span><span><b>0</b> partial</span>
 <a href="#rC">Theorem C ↘</a></div></div></header>
 <div class="wrap"><div class="layout">
 <aside><h3>Contents</h3><nav aria-label="Sections"><a href="#s1"><span>1</span>Main results and notation</a><a href="#s2"><span>2</span>Cocycles and the universal inequality</a><a href="#s3"><span>3</span>Free stochastic integration</a><a href="#s4"><span>4</span>The microstates dimension estimate</a><a href="#s5"><span>5</span>Proof of Theorem B</a></nav>
 <div class="audit"><h3>Verification</h3>
-<p class="fine">Last verified<br>28 Dec 2026 · 17:57 UTC-0800</p>
-<p class="fine">Git checkpoint<br>29 Dec 2026 · 01:57:14 UTC</p>
+<p class="fine">Last verified<br>28 Dec 2026 · 18:06 UTC-0800</p>
+<p class="fine">Git checkpoint<br>29 Dec 2026 · 02:06:35 UTC</p>
 <p><b>Lean 4.30.0</b> · Build passed<br>Mathlib <code>c5ea00351c</code></p>
-<p>The axiom audit covers all 8144 public theorems in the active build, including 3687 reused theorems from 559 files. All 560 upstream source files are stored in Git and checked against their recorded hashes. The header counts proofs from Sections 1–5 and the distinct Lean files containing them. Open a row to inspect its assumptions, Lean source and dependencies.</p>
+<p>The axiom audit covers all 8143 public theorems in the active build, including 3687 reused theorems from 559 files. All 560 upstream source files are stored in Git and checked against their recorded hashes. The header counts proofs from Sections 1–5 and the distinct Lean files containing them. Open a row to inspect its assumptions, Lean source and dependencies.</p>
 <p><b>Reading the totals</b></p><p>The header counts public theorems and active manuscript targets separately. A partial target has checked steps and open obligations. Theorem C and Theorem 4.2 count once. See <a href="#r2.4">Lemma 2.4</a> for the vector form of the universal inequality.</p>
 <p><a href="#rB">Theorem B</a> is restated as Theorem 5.1. Its two examples use the same stages with different connecting maps.</p>
 <p><b>Next step</b></p><p>All targets are checked.</p>
-<p class="fine">Lean source fingerprint<br><code>95fe04f4a7dc377f</code></p></div>
+<p class="fine">Lean source fingerprint<br><code>23e10c26795dd3f8</code></p></div>
 </aside>
 <main>
 <div class="tools"><input type="search" id="query" placeholder="Search by number, topic or Lean name" aria-label="Search statements">
@@ -53370,8 +53370,8 @@ def Exhaustion (G : Type) [Group G] : Prop :=
 def Pair (Λ Γ : Type) [Group Λ] [Group Γ] : Prop :=
   Common Λ ∧ Common Γ ∧ Group.FG Λ ∧ ¬ Presented Λ ∧ Exhaustion Γ
 
--- Examples.TheoremBPrime  · line 40
-def TheoremBPrime : Prop := ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ
+-- Examples.ExistsPair  · line 40
+def ExistsPair : Prop := ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ
 
 -- FactorICC.u  · line 22
 def u (g : G) : Alg G := (regular G g).val
@@ -53522,7 +53522,7 @@ def Criterion : Prop :=
 
 -- Treeability.TheoremB  · line 21
 def TheoremB : Prop :=
-  ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ</pre></details><h3 style="margin-top:18px">Lean declarations · 146</h3><details class="code"><summary><code>LimitStages.next</code></summary>
+  ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ</pre></details><h3 style="margin-top:18px">Lean declarations · 145</h3><details class="code"><summary><code>LimitStages.next</code></summary>
 <div class="source">Microstates/LimitStages.lean · line 11 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.LimitStages.next.{u} {G : ℕ → Type u} [(i : ℕ) → Group (G i)] (ρ : (i j : ℕ) → i ≤ j → G i →* G j)
   [DirectedSystem G fun x1 x2 x3 =&gt; ⇑(ρ x1 x2 x3)] (n : ℕ) (x : G n) :
@@ -53675,13 +53675,13 @@ def TheoremB : Prop :=
   (g : Microstates.Examples.Common (DirectLimit Microstates.StageModel.G σ))
   (onto : ∀ (n : ℕ), Function.Surjective ⇑(ρ n (n + 1) ⋯)) (into : ∀ (n : ℕ), Function.Injective ⇑(σ n (n + 1) ⋯))
   (proper : ∀ (n : ℕ), ¬Function.Surjective ⇑(σ n (n + 1) ⋯))
-  (np : ¬Microstates.Examples.Presented (DirectLimit Microstates.StageModel.G ρ)) : Microstates.Examples.TheoremBPrime</pre>
+  (np : ¬Microstates.Examples.Presented (DirectLimit Microstates.StageModel.G ρ)) : Microstates.Examples.ExistsPair</pre>
 <h3>Proof source</h3><pre>theorem assemble
     (l : Common (DirectLimit G ρ)) (g : Common (DirectLimit G σ))
     (onto : ∀ n, Function.Surjective (ρ n (n+1) (Nat.le_succ n)))
     (into : ∀ n, Function.Injective (σ n (n+1) (Nat.le_succ n)))
     (proper : ∀ n, ¬ Function.Surjective (σ n (n+1) (Nat.le_succ n)))
-    (np : ¬ Presented (DirectLimit G ρ)) : TheoremBPrime :=
+    (np : ¬ Presented (DirectLimit G ρ)) : ExistsPair :=
   ⟨DirectLimit G ρ,DirectLimit G σ,inferInstance,inferInstance,l,g,
     generated ρ onto,np,exhaustion σ into proper⟩</pre></details><details class="code"><summary><code>FactorICC.free</code></summary>
 <div class="source">Microstates/FactorICC.lean · line 19 · Axioms · Classical.choice, Quot.sound, propext</div>
@@ -53759,9 +53759,9 @@ def TheoremB : Prop :=
   exact zero_ne_one he</pre></details><details class="code"><summary><code>Prime.pair</code></summary>
 <div class="source">Microstates/Prime.lean · line 11 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.Prime.pair (connecting : Microstates.ConnectingResult.Statement)
-  (inv : Microstates.Presentation.Invariance) : Microstates.Examples.TheoremBPrime</pre>
+  (inv : Microstates.Presentation.Invariance) : Microstates.Examples.ExistsPair</pre>
 <h3>Proof source</h3><pre>theorem pair (connecting : ConnectingResult.Statement)
-    (inv : Presentation.Invariance) : TheoremBPrime := by
+    (inv : Presentation.Invariance) : ExistsPair := by
   obtain ⟨⟨init⟩,onto,into⟩ := ConnectingResult.criterion.mp connecting
   obtain ⟨r,s,hr,hs,⟨φ⟩,⟨ψ⟩⟩ := Passage.tracial init onto into
   letI : ∀ n, Group.ResiduallyFinite (G n) := Residual.stages
@@ -53966,10 +53966,10 @@ def TheoremB : Prop :=
     rw [successor]
     exact (h n).2
   obtain ⟨n,f,hf⟩ := LimitLift.retract (maps r) (LimitStages.quotient (maps r) sur) pres
-  exact UnboundedFinite.impossible r (fun i =&gt; (h i).1) n f hf.injective</pre></details><details class="code"><summary><code>DirectPrime.pair</code> · endpoint</summary>
+  exact UnboundedFinite.impossible r (fun i =&gt; (h i).1) n f hf.injective</pre></details><details class="code"><summary><code>DirectPrime.pair</code></summary>
 <div class="source">Microstates/DirectPrime.lean · line 18 · Axioms · Classical.choice, Quot.sound, propext</div>
-<h3>Elaborated statement</h3><pre class="tex">Microstates.DirectPrime.pair : Microstates.Examples.TheoremBPrime</pre>
-<h3>Proof source</h3><pre>theorem pair : TheoremBPrime := by
+<h3>Elaborated statement</h3><pre class="tex">Microstates.DirectPrime.pair : Microstates.Examples.ExistsPair</pre>
+<h3>Proof source</h3><pre>theorem pair : ExistsPair := by
   obtain ⟨r,s,hr,hs,⟨φ⟩,⟨ψ⟩⟩ := ConnectingLimits.tracial
   letI : ∀ n, Group.ResiduallyFinite (G n) := Residual.stages
   have l := ExampleLimits.shared (maps r) (FactorICC.icc φ) ⟨φ⟩
@@ -53986,7 +53986,7 @@ def TheoremB : Prop :=
     exact (hs n).2.1
   · intro n
     rw [successor]
-    exact (hs n).2.2</pre></details><details class="code"><summary><code>DirectPrime.numerical</code> · endpoint</summary>
+    exact (hs n).2.2</pre></details><details class="code"><summary><code>DirectPrime.numerical</code></summary>
 <div class="source">Microstates/DirectPrime.lean · line 37 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.DirectPrime.numerical :
   ∃ Λ Γ x x_1,
@@ -54000,25 +54000,19 @@ def TheoremB : Prop :=
   ¬Microstates.Treeability.Amenable G</pre>
 <h3>Proof source</h3><pre>theorem nonamenable (G : Type) [Group G] (h : Common G) : ¬ Amenable G := by
   obtain ⟨p⟩ := h.factor
-  exact MeanTransfer.nonamenable p</pre></details><details class="code"><summary><code>Treeability.forget</code></summary>
+  exact MeanTransfer.nonamenable p</pre></details><details class="code"><summary><code>Treeability.upgrade</code></summary>
 <div class="source">Microstates/Treeability.lean · line 24 · Axioms · Classical.choice, Quot.sound, propext</div>
-<h3>Elaborated statement</h3><pre class="tex">Microstates.Treeability.forget (Treeable : (G : Type) → [Group G] → Prop)
-  (b : Microstates.Treeability.TheoremB Treeable) : Microstates.Examples.TheoremBPrime</pre>
-<h3>Proof source</h3><pre>theorem forget (b : TheoremB Treeable) : TheoremBPrime := by
-  obtain ⟨Λ,Γ,l,g,p,_⟩ := b
-  exact ⟨Λ,Γ,l,g,p⟩</pre></details><details class="code"><summary><code>Treeability.upgrade</code></summary>
-<div class="source">Microstates/Treeability.lean · line 28 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.Treeability.upgrade (Treeable : (G : Type) → [Group G] → Prop)
-  (criterion : Microstates.Treeability.Criterion Treeable) (b : Microstates.Examples.TheoremBPrime) :
+  (criterion : Microstates.Treeability.Criterion Treeable) (b : Microstates.Examples.ExistsPair) :
   Microstates.Treeability.TheoremB Treeable</pre>
 <h3>Proof source</h3><pre>theorem upgrade (criterion : Criterion Treeable)
-    (b : TheoremBPrime) : TheoremB Treeable := by
+    (b : ExistsPair) : TheoremB Treeable := by
   obtain ⟨Λ,Γ,l,g,p⟩ := b
   have exclude (G : Type) [Group G] (h : Common G) : ¬ Treeable G := by
     letI := h.countable
     exact fun t =&gt; nonamenable G h (criterion G h.zero t)
   exact ⟨Λ,Γ,l,g,p,exclude Λ p.1,exclude Γ p.2.1⟩</pre></details><details class="code"><summary><code>Treeability.from_connecting</code></summary>
-<div class="source">Microstates/Treeability.lean · line 36 · Axioms · Classical.choice, Quot.sound, propext</div>
+<div class="source">Microstates/Treeability.lean · line 32 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.Treeability.from_connecting (Treeable : (G : Type) → [Group G] → Prop)
   (criterion : Microstates.Treeability.Criterion Treeable) (connecting : Microstates.ConnectingResult.Statement)
   (inv : Microstates.Presentation.Invariance) : Microstates.Treeability.TheoremB Treeable</pre>
@@ -60983,9 +60977,9 @@ def change : G n →* G n :=
 <div class="source">Microstates/AbsoluteStage.lean · line 49 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.AbsoluteStage.pair (h : Microstates.AbsoluteStage.Models)
   (init : Microstates.StageIdentification.Iso (Microstates.StageModel.G 0) Microstates.Passage.FreeTwo)
-  (inv : Microstates.Presentation.Invariance) : Microstates.Examples.TheoremBPrime</pre>
+  (inv : Microstates.Presentation.Invariance) : Microstates.Examples.ExistsPair</pre>
 <h3>Proof source</h3><pre>theorem pair (h : Models) (init : Iso (G 0) Passage.FreeTwo)
-    (inv : Presentation.Invariance) : Examples.TheoremBPrime :=
+    (inv : Presentation.Invariance) : Examples.ExistsPair :=
   Prime.pair (connecting h init) inv</pre></details><details class="code"><summary><code>AttachFree.central</code></summary>
 <div class="source">Microstates/AttachFree.lean · line 20 · Axioms · Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.AttachFree.central {D P G I : Type} [Group D] [Group P] [Group G] {a : D →* P} {p : P →* G} {x : I → G}
@@ -68446,10 +68440,10 @@ def flips (n : ℕ) := (base r n).comp (D (n+3) n).subtype</pre></details><h3 st
     beta (Limit r) = 0 :=
   vanishing.mpr (LimitCohomology.vanishes r hr)</pre></details><details class="code"><summary><code>LimitBetti.examples</code></summary>
 <div class="source">Microstates/LimitBetti.lean · line 11 · Axioms · Classical.choice, Quot.sound, propext</div>
-<h3>Elaborated statement</h3><pre class="tex">Microstates.LimitBetti.examples (b : Microstates.Examples.TheoremBPrime) :
+<h3>Elaborated statement</h3><pre class="tex">Microstates.LimitBetti.examples (b : Microstates.Examples.ExistsPair) :
   ∃ Λ Γ x x_1,
     Microstates.Examples.Pair Λ Γ ∧ Microstates.RestrictionBetti.beta Λ = 0 ∧ Microstates.RestrictionBetti.beta Γ = 0</pre>
-<h3>Proof source</h3><pre>theorem examples (b : TheoremBPrime) :
+<h3>Proof source</h3><pre>theorem examples (b : ExistsPair) :
     ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ),
       Pair Λ Γ ∧ beta Λ = 0 ∧ beta Γ = 0 := by
   obtain ⟨Λ,Γ,l,g,p⟩ := b

@@ -9,7 +9,7 @@ namespace Microstates.Prime
 open StageModel StageIdentification ChooseSystem Passage StageChain Examples
 
 theorem pair (connecting : ConnectingResult.Statement)
-    (inv : Presentation.Invariance) : TheoremBPrime := by
+    (inv : Presentation.Invariance) : ExistsPair := by
   obtain ⟨⟨init⟩,onto,into⟩ := ConnectingResult.criterion.mp connecting
   obtain ⟨r,s,hr,hs,⟨φ⟩,⟨ψ⟩⟩ := Passage.tracial init onto into
   letI : ∀ n, Group.ResiduallyFinite (G n) := Residual.stages

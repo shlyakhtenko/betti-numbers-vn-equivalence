@@ -35,7 +35,7 @@ theorem assemble
     (onto : ∀ n, Function.Surjective (ρ n (n+1) (Nat.le_succ n)))
     (into : ∀ n, Function.Injective (σ n (n+1) (Nat.le_succ n)))
     (proper : ∀ n, ¬ Function.Surjective (σ n (n+1) (Nat.le_succ n)))
-    (np : ¬ Presented (DirectLimit G ρ)) : TheoremBPrime :=
+    (np : ¬ Presented (DirectLimit G ρ)) : ExistsPair :=
   ⟨DirectLimit G ρ,DirectLimit G σ,inferInstance,inferInstance,l,g,
     generated ρ onto,np,exhaustion σ into proper⟩
 

@@ -5,7 +5,7 @@ import Microstates.FreeICC
 import Microstates.LimitStages
 import Microstates.StageFinite
 
-/-! Theorem B′ has no measured equivalence relation hypotheses. -/
+/-! Group properties used in the construction for Theorem B. -/
 namespace Microstates.Examples
 open Complementation FreeComplements LocalModels StageIdentification StageModel
 open LimitModels LimitStages
@@ -37,7 +37,7 @@ structure Common (G : Type) [Group G] : Prop where
 def Pair (Λ Γ : Type) [Group Λ] [Group Γ] : Prop :=
   Common Λ ∧ Common Γ ∧ Group.FG Λ ∧ ¬ Presented Λ ∧ Exhaustion Γ
 
-def TheoremBPrime : Prop := ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ
+def ExistsPair : Prop := ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ
 
 theorem common {G : Type} [Group G] [Countable G]
     (icc : ∀ g : G, g ≠ 1 → (FreeICC.conjugates g).Infinite)

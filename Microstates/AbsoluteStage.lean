@@ -47,7 +47,7 @@ theorem connecting (h : Models) (init : Iso (G 0) Passage.FreeTwo) :
   RelativeStage.connecting (relative h) init
 
 theorem pair (h : Models) (init : Iso (G 0) Passage.FreeTwo)
-    (inv : Presentation.Invariance) : Examples.TheoremBPrime :=
+    (inv : Presentation.Invariance) : Examples.ExistsPair :=
   Prime.pair (connecting h init) inv
 
 end Microstates.AbsoluteStage

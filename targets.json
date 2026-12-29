@@ -1671,9 +1671,7 @@
       "endpoints": [
         "RandomTree.examples",
         "RandomTree.numerical",
-        "RandomTree.criterion",
-        "DirectPrime.pair",
-        "DirectPrime.numerical"
+        "RandomTree.criterion"
       ],
       "formula": "",
       "pages": "1, 16–17",

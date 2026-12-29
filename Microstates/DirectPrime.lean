@@ -15,7 +15,7 @@ theorem exclude (r : ∀ n, Step n) (h : ∀ n, quotient n (r n)) :
   obtain ⟨n,f,hf⟩ := LimitLift.retract (maps r) (LimitStages.quotient (maps r) sur) pres
   exact UnboundedFinite.impossible r (fun i => (h i).1) n f hf.injective
 
-theorem pair : TheoremBPrime := by
+theorem pair : ExistsPair := by
   obtain ⟨r,s,hr,hs,⟨φ⟩,⟨ψ⟩⟩ := ConnectingLimits.tracial
   letI : ∀ n, Group.ResiduallyFinite (G n) := Residual.stages
   have l := ExampleLimits.shared (maps r) (FactorICC.icc φ) ⟨φ⟩

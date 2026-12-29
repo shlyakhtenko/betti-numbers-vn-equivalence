@@ -57,7 +57,7 @@ class Checks(unittest.TestCase):
     def test_prime_independent_of_treeability(self):
         self.assertNotIn("Bprime", self.lookup)
         self.assertIn("RandomTree.examples", self.lookup["B"]["endpoints"])
-        self.assertIn("DirectPrime.pair", self.lookup["B"]["endpoints"])
+        self.assertIn("Microstates.DirectPrime.pair", self.lookup["B"]["names"])
         pending = ["DirectPrime"]
         seen = set()
         while pending:

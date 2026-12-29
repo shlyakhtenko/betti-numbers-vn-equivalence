@@ -1,7 +1,7 @@
 {
   "toolchain": "leanprover/lean4:v4.30.0",
   "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
-  "sha256": "95fe04f4a7dc377f68a2250c9c8fd46ac8ebae9150d613e7a1860000d5924e2d",
+  "sha256": "23e10c26795dd3f8fbf5ac32ce7cae98046b707157f4e0c4aa7bc561e2b18a31",
   "reuse": "e631363ef3f3aa9360db4d58a9c0daba19233dc4",
   "theorems": {
     "Microstates.AbelianApproximation.model": {
@@ -140,7 +140,7 @@
       "file": "Microstates/AbsoluteStage.lean",
       "line": 49,
       "root": "Microstates",
-      "signature": "Microstates.AbsoluteStage.pair (h : Microstates.AbsoluteStage.Models)\n  (init : Microstates.StageIdentification.Iso (Microstates.StageModel.G 0) Microstates.Passage.FreeTwo)\n  (inv : Microstates.Presentation.Invariance) : Microstates.Examples.TheoremBPrime",
+      "signature": "Microstates.AbsoluteStage.pair (h : Microstates.AbsoluteStage.Models)\n  (init : Microstates.StageIdentification.Iso (Microstates.StageModel.G 0) Microstates.Passage.FreeTwo)\n  (inv : Microstates.Presentation.Invariance) : Microstates.Examples.ExistsPair",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -13126,7 +13126,7 @@
       "file": "Microstates/DirectPrime.lean",
       "line": 18,
       "root": "Microstates",
-      "signature": "Microstates.DirectPrime.pair : Microstates.Examples.TheoremBPrime",
+      "signature": "Microstates.DirectPrime.pair : Microstates.Examples.ExistsPair",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -15127,7 +15127,7 @@
       "file": "Microstates/ExampleLimits.lean",
       "line": 33,
       "root": "Microstates",
-      "signature": "Microstates.ExampleLimits.assemble (ρ : (i j : ℕ) → i ≤ j → Microstates.StageModel.G i →* Microstates.StageModel.G j)\n  [DirectedSystem Microstates.StageModel.G fun x1 x2 x3 => ⇑(ρ x1 x2 x3)]\n  (σ : (i j : ℕ) → i ≤ j → Microstates.StageModel.G i →* Microstates.StageModel.G j)\n  [DirectedSystem Microstates.StageModel.G fun x1 x2 x3 => ⇑(σ x1 x2 x3)]\n  (l : Microstates.Examples.Common (DirectLimit Microstates.StageModel.G ρ))\n  (g : Microstates.Examples.Common (DirectLimit Microstates.StageModel.G σ))\n  (onto : ∀ (n : ℕ), Function.Surjective ⇑(ρ n (n + 1) ⋯)) (into : ∀ (n : ℕ), Function.Injective ⇑(σ n (n + 1) ⋯))\n  (proper : ∀ (n : ℕ), ¬Function.Surjective ⇑(σ n (n + 1) ⋯))\n  (np : ¬Microstates.Examples.Presented (DirectLimit Microstates.StageModel.G ρ)) : Microstates.Examples.TheoremBPrime",
+      "signature": "Microstates.ExampleLimits.assemble (ρ : (i j : ℕ) → i ≤ j → Microstates.StageModel.G i →* Microstates.StageModel.G j)\n  [DirectedSystem Microstates.StageModel.G fun x1 x2 x3 => ⇑(ρ x1 x2 x3)]\n  (σ : (i j : ℕ) → i ≤ j → Microstates.StageModel.G i →* Microstates.StageModel.G j)\n  [DirectedSystem Microstates.StageModel.G fun x1 x2 x3 => ⇑(σ x1 x2 x3)]\n  (l : Microstates.Examples.Common (DirectLimit Microstates.StageModel.G ρ))\n  (g : Microstates.Examples.Common (DirectLimit Microstates.StageModel.G σ))\n  (onto : ∀ (n : ℕ), Function.Surjective ⇑(ρ n (n + 1) ⋯)) (into : ∀ (n : ℕ), Function.Injective ⇑(σ n (n + 1) ⋯))\n  (proper : ∀ (n : ℕ), ¬Function.Surjective ⇑(σ n (n + 1) ⋯))\n  (np : ¬Microstates.Examples.Presented (DirectLimit Microstates.StageModel.G ρ)) : Microstates.Examples.ExistsPair",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -24218,7 +24218,7 @@
       "file": "Microstates/LimitBetti.lean",
       "line": 11,
       "root": "Microstates",
-      "signature": "Microstates.LimitBetti.examples (b : Microstates.Examples.TheoremBPrime) :\n  ∃ Λ Γ x x_1,\n    Microstates.Examples.Pair Λ Γ ∧ Microstates.RestrictionBetti.beta Λ = 0 ∧ Microstates.RestrictionBetti.beta Γ = 0",
+      "signature": "Microstates.LimitBetti.examples (b : Microstates.Examples.ExistsPair) :\n  ∃ Λ Γ x x_1,\n    Microstates.Examples.Pair Λ Γ ∧ Microstates.RestrictionBetti.beta Λ = 0 ∧ Microstates.RestrictionBetti.beta Γ = 0",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -32754,7 +32754,7 @@
       "file": "Microstates/Prime.lean",
       "line": 11,
       "root": "Microstates",
-      "signature": "Microstates.Prime.pair (connecting : Microstates.ConnectingResult.Statement)\n  (inv : Microstates.Presentation.Invariance) : Microstates.Examples.TheoremBPrime",
+      "signature": "Microstates.Prime.pair (connecting : Microstates.ConnectingResult.Statement)\n  (inv : Microstates.Presentation.Invariance) : Microstates.Examples.ExistsPair",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -46336,22 +46336,11 @@
         "propext"
       ]
     },
-    "Microstates.Treeability.forget": {
+    "Microstates.Treeability.upgrade": {
       "file": "Microstates/Treeability.lean",
       "line": 24,
       "root": "Microstates",
-      "signature": "Microstates.Treeability.forget (Treeable : (G : Type) → [Group G] → Prop)\n  (b : Microstates.Treeability.TheoremB Treeable) : Microstates.Examples.TheoremBPrime",
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ]
-    },
-    "Microstates.Treeability.upgrade": {
-      "file": "Microstates/Treeability.lean",
-      "line": 28,
-      "root": "Microstates",
-      "signature": "Microstates.Treeability.upgrade (Treeable : (G : Type) → [Group G] → Prop)\n  (criterion : Microstates.Treeability.Criterion Treeable) (b : Microstates.Examples.TheoremBPrime) :\n  Microstates.Treeability.TheoremB Treeable",
+      "signature": "Microstates.Treeability.upgrade (Treeable : (G : Type) → [Group G] → Prop)\n  (criterion : Microstates.Treeability.Criterion Treeable) (b : Microstates.Examples.ExistsPair) :\n  Microstates.Treeability.TheoremB Treeable",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -46360,7 +46349,7 @@
     },
     "Microstates.Treeability.from_connecting": {
       "file": "Microstates/Treeability.lean",
-      "line": 36,
+      "line": 32,
       "root": "Microstates",
       "signature": "Microstates.Treeability.from_connecting (Treeable : (G : Type) → [Group G] → Prop)\n  (criterion : Microstates.Treeability.Criterion Treeable) (connecting : Microstates.ConnectingResult.Statement)\n  (inv : Microstates.Presentation.Invariance) : Microstates.Treeability.TheoremB Treeable",
       "axioms": [
@@ -89266,5 +89255,5 @@
       ]
     }
   },
-  "checked_at": "2026-12-28T17:57:07-08:00"
+  "checked_at": "2026-12-28T18:06:24-08:00"
 }

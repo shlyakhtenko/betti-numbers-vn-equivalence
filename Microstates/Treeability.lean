@@ -1,7 +1,7 @@
 import Microstates.Prime
 import Microstates.MeanTransfer
 
-/-! The measured group theory input is an explicit argument to the upgrade only. -/
+/-! RandomTree.criterion supplies the amenability implication used in the upgrade. -/
 namespace Microstates.Treeability
 open Examples
 
@@ -14,19 +14,15 @@ theorem nonamenable (G : Type) [Group G] (h : Common G) : ¬ Amenable G := by
 
 variable (Treeable : ∀ G : Type, [Group G] → Prop)
 
-/-- External input from Gaboriau, Proposition 6.10, in the form used on p. 17. -/
+/-- The implication used on p. 17, proved for invariant random trees in RandomTree. -/
 def Criterion : Prop :=
   ∀ (G : Type) [Group G] [Countable G], Vanishes G → Treeable G → Amenable G
 
 def TheoremB : Prop :=
   ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ
 
-theorem forget (b : TheoremB Treeable) : TheoremBPrime := by
-  obtain ⟨Λ,Γ,l,g,p,_⟩ := b
-  exact ⟨Λ,Γ,l,g,p⟩
-
 theorem upgrade (criterion : Criterion Treeable)
-    (b : TheoremBPrime) : TheoremB Treeable := by
+    (b : ExistsPair) : TheoremB Treeable := by
   obtain ⟨Λ,Γ,l,g,p⟩ := b
   have exclude (G : Type) [Group G] (h : Common G) : ¬ Treeable G := by
     letI := h.countable

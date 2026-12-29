@@ -8,7 +8,7 @@ theorem zero (r : ∀ n, Step n) (hr : ∀ n, agrees n (r n)) :
     beta (Limit r) = 0 :=
   vanishing.mpr (LimitCohomology.vanishes r hr)
 
-theorem examples (b : TheoremBPrime) :
+theorem examples (b : ExistsPair) :
     ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ),
       Pair Λ Γ ∧ beta Λ = 0 ∧ beta Γ = 0 := by
   obtain ⟨Λ,Γ,l,g,p⟩ := b
