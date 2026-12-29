@@ -1,6 +1,6 @@
 {
-  "pages": 22,
-  "tex": "5ab9712cbfe3d4a576c4e7cb4e9965258960c11f80797b061c04b122266a74b4",
+  "pages": 23,
+  "tex": "e30a5d7bb5098523d8d7b8a6b8b0742bb58d7e2047df19efd0f61cbbd35c9bed",
   "labels": {
     "thm:invariance": [
       "A",
@@ -197,6 +197,22 @@
     "eq:quotient": [
       "5.4",
       20
+    ],
+    "sec:applications": [
+      "6",
+      21
+    ],
+    "cor:virtual": [
+      "6.1",
+      21
+    ],
+    "cor:kleinian": [
+      "6.2",
+      21
+    ],
+    "cor:onerelator": [
+      "6.3",
+      22
     ]
   }
 }

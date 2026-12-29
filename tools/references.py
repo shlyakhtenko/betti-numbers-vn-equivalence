@@ -52,7 +52,15 @@ def validate(meta):
                     re.escape(prefix+' '+num)+r'(?![.0-9])',row['ref']):
                 raise ValueError(row['id']+' incorrect displayed reference')
             covered.add(label)
-    missing=set(record['labels'])-covered
+    # Section 6 is part of the manuscript but outside the Lean project.
+    boundary=lines.index(r'\section{Applications}\label{sec:applications}')+1
+    excluded=meta['excluded']['6']
+    labels=set(re.findall(r'\\label\{([^}]+:[^}]+)\}', '\n'.join(lines[boundary-1:])))
+    if (excluded['title']!='Applications' or set(excluded['anchors'])!=labels
+            or covered & labels or record['labels']['sec:applications'][0]!='6'
+            or any(hi>=boundary for row in meta['targets'] for _,hi in row['source'])):
+        raise ValueError('Review the boundary of the excluded Applications section')
+    missing=set(record['labels'])-covered-labels
     if missing:
         raise ValueError('Unmapped results '+str(missing))
 

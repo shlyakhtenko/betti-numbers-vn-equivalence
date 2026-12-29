@@ -91,6 +91,10 @@ class Checks(unittest.TestCase):
 
     def test_definitions(self):
         entries={r['id']:r['text'] for r in self.page.rows}
+        self.assertIn('Section 6 (Applications) excluded', self.html)
+        for letter in 'ABC':
+            self.assertIn('Definitions.theorem'+letter, self.lookup[letter]['endpoints'])
+        self.assertIn('AlgebraGenerators.arbitrary', self.lookup['C']['endpoints'])
         self.assertIn('def Estimates',entries['r2.3'])
         self.assertIn('def firstBetti',entries['rdim'])
         self.assertIn('def harmonic',entries['rdim'])
@@ -117,6 +121,12 @@ class Checks(unittest.TestCase):
         self.assertIn('Theorem 5.1',self.lookup['B']['ref'])
         self.assertNotIn('5.1',self.lookup)
         self.assertEqual(len(self.meta['sections']),5)
+
+    def test_exclusion(self):
+        from references import validate
+        meta=json.loads((ROOT/'targets.json').read_text())
+        meta['excluded']['6']['anchors'].append('thm:main')
+        with self.assertRaises(ValueError): validate(meta)
 
     def test_stale_labels(self):
         from references import validate

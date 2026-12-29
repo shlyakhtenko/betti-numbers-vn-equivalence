@@ -2,7 +2,9 @@
 
 **Working scope** — Sections 1–5 of the 28 December 2026 manuscript. [Proof dashboard](index.html) · [Target map](targets.json) · [Build instructions](README.md)
 
-The 28 December revision adds the equality with $\delta_0(\mathbb C G)$ to Theorems C and 4.2. [GroupAlgebraValue.lean](Microstates/GroupAlgebraValue.lean) proves that the values on admissible symmetric group generating tuples form a singleton under the hypotheses of C. The more general change of variables theorem cited in the manuscript is unnecessary for this conclusion.
+**Section 6 (Applications) is excluded.** See the [definition audit](DEFINITION_AUDIT.md) and the [checked statements](Microstates/Definitions.lean).
+
+[AlgebraChange.lean](Microstates/AlgebraChange.lean) proves invariance under algebraic changes of self-adjoint generators. The inverse polynomial has a fixed Lipschitz constant at the chosen cutoff, so the radii change by a constant factor. [PackingScale.lean](Microstates/PackingScale.lean) compares the upper slopes without assuming an ordinary limit. [AlgebraGenerators.lean](Microstates/AlgebraGenerators.lean) applies this to all finite self-adjoint generating tuples of the group algebra.
 
 **Status.** All 31 targets have audited Lean endpoints. Theorem B includes both non-treeability assertions. Its intermediate construction of the two groups remains independently audited.
 

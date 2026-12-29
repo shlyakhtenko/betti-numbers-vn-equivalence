@@ -1,7 +1,7 @@
 {
   "toolchain": "leanprover/lean4:v4.30.0",
   "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
-  "sha256": "23e10c26795dd3f8fbf5ac32ce7cae98046b707157f4e0c4aa7bc561e2b18a31",
+  "sha256": "516de223211b5cd7f2a71e5ea1bd44a011769085fad9ad22593115ef9a0a9ac2",
   "reuse": "e631363ef3f3aa9360db4d58a9c0daba19233dc4",
   "theorems": {
     "Microstates.AbelianApproximation.model": {
@@ -636,6 +636,138 @@
       "line": 99,
       "root": "Microstates",
       "signature": "Microstates.AlgebraAction.residual_cost.{u_1} {A : Type u_1} [Ring A] [Algebra ℂ A] {m n : ℕ} (X : Fin n → A)\n  (τ : A →ₗ[ℂ] ℂ) (htr : ∀ (a b : A), τ (a * b) = τ (b * a)) {S : Fin m → A}\n  (hs : Microstates.AlgebraAction.covariance X τ S) (U : List (Microstates.PolynomialAction.Term n n m))\n  (P : List (Microstates.PolynomialAction.Term n m n)) :\n  Microstates.RowTest.cost τ X U P =\n    ∑ i, (τ ((S i - Microstates.AlgebraAction.act X U (Microstates.AlgebraAction.act X P S) i) ^ 2)).re",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraChange.contains": {
+      "file": "Microstates/AlgebraChange.lean",
+      "line": 12,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraChange.contains {A : Type} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A] {m n : ℕ}\n  {X : Fin n → A} {Y : Fin m → A} (φ : A →ₚ[ℂ] ℂ)\n  (e : Algebra.adjoin ℂ (Set.range X) = Algebra.adjoin ℂ (Set.range Y)) : Microstates.OrbitChange.Contains φ X Y",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraChange.models": {
+      "file": "Microstates/AlgebraChange.lean",
+      "line": 25,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraChange.models {A : Type} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A] {φ : A →ₚ[ℂ] ℂ}\n  {m n : ℕ} {X : Fin n → A} {Y : Fin m → A} (h1 : φ 1 = 1) (ht : ∀ (a b : A), φ (a * b) = φ (b * a))\n  (hx : ∀ (i : Fin n), IsSelfAdjoint (X i)) (hy : ∀ (i : Fin m), IsSelfAdjoint (Y i))\n  (e : Algebra.adjoin ℂ (Set.range X) = Algebra.adjoin ℂ (Set.range Y))\n  (h : Microstates.MicrostateProfile.Approximable φ.toLinearMap X (Microstates.Jung.cutoff X)) :\n  Microstates.MicrostateProfile.Approximable φ.toLinearMap Y (Microstates.Jung.cutoff Y)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraChange.fixed": {
+      "file": "Microstates/AlgebraChange.lean",
+      "line": 37,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraChange.fixed {A : Type} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A] {φ : A →ₚ[ℂ] ℂ}\n  {m n : ℕ} {X : Fin n → A} {Y : Fin m → A} (h1 : φ 1 = 1) (ht : ∀ (a b : A), φ (a * b) = φ (b * a))\n  (hx : ∀ (i : Fin n), IsSelfAdjoint (X i)) (hy : ∀ (i : Fin m), IsSelfAdjoint (Y i))\n  (e : Algebra.adjoin ℂ (Set.range X) = Algebra.adjoin ℂ (Set.range Y)) :\n  ∃ p,\n    ∀ ε > 0,\n      ∀ (t : Microstates.MicrostateProfile.Tolerance),\n        ∃ s,\n          ∀ᶠ (N : ℕ) in Filter.atTop,\n            ∀ x ∈ Microstates.MicrostateProfile.microstates φ.toLinearMap X (Microstates.Jung.cutoff X) s N,\n              ∃ y ∈ Microstates.MicrostateProfile.microstates φ.toLinearMap Y (Microstates.Jung.cutoff Y) t N,\n                Microstates.OrbitDecoder.error p x y < ε",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraChange.compare": {
+      "file": "Microstates/AlgebraChange.lean",
+      "line": 62,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraChange.compare {A : Type} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A] {φ : A →ₚ[ℂ] ℂ}\n  {m n : ℕ} {X : Fin n → A} {Y : Fin m → A} (h1 : φ 1 = 1) (ht : ∀ (a b : A), φ (a * b) = φ (b * a))\n  (hx : ∀ (i : Fin n), IsSelfAdjoint (X i)) (hy : ∀ (i : Fin m), IsSelfAdjoint (Y i))\n  (e : Algebra.adjoin ℂ (Set.range X) = Algebra.adjoin ℂ (Set.range Y)) :\n  ∃ C > 0,\n    ∀ r > 0,\n      Microstates.MicrostateProfile.profile φ.toLinearMap X (Microstates.Jung.cutoff X) (C * r) ≤\n        Microstates.MicrostateProfile.profile φ.toLinearMap Y (Microstates.Jung.cutoff Y) r",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraChange.le": {
+      "file": "Microstates/AlgebraChange.lean",
+      "line": 91,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraChange.le {A : Type} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A] {φ : A →ₚ[ℂ] ℂ} {m n : ℕ}\n  {X : Fin n → A} {Y : Fin m → A} (h1 : φ 1 = 1) (ht : ∀ (a b : A), φ (a * b) = φ (b * a))\n  (hx : ∀ (i : Fin n), IsSelfAdjoint (X i)) (hy : ∀ (i : Fin m), IsSelfAdjoint (Y i))\n  (e : Algebra.adjoin ℂ (Set.range X) = Algebra.adjoin ℂ (Set.range Y))\n  (a : Microstates.MicrostateProfile.Approximable φ.toLinearMap X (Microstates.Jung.cutoff X))\n  (b : Microstates.MicrostateProfile.Approximable φ.toLinearMap Y (Microstates.Jung.cutoff Y)) :\n  Microstates.Jung.deltaZero φ.toLinearMap X a ≤ Microstates.Jung.deltaZero φ.toLinearMap Y b",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraChange.invariant": {
+      "file": "Microstates/AlgebraChange.lean",
+      "line": 102,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraChange.invariant {A : Type} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A] {φ : A →ₚ[ℂ] ℂ}\n  {m n : ℕ} {X : Fin n → A} {Y : Fin m → A} (h1 : φ 1 = 1) (ht : ∀ (a b : A), φ (a * b) = φ (b * a))\n  (hx : ∀ (i : Fin n), IsSelfAdjoint (X i)) (hy : ∀ (i : Fin m), IsSelfAdjoint (Y i))\n  (e : Algebra.adjoin ℂ (Set.range X) = Algebra.adjoin ℂ (Set.range Y))\n  (a : Microstates.MicrostateProfile.Approximable φ.toLinearMap X (Microstates.Jung.cutoff X))\n  (b : Microstates.MicrostateProfile.Approximable φ.toLinearMap Y (Microstates.Jung.cutoff Y)) :\n  Microstates.Jung.deltaZero φ.toLinearMap X a = Microstates.Jung.deltaZero φ.toLinearMap Y b",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraGenerators.canonical": {
+      "file": "Microstates/AlgebraGenerators.lean",
+      "line": 27,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraGenerators.canonical {G : Type} [Group G] {m : ℕ} (q : FreeGroup (Fin m) →* G)\n  (hq : Function.Surjective ⇑q) :\n  Microstates.AlgebraGenerators.Generates (Microstates.DimensionLower.X (Microstates.GroupDimension.left G) q)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraGenerators.same": {
+      "file": "Microstates/AlgebraGenerators.lean",
+      "line": 67,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraGenerators.same {G : Type} [Group G] {m n : ℕ} {Y : Fin n → ↥(Microstates.StageIdentification.Alg G)}\n  {Z : Fin m → ↥(Microstates.StageIdentification.Alg G)} (hy : Microstates.AlgebraGenerators.Generates Y)\n  (hz : Microstates.AlgebraGenerators.Generates Z) : Algebra.adjoin ℂ (Set.range Y) = Algebra.adjoin ℂ (Set.range Z)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraGenerators.change": {
+      "file": "Microstates/AlgebraGenerators.lean",
+      "line": 74,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraGenerators.change {G : Type} [Group G] {m n : ℕ}\n  {Y : Fin n → ↥(Microstates.StageIdentification.Alg G)} {Z : Fin m → ↥(Microstates.StageIdentification.Alg G)}\n  (hy : Microstates.AlgebraGenerators.Generates Y) (hz : Microstates.AlgebraGenerators.Generates Z)\n  (a : Microstates.MicrostateProfile.Approximable (Microstates.AlgebraGenerators.tau G) Y (Microstates.Jung.cutoff Y)) :\n  ∃ (b :\n    Microstates.MicrostateProfile.Approximable (Microstates.AlgebraGenerators.tau G) Z (Microstates.Jung.cutoff Z)),\n    Microstates.Jung.deltaZero (Microstates.AlgebraGenerators.tau G) Y a =\n      Microstates.Jung.deltaZero (Microstates.AlgebraGenerators.tau G) Z b",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraGenerators.singleton": {
+      "file": "Microstates/AlgebraGenerators.lean",
+      "line": 89,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraGenerators.singleton {G : Type} [Group G] {n : ℕ}\n  {Y : Fin n → ↥(Microstates.StageIdentification.Alg G)} (hy : Microstates.AlgebraGenerators.Generates Y)\n  (a : Microstates.MicrostateProfile.Approximable (Microstates.AlgebraGenerators.tau G) Y (Microstates.Jung.cutoff Y)) :\n  Microstates.AlgebraGenerators.values G = {Microstates.Jung.deltaZero (Microstates.AlgebraGenerators.tau G) Y a}",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraGenerators.formula": {
+      "file": "Microstates/AlgebraGenerators.lean",
+      "line": 103,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraGenerators.formula {G : Type} [Group G] {m : ℕ} [DecidableEq G] [Infinite G] [Group.FG G]\n  [Group.IsFinitelyPresented G] (q : FreeGroup (Fin m) →* G) (hq : Function.Surjective ⇑q)\n  (sym :\n    ∀ (i : Fin m), ∃ j, Microstates.DimensionLower.generatorsOf q j = (Microstates.DimensionLower.generatorsOf q i)⁻¹)\n  (h : Microstates.GroupDimension.Admissible q) :\n  Microstates.GroupDimension.value q h = Microstates.AlgebraGenerators.delta G ∧\n    Microstates.AlgebraGenerators.delta G = 1 + Microstates.Betti.betaOne G",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.AlgebraGenerators.arbitrary": {
+      "file": "Microstates/AlgebraGenerators.lean",
+      "line": 107,
+      "root": "Microstates",
+      "signature": "Microstates.AlgebraGenerators.arbitrary {G : Type} [Group G] {m n : ℕ}\n  {Y : Fin n → ↥(Microstates.StageIdentification.Alg G)} [DecidableEq G] [Infinite G] [Group.FG G]\n  [Group.IsFinitelyPresented G] (q : FreeGroup (Fin m) →* G) (hq : Function.Surjective ⇑q)\n  (sym :\n    ∀ (i : Fin m), ∃ j, Microstates.DimensionLower.generatorsOf q j = (Microstates.DimensionLower.generatorsOf q i)⁻¹)\n  (h : Microstates.GroupDimension.Admissible q) (hy : Microstates.AlgebraGenerators.Generates Y) :\n  ∃ (a :\n    Microstates.MicrostateProfile.Approximable (Microstates.AlgebraGenerators.tau G) Y (Microstates.Jung.cutoff Y)),\n    Microstates.Jung.deltaZero (Microstates.AlgebraGenerators.tau G) Y a = Microstates.AlgebraGenerators.delta G ∧\n      Microstates.AlgebraGenerators.delta G = 1 + Microstates.Betti.betaOne G",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -12203,6 +12335,83 @@
       "line": 60,
       "root": "Microstates",
       "signature": "Microstates.CyclicTrace.reduced.{u_1, u_2} {G : Type u_1} {A : Type u_2} [Group G] [Ring A] [StarRing A] [Algebra ℂ A]\n  [StarModule ℂ A] (τ : A →ₗ[ℂ] ℂ) (B : Option Unit → StarSubalgebra ℂ A) (u : G →* A) (V : Subalgebra ℂ A)\n  (hf : Microstates.FreeConjugation.Free τ B) (ht : τ 1 = 1) (tr : ∀ (a d : A), τ (a * d) = τ (d * a))\n  (hm : ∀ (g : G), u g ∈ B none) (hg : ∀ (g : G), g ≠ 1 → τ (u g) = 0) {s : A} (hs : s ∈ B (some ())) (ts : τ s = 0)\n  {c : G → ↥(Complementation.GroupHilbert G)} (hc : ∀ (g : G), Microstates.RealCocycle.finite (c g))\n  (hv : ∀ x ∈ V, x ∈ B (some ())) (d : A →ₗ[ℂ] A) (hd : ∀ (a l : A), d (a * l) = a * d l + d a * l)\n  (dv : ∀ x ∈ V, d x = 0) (du : ∀ (g : G), d (u g) = Microstates.CocycleDerivative.D u s c g) {z : A}\n  (hz : z ∈ Microstates.CyclicTrace.blocks τ u V) : τ (d z) = 0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.Definitions.presentation": {
+      "file": "Microstates/Definitions.lean",
+      "line": 31,
+      "root": "Microstates",
+      "signature": "Microstates.Definitions.presentation {G : Type} [Group G] :\n  Microstates.Examples.Presented G ↔ Group.IsFinitelyPresented G",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.Definitions.vanishing": {
+      "file": "Microstates/Definitions.lean",
+      "line": 39,
+      "root": "Microstates",
+      "signature": "Microstates.Definitions.vanishing {G : Type} [Group G] :\n  Microstates.RestrictionBetti.beta G = 0 ↔\n    ∀ (c : G → ↥(Complementation.GroupHilbert G)),\n      (∀ (g h : G), c (g * h) = c g + (Complementation.leftRegular g) (c h)) →\n        ∀ (s : Set G), s.Finite → ∀ (ε : ℝ), 0 < ε → ∃ ξ, ∀ g ∈ s, ‖c g - ((Complementation.leftRegular g) ξ - ξ)‖ < ε",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.Definitions.agreement": {
+      "file": "Microstates/Definitions.lean",
+      "line": 45,
+      "root": "Microstates",
+      "signature": "Microstates.Definitions.agreement {G : Type} [Group G] [Group.FG G] :\n  Microstates.RestrictionBetti.beta G = ENNReal.ofReal (Microstates.Betti.betaOne G)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.Definitions.theoremA": {
+      "file": "Microstates/Definitions.lean",
+      "line": 55,
+      "root": "Microstates",
+      "signature": "Microstates.Definitions.theoremA {G H : Type} [Group G] [Group H] [Group.FG G] [Group.FG H]\n  [Group.IsFinitelyPresented G] [Group.IsFinitelyPresented H] (s : Microstates.Sofic.IsSofic G)\n  (t : Microstates.Sofic.IsSofic H)\n  (e :\n    Nonempty (↥(Microstates.StageIdentification.Alg G) ≃⋆ₐ[ℂ] ↥(Microstates.StageIdentification.Alg H)) ∨\n      Nonempty (Microstates.Stabilization.Stable G ≃⋆ₐ[ℂ] Microstates.Stabilization.Stable H)) :\n  Microstates.Betti.betaOne G = 0 ↔ Microstates.Betti.betaOne H = 0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.Definitions.packing": {
+      "file": "Microstates/Definitions.lean",
+      "line": 64,
+      "root": "Microstates",
+      "signature": "Microstates.Definitions.packing {G : Type} [Group G] [Group.FG G] [Group.IsFinitelyPresented G] [Infinite G]\n  (s : Microstates.Sofic.IsSofic G) :\n  (Microstates.Betti.betaOne G = 0 ↔\n      Microstates.OrbitInvariant.FiniteOrbit (Microstates.CanonicalTrace.state G).positiveMap) ∧\n    (Microstates.Betti.betaOne G = 0 ↔\n      ∀ {n : ℕ} (Y : Fin n → ↥(Microstates.StageIdentification.Alg G)),\n        (∀ (i : Fin n), IsSelfAdjoint (Y i)) →\n          Microstates.OrbitInvariant.Generates (Microstates.CanonicalTrace.state G).positiveMap Y →\n            ∃ B,\n              ∀ᶠ (r : ℝ) in nhdsWithin 0 (Set.Ioi 0),\n                Microstates.Jung.packing (Microstates.CanonicalTrace.state G).positiveMap.toLinearMap Y r ≤\n                  |Real.log r| + B)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.Definitions.theoremB": {
+      "file": "Microstates/Definitions.lean",
+      "line": 82,
+      "root": "Microstates",
+      "signature": "Microstates.Definitions.theoremB :\n  ∃ Λ Γ x x_1,\n    Microstates.Definitions.Example Λ ∧\n      Microstates.Definitions.Example Γ ∧\n        Group.FG Λ ∧\n          ¬Group.IsFinitelyPresented Λ ∧\n            ∃ A,\n              StrictMono A ∧\n                ⋃ n, ↑(A n) = Set.univ ∧\n                  ∀ (n : ℕ), Group.FG ↥(A n) ∧ ∃ H, H.FiniteIndex ∧ ∃ I, Nonempty (FreeGroup I ≃* ↥H)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.Definitions.theoremC": {
+      "file": "Microstates/Definitions.lean",
+      "line": 99,
+      "root": "Microstates",
+      "signature": "Microstates.Definitions.theoremC {G : Type} [Group G] [DecidableEq G] [Infinite G] [Group.FG G]\n  [Group.IsFinitelyPresented G] {R U : Type} [CStarAlgebra R] [CStarAlgebra U] [PartialOrder R] [StarOrderedRing R]\n  [Nontrivial R] {τ : R →ₚ[ℂ] ℂ} (D : Microstates.MatrixTower.Tower τ) (tr : ∀ (a b : R), τ (a * b) = τ (b * a))\n  (f : Filter ℕ) [f.NeBot] (p : ↥(Microstates.QuotientLift.Seq R) →⋆ₐ[ℂ] U) (hp : Function.Surjective ⇑p)\n  (σ : U →ₗ[ℂ] ℂ)\n  (hu : ∀ (z : ↥(Microstates.QuotientLift.Seq R)), Filter.Tendsto (fun k => τ (↑z k)) f (nhds (σ (p z))))\n  (π : ↥(Microstates.StageIdentification.Alg G) →⋆ₐ[ℂ] U)\n  (hπ : ∀ (a : ↥(Microstates.StageIdentification.Alg G)), σ (π a) = Complementation.groupVectorFunctional ↑a) {n : ℕ}\n  (Y : Fin n → ↥(Microstates.StageIdentification.Alg G)) (hy : ∀ (i : Fin n), IsSelfAdjoint (Y i))\n  (gen :\n    Subalgebra.toSubmodule (Algebra.adjoin ℂ (Set.range Y)) =\n      Submodule.span ℂ (Set.range ⇑(Microstates.GroupDimension.left G))) :\n  ∃ (a :\n    Microstates.MicrostateProfile.Approximable (Microstates.AlgebraGenerators.tau G) Y (Microstates.Jung.cutoff Y)),\n    Microstates.Jung.deltaZero (Microstates.AlgebraGenerators.tau G) Y a = Microstates.AlgebraGenerators.delta G ∧\n      Microstates.AlgebraGenerators.delta G = 1 + Microstates.Betti.betaOne G",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -30506,6 +30715,28 @@
       "line": 37,
       "root": "Microstates",
       "signature": "Microstates.PackingReduction.of_gram_moments.{u_1, u_2} {n ℓ : ℕ} {A : Type u_1} [Semiring A] [Algebra ℂ A]\n  {τ : A →ₗ[ℂ] ℂ} {X : Fin n → A} {S : ℕ → A} {R L C rank : ℝ} {Ω : ℕ → Type u_2} [(N : ℕ) → MeasurableSpace (Ω N)]\n  {μ : (N : ℕ) → MeasureTheory.Measure (Ω N)} {Z : (N : ℕ) → Ω N → ℕ → ↥(selfAdjoint (Microstates.MatrixTuple.Mat N))}\n  [∀ (N : ℕ), MeasureTheory.IsProbabilityMeasure (μ N)] (Q : ℝ → Microstates.GaussianPacking.Family n ℓ) (hR : 0 ≤ R)\n  (hne : Microstates.MicrostateProfile.Approximable τ X R)\n  (hH :\n    ∀ (N : ℕ),\n      ProbabilityTheory.HasLaw (Microstates.PackingReduction.first Z ℓ N)\n        (Microstates.SmallBall.scaledGaussian (Microstates.MatrixTuple.Space ℓ N) N) (μ N))\n  (hL : 0 ≤ L) (hC : 0 < C + 4) (hlikely : Microstates.UniformLift.Likely τ X S R μ Z)\n  (hlift :\n    ∀ᶠ (ε : ℝ) in nhdsWithin 0 (Set.Ioi 0),\n      ∀ (i : Microstates.MicrostateProfile.Tolerance),\n        Microstates.UniformLift.SequentialLift τ X S R Z\n          (fun N x ω => (Q ε N x) (Microstates.PackingReduction.first Z ℓ N ω)) L C ε i)\n  (hq :\n    ∀ (d : ℝ),\n      0 < d →\n        d < rank →\n          ∃ l,\n            0 < l ∧\n              ∀ᶠ (ε : ℝ) in nhdsWithin 0 (Set.Ioi 0),\n                ∃ ν M,\n                  MeasureTheory.IsFiniteMeasure ν ∧\n                    Microstates.SpectralTransfer.GramMoments τ X R (Q ε) ν ∧\n                      (∀ᵐ (t : ℝ) ∂ν, t ∈ Set.Icc 0 (M ^ 2)) ∧\n                        (∀ᶠ (z : (N : ℕ) × Microstates.MatrixTuple.Space n N) in\n                            Microstates.SpectralTransfer.accurate τ X R, ‖Q ε z.fst z.snd‖ ≤ M) ∧\n                          d < ν.real (Set.Ioi (l ^ 2))) :\n  rank ≤ Microstates.MicrostateProfile.dimension τ X R",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.PackingScale.transfer": {
+      "file": "Microstates/PackingScale.lean",
+      "line": 6,
+      "root": "Microstates",
+      "signature": "Microstates.PackingScale.transfer {U V : Type} [MetricSpace U] [MetricSpace V] {E : Set U} {F : Set V}\n  (he : TotallyBounded E) (hf : TotallyBounded F) {a b : ℝ} (ha : 0 < a) (hb : 0 < b) (f : U → V)\n  (hm : Set.MapsTo f E F) (hd : ∀ x ∈ E, ∀ y ∈ E, dist (f x) (f y) < 2 * b → dist x y < a) :\n  Microstates.Clouds.number a E ≤ Microstates.Clouds.number b F",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.PackingScale.slope_le": {
+      "file": "Microstates/PackingScale.lean",
+      "line": 37,
+      "root": "Microstates",
+      "signature": "Microstates.PackingScale.slope_le {P Q : ℝ → ℝ} {C : ℝ} (hc : 0 < C) (h : ∀ r > 0, P (C * r) ≤ Q r)\n  (hp : ∀ᶠ (x : ℝ) in nhdsWithin 0 (Set.Ioi 0), 0 ≤ Microstates.Packing.slope P x)\n  (hq : Filter.IsBoundedUnder (fun x1 x2 => x1 ≤ x2) (nhdsWithin 0 (Set.Ioi 0)) (Microstates.Packing.slope Q)) :\n  Filter.limsup (Microstates.Packing.slope P) (nhdsWithin 0 (Set.Ioi 0)) ≤\n    Filter.limsup (Microstates.Packing.slope Q) (nhdsWithin 0 (Set.Ioi 0))",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -89255,5 +89486,5 @@
       ]
     }
   },
-  "checked_at": "2026-12-28T18:06:24-08:00"
+  "checked_at": "2026-12-28T21:06:49-08:00"
 }

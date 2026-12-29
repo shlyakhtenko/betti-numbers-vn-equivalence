@@ -6,11 +6,12 @@
 \origin unavailable
 \textclass amsart
 \begin_preamble
-\geometry{marginparwidth=0.75in}
+%\geometry{marginparwidth=0.75in}
+\usepackage{fullpage}
 \usepackage[expansion=false]{microtype}
-\setlength{\emergencystretch}{1em}
+%\setlength{\emergencystretch}{1em}
 \allowdisplaybreaks[1]
-\raggedbottom
+%\raggedbottom
 \end_preamble
 \use_default_options false
 \begin_modules
@@ -71,6 +72,8 @@ End
 \output_sync 0
 \bibtex_command default
 \index_command default
+\float_placement class
+\float_alignment class
 \paperfontsize 11
 \spacing single
 \use_hyperref true
@@ -225,7 +228,7 @@ We use free stochastic calculus to show that the free entropy dimension formula
 \begin_inset Formula $L^{2}$
 \end_inset
 
--Betti number is invariant under (stable) 
+-Betti number is invariant under stable 
 \begin_inset Formula $W^{*}$
 \end_inset
 
@@ -477,6 +480,40 @@ Here
 \end_inset
 
  are isomorphic.
+\end_layout
+
+\begin_layout Standard
+In Section
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:applications"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ we give a finite-index version of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ for ICC groups and apply it to Kleinian groups and one-relator groups.
 \end_layout
 
 \begin_layout Standard
@@ -1095,14 +1132,12 @@ nolink "false"
 \end_layout
 
 \begin_layout Proof
-For the first assertion we may assume that both groups are infinite,
- since stable isomorphism preserves the existence of minimal projections.
- If 
+In fact,
+ 
 \begin_inset Formula $\beta_{1}^{(2)}(G)=0$
 \end_inset
 
-,
- each factor summand of 
+ if and only if every factor summand of 
 \begin_inset Formula $L(G)$
 \end_inset
 
@@ -1110,7 +1145,8 @@ For the first assertion we may assume that both groups are infinite,
 \begin_inset Formula $1$
 \end_inset
 
--bounded by 
+-bounded.
+ Necessity follows from 
 \begin_inset CommandInset citation
 LatexCommand cite
 after "Lemma~4.2"
@@ -1120,27 +1156,10 @@ literal "false"
 \end_inset
 
 .
- The factor summands of 
-\begin_inset Formula $L(G')$
-\end_inset
-
- are amplifications of these and hence strongly 
-\begin_inset Formula $1$
-\end_inset
-
--bounded by 
-\begin_inset CommandInset citation
-LatexCommand cite
-after "Proposition~1.3"
-key "HJKT"
-literal "false"
-
-\end_inset
-
-.
- The remaining summand,
+ Conversely,
+ the remaining summand,
  if any,
- has diffuse center and is also strongly 
+ has diffuse center and is strongly 
 \begin_inset Formula $1$
 \end_inset
 
@@ -1155,7 +1174,7 @@ literal "false"
 
 .
  Thus 
-\begin_inset Formula $\delta_{0}(\mathbb{C}G')\leq1$
+\begin_inset Formula $\delta_{0}(X)\leq1$
 \end_inset
 
  by 
@@ -1168,7 +1187,7 @@ literal "false"
 \end_inset
 
 ,
- and Theorem
+ and we again apply Theorem
 \begin_inset space ~
 \end_inset
 
@@ -1183,8 +1202,24 @@ nolink "false"
 
 \end_inset
 
- gives 
-\begin_inset Formula $\beta_{1}^{(2)}(G')=0$
+.
+\end_layout
+
+\begin_layout Proof
+For the first assertion we may assume that both groups are infinite,
+ since stable isomorphism preserves the existence of minimal projections.
+ Stable isomorphism pairs the factor summands up to amplification,
+ which preserves strong 
+\begin_inset Formula $1$
+\end_inset
+
+-boundedness 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Proposition~1.3"
+key "HJKT"
+literal "false"
+
 \end_inset
 
 .
@@ -1502,7 +1537,7 @@ For a tracial von Neumann algebra
 \begin_inset Formula $b\mapsto b^{\mathrm{op}}$
 \end_inset
 
- is conjugate linear and 
+ is conjugate-linear and 
 \begin_inset Formula 
 \[
 (a\otimes b^{\mathrm{op}})\#Y=aYb^{*}.
@@ -1525,7 +1560,7 @@ The unitaries
 \end_inset
 
  with the canonical trace.
- We denote the resulting trace preserving embedding by 
+ We denote the resulting trace-preserving embedding by 
 \begin_inset Formula 
 \[
 \Delta:L(G)\longrightarrow L(G)\mathbin{\overline{\otimes}}L(G)^{\mathrm{op}},\qquad\Delta(g)=g\otimes g^{\mathrm{op}}\quad(g\in G).
@@ -1775,7 +1810,7 @@ By the cocycle identity,
 \begin_inset Formula $g\mapsto Z_{g}(t)g$
 \end_inset
 
- gives a trace preserving embedding of 
+ gives a trace-preserving embedding of 
 \begin_inset Formula $L(G)$
 \end_inset
 
@@ -1783,16 +1818,7 @@ By the cocycle identity,
 \begin_inset Formula $G$
 \end_inset
 
- (see 
-\begin_inset CommandInset citation
-LatexCommand cite
-after "Section~3"
-key "Arh"
-literal "false"
-
-\end_inset
-
-).
+.
 \end_layout
 
 \begin_layout Standard
@@ -1942,7 +1968,7 @@ The map
 \begin_inset Formula $g\mapsto V_{g}(t)g$
 \end_inset
 
- then extends to a trace preserving embedding of 
+ then extends to a trace-preserving embedding of 
 \begin_inset Formula $L(G)$
 \end_inset
 
@@ -1950,7 +1976,12 @@ The map
 \end_layout
 
 \begin_layout Standard
-Identifying 
+For each 
+\begin_inset Formula $t>0$
+\end_inset
+
+,
+ we identify 
 \begin_inset Formula $t^{-1/2}S_{e,j}(t)$
 \end_inset
 
@@ -1959,7 +1990,12 @@ Identifying
 \end_inset
 
 ,
- we have 
+ keeping 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ fixed.
+ Thus 
 \begin_inset Formula $S_{h,j}(t)=\sqrt{t}\,hS_{j}h^{*}$
 \end_inset
 
@@ -2028,7 +2064,11 @@ nolink "false"
 \end_inset
 
  are implied by the following operator inequality.
- Let 
+ For 
+\begin_inset Formula $0\leq\nu\in\ell^{1}(G)$
+\end_inset
+
+ let 
 \begin_inset Formula $\mathcal{L}_{\nu}=\sum_{g}\nu(g)(1-g)^{*}(1-g)$
 \end_inset
 
@@ -2697,7 +2737,13 @@ and is therefore determined by its values
 \end_layout
 
 \begin_layout Standard
-For a word 
+We write words in the alphabet 
+\begin_inset Formula $F$
+\end_inset
+
+,
+ without using formal inverses.
+ For a word 
 \begin_inset Formula $w=g_{1}\cdots g_{m}$
 \end_inset
 
@@ -3153,7 +3199,7 @@ Suppose that
 \end_inset
 
 .
- By the Hahn–Banach theorem there is a continuous real linear functional 
+ By the Hahn–Banach theorem there is a continuous real-linear functional 
 \begin_inset Formula $\varphi$
 \end_inset
 
@@ -3179,7 +3225,7 @@ Since
 \end_inset
 
  is positive.
- Applying the GNS construction to its complex linear extension and passing to the underlying real Hilbert space gives an orthogonal representation 
+ Applying the GNS construction to its complex-linear extension and passing to the underlying real Hilbert space gives an orthogonal representation 
 \begin_inset Formula $\pi$
 \end_inset
 
@@ -3359,11 +3405,16 @@ Since
 \end_layout
 
 \begin_layout Standard
-The following Lemma gives an estimate for the term 
-\begin_inset Formula $\sum_{g\in G}\psi(g)\mu_{X}(g)\leq\sum_{g\in G}(e^{\psi(g)}-1)\mu_{X}(g)$
+Since 
+\begin_inset Formula $\psi(g)\leq e^{\psi(g)}-1$
 \end_inset
 
-:
+,
+ the following lemma gives the required estimate on 
+\begin_inset Formula $\sum_{g\in G}\psi(g)\mu_{X}(g)$
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Lemma
@@ -4462,7 +4513,7 @@ nolink "false"
 \end_inset
 
 .
- There are trace preserving embeddings 
+ There are trace-preserving embeddings 
 \begin_inset Formula 
 \[
 \Phi_{t}:L(G)\longrightarrow L(G)*L(\mathbb{F}_{\infty}),\qquad t>0,
@@ -4579,7 +4630,7 @@ name "lem:unitary"
 \end_inset
 
 .
- There is a trace preserving action 
+ There is a trace-preserving action 
 \begin_inset Formula $\alpha$
 \end_inset
 
@@ -4611,7 +4662,7 @@ For each
 \begin_inset Formula $g\mapsto V_{g}(t)g$
 \end_inset
 
- gives a trace preserving embedding of 
+ gives a trace-preserving embedding of 
 \begin_inset Formula $L(G)$
 \end_inset
 
@@ -4646,7 +4697,7 @@ For each
 \begin_inset Formula $g\in G$
 \end_inset
 
- the same argument gives compatible trace preserving endomorphisms 
+ the same argument gives compatible trace-preserving endomorphisms 
 \begin_inset Formula $\alpha_{g}$
 \end_inset
 
@@ -6120,7 +6171,7 @@ Choose
 \begin_inset Formula $T$
 \end_inset
 
- is fixed by the conjugate linear involution 
+ is fixed by the conjugate-linear involution 
 \begin_inset Formula $a\otimes b^{\mathrm{op}}\mapsto b\otimes a^{\mathrm{op}}$
 \end_inset
 
@@ -6177,7 +6228,7 @@ It follows that for sufficiently accurate microstates
 \end_inset
 
 ,
- the real linear map
+ the real-linear map
 \begin_inset Formula 
 \[
 Q_{x}:(M_{N}(\mathbb{C})_{\mathrm{sa}})^{\ell}\longrightarrow(M_{N}(\mathbb{C})_{\mathrm{sa}})^{n},\qquad H\longmapsto Q(x)\#H
@@ -6431,7 +6482,45 @@ Thus for
 \end_inset
 
  now fixed,
- asymptotic freeness 
+ take 
+\begin_inset Formula $m'$
+\end_inset
+
+ sufficiently large and 
+\begin_inset Formula $\gamma'>0$
+\end_inset
+
+ sufficiently small.
+ For all sufficiently large 
+\begin_inset Formula $N$
+\end_inset
+
+ and for every 
+\begin_inset Formula $x\in\Gamma_{R_{0}}(X;m',N,\gamma')$
+\end_inset
+
+ the tuple 
+\begin_inset Formula $(x,H_{1},\ldots,H_{r})$
+\end_inset
+
+ satisfies the joint microstate condition above with probability at least 
+\begin_inset Formula $1/2$
+\end_inset
+
+.
+ Indeed,
+ otherwise we could choose a sequence of uniformly bounded tuples converging to 
+\begin_inset Formula $X$
+\end_inset
+
+ in moments,
+ with matrix sizes tending to infinity,
+ for which these probabilities remain below 
+\begin_inset Formula $1/2$
+\end_inset
+
+,
+ contradicting asymptotic freeness 
 \begin_inset CommandInset citation
 LatexCommand cite
 after "Section~4.2"
@@ -6442,28 +6531,6 @@ literal "false"
 
  and the Bai–Yin theorem 
 \begin_inset Formula $(\|H_{j}\|\to2<R_{0})$
-\end_inset
-
- imply that for 
-\begin_inset Formula $m'$
-\end_inset
-
- sufficiently large,
- 
-\begin_inset Formula $\gamma'>0$
-\end_inset
-
- sufficiently small and all large 
-\begin_inset Formula $N$
-\end_inset
-
-,
- the joint microstate condition holds with probability at least 
-\begin_inset Formula $1/2$
-\end_inset
-
- for every 
-\begin_inset Formula $x\in\Gamma_{R_{0}}(X;m',N,\gamma')$
 \end_inset
 
 .
@@ -6495,11 +6562,11 @@ nolink "false"
 \begin_inset Formula $\varepsilon^{2}$
 \end_inset
 
- in 
+ with centers in 
 \begin_inset Formula $\Gamma_{R_{0}}(X;m,N,\gamma)$
 \end_inset
 
- with centers within 
+ within 
 \begin_inset Formula $L\varepsilon$
 \end_inset
 
@@ -6569,7 +6636,7 @@ where
 \begin_inset Formula $b\varepsilon$
 \end_inset
 
- in 
+ with centers in 
 \begin_inset Formula $\Gamma_{R_{0}}(X;m',N,\gamma')$
 \end_inset
 
@@ -7221,22 +7288,7 @@ If
 \begin_inset Formula $1+\beta_{1}^{(2)}(G)=\delta_{0}(X)\leq1$
 \end_inset
 
- by Section
-\begin_inset space ~
-\end_inset
-
-
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "sec:extensions"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- and 
+ by the preceding discussion and 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "J2"
@@ -8100,9 +8152,19 @@ Taking the supremum over
 \end_inset
 
  is infinite,
- the coboundaries already have dimension one,
- giving 
-\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+ the coboundaries have dimension one.
+ By 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~2.2"
+key "PetTh"
+literal "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=\dim_{M}H^{1}(G,\mathcal{H})=0$
 \end_inset
 
 .
@@ -8413,19 +8475,19 @@ For a finite group
 \end_inset
 
  and subgroups 
-\begin_inset Formula $D_{1},\ldots,D_{l}\subset A$
+\begin_inset Formula $H_{1},\ldots,H_{\ell}\subset A$
 \end_inset
 
 ,
  
-\begin_inset Formula $l\geq1$
+\begin_inset Formula $\ell\geq1$
 \end_inset
 
 ,
  put 
 \begin_inset Formula 
 \begin{equation}
-G(A;D_{1},\ldots,D_{l})=\langle A,g^{(1)},\ldots,g^{(l)}\mid[g^{(j)},D_{j}]=1,\ 1\leq j\leq l\rangle,\label{eq:stages}
+G(A;H_{1},\ldots,H_{\ell})=\langle A,g^{(1)},\ldots,g^{(\ell)}\mid[g^{(j)},H_{j}]=1,\ 1\leq j\leq\ell\rangle,\label{eq:stages}
 \end{equation}
 
 \end_inset
@@ -8438,7 +8500,7 @@ where each
  The presentation identifies this group with 
 \begin_inset Formula 
 \[
-\mathbb{F}\left(\bigsqcup_{j=1}^{l}\{1,2,3\}\times A/D_{j}\right)\rtimes A.
+\mathbb{F}\left(\bigsqcup_{j=1}^{\ell}\{1,2,3\}\times A/H_{j}\right)\rtimes A.
 \]
 
 \end_inset
@@ -8449,7 +8511,7 @@ Here
 
  acts by left multiplication on the cosets,
  and the generator indexed by 
-\begin_inset Formula $(i,aD_{j})$
+\begin_inset Formula $(i,aH_{j})$
 \end_inset
 
  in the 
@@ -8467,17 +8529,17 @@ Here
  Passing to the abelianization of the free group shows that the permutation fixes each generator.
  The element thus belongs to this free group and is trivial since it centralizes powers of two distinct free generators.
  When the action is faithful and the 
-\begin_inset Formula $D_{j}$
+\begin_inset Formula $H_{j}$
 \end_inset
 
  are abelian,
  as in all our applications,
  successively amalgamating 
-\begin_inset Formula $L(D_{j})\mathbin{\overline{\otimes}}L(\mathbb{F}_{3})$
+\begin_inset Formula $L(H_{j})\mathbin{\overline{\otimes}}L(\mathbb{F}_{3})$
 \end_inset
 
  over 
-\begin_inset Formula $L(D_{j})$
+\begin_inset Formula $L(H_{j})$
 \end_inset
 
 ,
@@ -8487,7 +8549,7 @@ Here
 
 ,
  gives 
-\begin_inset Formula $L(G(A;D_{1},\ldots,D_{l}))\cong L(\mathbb{F}_{\infty})$
+\begin_inset Formula $L(G(A;H_{1},\ldots,H_{\ell}))\cong L(\mathbb{F}_{\infty})$
 \end_inset
 
  by 
@@ -8515,7 +8577,8 @@ For
 \end_inset
 
  is trivial.
- Indeed any nonidentity element of 
+ Indeed,
+ any nonidentity element of 
 \begin_inset Formula $D_{n}$
 \end_inset
 
@@ -8581,7 +8644,7 @@ is a pointwise
 \begin_inset Formula $L^{2}$
 \end_inset
 
--limit of trace preserving isomorphisms 
+-limit of trace-preserving isomorphisms 
 \begin_inset Formula $Q\to P*_{B}Q$
 \end_inset
 
@@ -8602,7 +8665,7 @@ literal "false"
 
 \end_inset
 
- and unitary conjugacy of trace preserving embeddings of the finite-dimensional algebra 
+ and unitary conjugacy of trace-preserving embeddings of the finite-dimensional algebra 
 \begin_inset Formula $B$
 \end_inset
 
@@ -8802,7 +8865,7 @@ name "lem:words"
 \begin_inset Formula $\mathbb{F}(I)$
 \end_inset
 
- and a trace preserving isomorphism 
+ and a trace-preserving isomorphism 
 \begin_inset Formula $\phi:N\to N*M$
 \end_inset
 
@@ -9037,6 +9100,15 @@ Put
 
 ,
  choose 
+\begin_inset Formula $\eta>0$
+\end_inset
+
+ sufficiently small in terms of 
+\begin_inset Formula $\delta$
+\end_inset
+
+ and the lengths of these words.
+ Choose 
 \begin_inset Formula $m,c$
 \end_inset
 
@@ -9214,7 +9286,7 @@ literal "false"
 \begin_inset Formula $(\alpha_{t})$
 \end_inset
 
- of trace preserving automorphisms of 
+ of trace-preserving automorphisms of 
 \begin_inset Formula $N*W^{*}(\tilde{g}_{j})$
 \end_inset
 
@@ -9299,13 +9371,7 @@ Extend
 \begin_inset Formula $L(K)$
 \end_inset
 
- pointwise and,
- for 
-\begin_inset Formula $\eta$
-\end_inset
-
- sufficiently small,
- satisfies
+ pointwise and satisfies
 \begin_inset Formula 
 \[
 \|\theta_{j}(w_{j})-\tilde{g}_{j}\|_{2}<\delta,\qquad\|\theta_{j}(h)-h\|_{2}<\delta
@@ -9424,7 +9490,7 @@ nolink "false"
 \begin_inset Formula $Q=N$
 \end_inset
 
- gives a trace preserving isomorphism 
+ gives a trace-preserving isomorphism 
 \begin_inset Formula $\phi_{0}:N\to N*M$
 \end_inset
 
@@ -9956,39 +10022,593 @@ nolink "false"
 .
 \end_layout
 
-\begin_layout Bibliography
-\begin_inset CommandInset bibitem
-LatexCommand bibitem
-key "Arh"
+\begin_layout Section
+Applications
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:applications"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Following 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Section~4.1"
+key "PS"
 literal "false"
 
 \end_inset
 
- C.
-\begin_inset space ~
+,
+ we call two ICC groups 
+\begin_inset Formula $G,G'$
 \end_inset
 
-Arhancet,
- 
-\begin_inset CommandInset href
-LatexCommand href
-name "\\emph{Markov dilations of semigroups of Fourier multipliers}"
-target "https://doi.org/10.1007/s11117-022-00950-w"
-literal "true"
+ virtually 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalent if 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ is isomorphic to a subfactor of finite index in an amplification of 
+\begin_inset Formula $L(G')$
+\end_inset
+
+.
+ Since strong 
+\begin_inset Formula $1$
+\end_inset
+
+-boundedness is invariant under amplification 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Proposition~1.3"
+key "HJKT"
+literal "false"
+
+\end_inset
+
+ and under finite-index inclusions of 
+\begin_inset Formula $\mathrm{II}_{1}$
+\end_inset
+
+ factors 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~5.5"
+key "BEHY"
+literal "false"
 
 \end_inset
 
 ,
- Positivity 
-\series bold
-26
-\series default
- (2022),
- Paper No.
+ we obtain the following corollary of Theorem
 \begin_inset space ~
 \end_inset
 
-83.
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Corollary
+\begin_inset CommandInset label
+LatexCommand label
+name "cor:virtual"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $G$
+\end_inset
+
+ and 
+\begin_inset Formula $G'$
+\end_inset
+
+ be finitely presented sofic ICC groups.
+ If 
+\begin_inset Formula $G$
+\end_inset
+
+ and 
+\begin_inset Formula $G'$
+\end_inset
+
+ are virtually 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalent,
+ then 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0\Longleftrightarrow\beta_{1}^{(2)}(G')=0.$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We give two immediate applications.
+\end_layout
+
+\begin_layout Corollary
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Kleinian groups
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "cor:kleinian"
+
+\end_inset
+
+ Among finitely generated non-elementary Kleinian groups,
+ finite covolume is invariant under virtual 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence.
+ More precisely,
+ for such a group 
+\begin_inset Formula $G\subset\operatorname{PSL}_{2}(\mathbb{C})$
+\end_inset
+
+ we have
+\begin_inset Formula 
+\[
+\operatorname{vol}(G\backslash\mathbb{H}^{3})<\infty\quad\Longleftrightarrow\quad L(G)\text{ is strongly \ensuremath{1}-bounded}.
+\]
+
+\end_inset
+
+In particular,
+ if 
+\begin_inset Formula $\Gamma\subset\operatorname{PSL}_{2}(\mathbb{C})$
+\end_inset
+
+ is a lattice and 
+\begin_inset Formula $G\subset\Gamma$
+\end_inset
+
+ is a finitely generated non-elementary subgroup,
+ then
+\begin_inset Formula 
+\[
+[\Gamma:G]<\infty\quad\Longleftrightarrow\quad G\text{ and }\Gamma\text{ are virtually }W^{*}\text{-equivalent}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Finitely generated Kleinian groups are finitely presented and,
+ being linear,
+ are residually finite and hence sofic.
+ A non-elementary Kleinian group is ICC,
+ since a nontrivial element with finite conjugacy class would have a centralizer of finite index preserving its set of fixed points on 
+\begin_inset Formula $\partial\mathbb{H}^{3}$
+\end_inset
+
+.
+ By 
+\begin_inset CommandInset citation
+LatexCommand citation
+after "Lemma~3.8"
+key "BR"
+literal "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula $G$
+\end_inset
+
+ has finite covolume if and only if 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+\end_inset
+
+.
+ The first two assertions now follow from Corollary
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "cor:virtual"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ For the last assertion,
+ if 
+\begin_inset Formula $[\Gamma:G]<\infty$
+\end_inset
+
+ then 
+\begin_inset Formula $[L(\Gamma):L(G)]=[\Gamma:G]$
+\end_inset
+
+.
+ Conversely,
+ virtual 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence implies that 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $G$
+\end_inset
+
+ has finite covolume and hence must be of finite index in 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For example,
+ let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a compact connected orientable hyperbolic 
+\begin_inset Formula $3$
+\end_inset
+
+-manifold with nonempty totally geodesic boundary and let 
+\begin_inset Formula $DM$
+\end_inset
+
+ be its double.
+ Since 
+\begin_inset Formula $DM$
+\end_inset
+
+ is a closed hyperbolic 
+\begin_inset Formula $3$
+\end_inset
+
+-manifold,
+ 
+\begin_inset CommandInset citation
+LatexCommand citation
+after "Theorem~0.1"
+key "LL"
+literal "false"
+
+\end_inset
+
+ gives
+\begin_inset Formula 
+\[
+\beta_{1}^{(2)}(\pi_{1}(M))=-\tfrac{1}{2}\chi(\partial M)>0,\qquad\beta_{1}^{(2)}(\pi_{1}(DM))=0.
+\]
+
+\end_inset
+
+Folding 
+\begin_inset Formula $DM$
+\end_inset
+
+ onto 
+\begin_inset Formula $M$
+\end_inset
+
+ exhibits 
+\begin_inset Formula $\pi_{1}(M)$
+\end_inset
+
+ as a retract of 
+\begin_inset Formula $\pi_{1}(DM)$
+\end_inset
+
+.
+ The two groups are not virtually 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalent by Corollary
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "cor:virtual"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ and Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ gives 
+\begin_inset Formula $\delta_{0}(\mathbb{C}\pi_{1}(M))=1-\tfrac{1}{2}\chi(\partial M)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Corollary
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+One-relator groups
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "cor:onerelator"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $G=\langle x_{1},\ldots,x_{n}\mid w^{m}\rangle$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $n\geq2$
+\end_inset
+
+,
+ 
+\begin_inset Formula $m\geq1$
+\end_inset
+
+ and 
+\begin_inset Formula $w\in\mathbb{F}_{n}$
+\end_inset
+
+ is nontrivial and not a proper power.
+ Then
+\begin_inset Formula 
+\[
+\delta_{0}(\mathbb{C}G)=n-\frac{1}{m}.
+\]
+
+\end_inset
+
+If 
+\begin_inset Formula $n=2$
+\end_inset
+
+,
+ then 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ is strongly 
+\begin_inset Formula $1$
+\end_inset
+
+-bounded if and only if 
+\begin_inset Formula $G$
+\end_inset
+
+ is torsion-free.
+ In particular,
+ among groups admitting a two-generator one-relator presentation with nontrivial relator,
+ being torsion-free is invariant under stable 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence and,
+ in the ICC case,
+ under virtual 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence.
+\end_layout
+
+\begin_layout Proof
+The abelianization of 
+\begin_inset Formula $G$
+\end_inset
+
+ has rank at least 
+\begin_inset Formula $n-1$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $G$
+\end_inset
+
+ is infinite.
+ By 
+\begin_inset CommandInset citation
+LatexCommand citation
+after "Theorem~1.1"
+key "Son"
+literal "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula $G$
+\end_inset
+
+ is sofic.
+ By 
+\begin_inset CommandInset citation
+LatexCommand citation
+after "Theorem~4.2"
+key "DL"
+literal "false"
+
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+\beta_{1}^{(2)}(G)=n-1-\frac{1}{m}.
+\]
+
+\end_inset
+
+The formula for 
+\begin_inset Formula $\delta_{0}$
+\end_inset
+
+ now follows from Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ For 
+\begin_inset Formula $n=2$
+\end_inset
+
+ the first 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti number vanishes precisely when 
+\begin_inset Formula $m=1$
+\end_inset
+
+,
+ which by the results of 
+\begin_inset CommandInset citation
+LatexCommand citation
+key "KMS"
+literal "false"
+
+\end_inset
+
+ is equivalent to 
+\begin_inset Formula $G$
+\end_inset
+
+ being torsion-free (in this case,
+ strong 
+\begin_inset Formula $1$
+\end_inset
+
+-boundedness was already proved in 
+\begin_inset CommandInset citation
+LatexCommand citation
+after "Corollary~7.10"
+key "Jrank"
+literal "false"
+
+\end_inset
+
+).
+ The remaining assertions follow from Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and Corollary
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "cor:virtual"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Bibliography
@@ -10057,6 +10677,105 @@ Stochastic calculus with respect to free Brownian motion and analysis on Wigner 
 \series default
  (1998),
  373–409.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "BEHY"
+literal "false"
+
+\end_inset
+
+ M.
+\begin_inset space ~
+\end_inset
+
+Brannan,
+ F.
+\begin_inset space ~
+\end_inset
+
+Elzinga,
+ S.
+\begin_inset space ~
+\end_inset
+
+J.
+\begin_inset space ~
+\end_inset
+
+Harris and M.
+\begin_inset space ~
+\end_inset
+
+Yamashita,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Crossed product equivalence of quantum automorphism groups of finite dimensional $C^{*}$-algebras}"
+target "https://doi.org/10.1093/imrn/rnad060"
+literal "true"
+
+\end_inset
+
+,
+ Int.
+ Math.
+ Res.
+ Not.
+ IMRN (2023),
+ no.
+\begin_inset space ~
+\end_inset
+
+20,
+ 17749–17787.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "BR"
+literal "false"
+
+\end_inset
+
+ M.
+\begin_inset space ~
+\end_inset
+
+R.
+\begin_inset space ~
+\end_inset
+
+Bridson and A.
+\begin_inset space ~
+\end_inset
+
+W.
+\begin_inset space ~
+\end_inset
+
+Reid,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Profinite rigidity, Kleinian groups, and the cofinite Hopf property}"
+target "https://doi.org/10.1307/mmj/20217218"
+literal "true"
+
+\end_inset
+
+,
+ Michigan Math.
+ J.
+ 
+\series bold
+72
+\series default
+ (2022),
+ 25–49.
 \end_layout
 
 \begin_layout Bibliography
@@ -10187,6 +10906,47 @@ literal "true"
 \series default
  (2014),
  1404–1455.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "DL"
+literal "false"
+
+\end_inset
+
+ W.
+\begin_inset space ~
+\end_inset
+
+Dicks and P.
+\begin_inset space ~
+\end_inset
+
+A.
+\begin_inset space ~
+\end_inset
+
+Linnell,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{$L^2$-Betti numbers of one-relator groups}"
+target "https://doi.org/10.1007/s00208-006-0058-y"
+literal "true"
+
+\end_inset
+
+,
+ Math.
+ Ann.
+ 
+\series bold
+337
+\series default
+ (2007),
+ 855–874.
 \end_layout
 
 \begin_layout Bibliography
@@ -10623,6 +11383,112 @@ literal "true"
 \begin_layout Bibliography
 \begin_inset CommandInset bibitem
 LatexCommand bibitem
+key "Jrank"
+literal "false"
+
+\end_inset
+
+ K.
+\begin_inset space ~
+\end_inset
+
+Jung,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{The rank theorem and $L^2$-invariants in free entropy: Global upper bounds}"
+target "https://arxiv.org/abs/1602.04726"
+literal "true"
+
+\end_inset
+
+,
+ arXiv:1602.04726 (2016).
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "KMS"
+literal "false"
+
+\end_inset
+
+ A.
+\begin_inset space ~
+\end_inset
+
+Karrass,
+ W.
+\begin_inset space ~
+\end_inset
+
+Magnus and D.
+\begin_inset space ~
+\end_inset
+
+Solitar,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Elements of finite order in groups with a single defining relation}"
+target "https://doi.org/10.1002/cpa.3160130107"
+literal "true"
+
+\end_inset
+
+,
+ Comm.
+ Pure Appl.
+ Math.
+ 
+\series bold
+13
+\series default
+ (1960),
+ 57–66.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "LL"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+Lott and W.
+\begin_inset space ~
+\end_inset
+
+Lück,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{$L^2$-topological invariants of $3$-manifolds}"
+target "https://math.berkeley.edu/~lott/l2top.pdf"
+literal "true"
+
+\end_inset
+
+,
+ Invent.
+ Math.
+ 
+\series bold
+120
+\series default
+ (1995),
+ 15–60.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
 key "MS"
 literal "false"
 
@@ -10832,6 +11698,43 @@ literal "true"
 \begin_layout Bibliography
 \begin_inset CommandInset bibitem
 LatexCommand bibitem
+key "PetTh"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+Peterson and A.
+\begin_inset space ~
+\end_inset
+
+Thom,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Group cocycles and the ring of affiliated operators}"
+target "https://doi.org/10.1007/s00222-011-0310-2"
+literal "true"
+
+\end_inset
+
+,
+ Invent.
+ Math.
+ 
+\series bold
+185
+\series default
+ (2011),
+ 561–592.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
 key "PS"
 literal "false"
 
@@ -10954,6 +11857,32 @@ literal "true"
 
 ,
  arXiv:2610.19590v2 (2026).
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Son"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+Son,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Soficity of one-relator groups and reducible presentations}"
+target "https://arxiv.org/abs/2610.02213v3"
+literal "true"
+
+\end_inset
+
+,
+ arXiv:2610.02213v3 (2026).
 \end_layout
 
 \begin_layout Bibliography

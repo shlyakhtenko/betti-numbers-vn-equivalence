@@ -7,7 +7,7 @@ def bundle():
     page=ROOT/'index.html'
     require(page.read_text()==render(), 'Stale report')
     name='Microstates-formalization'
-    files={ROOT/f for f in ['.gitattributes','.gitignore','README.md','PLAN.md','Makefile','lakefile.toml',
+    files={ROOT/f for f in ['.gitattributes','.gitignore','README.md','DEFINITION_AUDIT.md','PLAN.md','Makefile','lakefile.toml',
             'lake-manifest.json','lean-toolchain','proofs.json','targets.json','reuse.json',
             'Microstates.lean','site/template.html','site/checkpoint.txt','.githooks/pre-commit','index.html',
             'paper/Microstates.lyx','paper/Microstates.tex','paper/Microstates.pdf','paper/references.json']}

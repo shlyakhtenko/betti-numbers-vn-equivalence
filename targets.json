@@ -1,10 +1,10 @@
 {
   "date": "28 December 2026",
-  "pages": 22,
+  "pages": 23,
   "manuscript": {
-    "paper/Microstates.lyx": "acae856b22d3206d3c9121004eb119dab3691bb120d8da1bc9478703c43af81d",
-    "paper/Microstates.tex": "5ab9712cbfe3d4a576c4e7cb4e9965258960c11f80797b061c04b122266a74b4",
-    "paper/Microstates.pdf": "d165fe13cbc21dd844742f0c1bb33cdf2752989a886dd8445ff9bf336df1d939"
+    "paper/Microstates.lyx": "342ebb3b77b9d258422f0c3e3ffb23b5471ab901a62bf634079c346979b5d256",
+    "paper/Microstates.tex": "e30a5d7bb5098523d8d7b8a6b8b0742bb58d7e2047df19efd0f61cbbd35c9bed",
+    "paper/Microstates.pdf": "b9fb087ef56c29fb55387509404f1a2cacd0622f3ac360793da1cad7838d9808"
   },
   "priority": [
     "4.3",
@@ -187,20 +187,23 @@
         "FrameTuple",
         "FrameOrbit",
         "StablePair",
-        "TheoremA"
+        "TheoremA",
+        "Definitions.theoremA",
+        "Definitions.packing"
       ],
       "source": [
         [
-          92,
-          102
+          93,
+          103
         ],
         [
-          171,
-          188
+          176,
+          194
         ]
       ],
       "formula": "",
       "endpoints": [
+        "Definitions.theoremA",
         "TheoremA.invariant",
         "TheoremA.criterion",
         "TheoremA.generators"
@@ -216,7 +219,7 @@
       "pages": "2, 15",
       "title": "The microstates dimension formula",
       "claim": "For an infinite finitely presented group G whose group von Neumann algebra embeds trace preservingly into an ultrapower of the hyperfinite II₁ factor, take X to be the real and imaginary parts of a finite symmetric generating set.",
-      "proved": "TheoremC.of_embedding proves δ₀(X) = 1 + β₁⁽²⁾(G) for an infinite finitely presented group and any finite symmetric generating tuple, in Jung’s packing convention. The embedding is specified by a trace-preserving map to a quotient of bounded sequences over an L²-dense matrix tower, with the trace given by the filter limit. TheoremC.equality needs only microstate approximability and TheoremC.sofic supplies it from soficity. TransferRelators.finite changes presentations. FlowLower.lower uses the concrete deformation and filtration equality directly, without the general free-product identification of Theorem 3.1. EntropyComparison.comparison proves the integrated bound via Gaussian translation and polynomial prediction. The Fox rank computation supplies the upper coefficient without the determinant conjecture. GroupAlgebraValue.singleton proves that all admissible finite symmetric group generating tuples give the same value. This establishes the group algebra notation in this setting without invoking general invariance under algebraic changes of variables.",
+      "proved": "TheoremC.of_embedding proves δ₀(X) = 1 + β₁⁽²⁾(G) for an infinite finitely presented group and any finite symmetric generating tuple, in Jung’s packing convention. The embedding is specified by a trace-preserving map to a quotient of bounded sequences over an L²-dense matrix tower, with the trace given by the filter limit. TheoremC.equality needs only microstate approximability and TheoremC.sofic supplies it from soficity. TransferRelators.finite changes presentations. FlowLower.lower uses the concrete deformation and filtration equality directly, without the general free-product identification of Theorem 3.1. EntropyComparison.comparison proves the integrated bound via Gaussian translation and polynomial prediction. The Fox rank computation supplies the upper coefficient without the determinant conjecture. AlgebraChange proves invariance of microstate existence and Jung dimension under equality of the generated unital complex algebras. AlgebraGenerators proves that the canonical Cartesian tuple generates the linear span of the group unitaries and that every finite self-adjoint tuple generating this span gives the same value. Definitions.theoremC supplies microstates and the formula directly from the tracial quotient hypothesis.",
       "todo": "",
       "deps": [
         "2.8",
@@ -321,25 +324,34 @@
         "NoiseComparison",
         "TransferRelators",
         "TheoremC",
-        "GroupAlgebraValue"
+        "GroupAlgebraValue",
+        "Definitions.theoremC",
+        "PackingScale",
+        "AlgebraChange",
+        "AlgebraGenerators"
       ],
       "source": [
         [
-          154,
-          169
+          159,
+          174
         ],
         [
-          1164,
-          1210
+          1177,
+          1223
         ]
       ],
       "formula": "δ₀(X) = δ₀(ℂG) = 1 + β₁⁽²⁾(G)",
       "endpoints": [
+        "Definitions.theoremC",
         "TheoremC.of_embedding",
         "TheoremC.equality",
         "TheoremC.sofic",
         "EntropyComparison.comparison",
-        "GroupAlgebraValue.equality"
+        "GroupAlgebraValue.equality",
+        "AlgebraChange.invariant",
+        "AlgebraGenerators.change",
+        "AlgebraGenerators.singleton",
+        "AlgebraGenerators.arbitrary"
       ],
       "anchors": {
         "thm:main": "C",
@@ -351,7 +363,7 @@
       "section": "1",
       "ref": "Notation · §1",
       "title": "Group coefficients and their total mass",
-      "pages": "2–3, 6",
+      "pages": "3, 6",
       "claim": "The coefficient τ(xg*) is the g-coordinate of xδₑ. For a finite family of entries, the total squared coefficient mass is the sum of their squared L² norms.",
       "proved": "The coefficient formula, Parseval and the total mass identity hold in the concrete matrix representation. The matrix trace is cyclic, monotone and faithful on positive elements. The real-linear coefficient map into ℓ²(G × (F × F)) is injective on the matrix algebra. Commuting with the right regular action is equivalent to membership in L(G).",
       "todo": "",
@@ -375,12 +387,12 @@
       ],
       "source": [
         [
-          218,
-          228
+          224,
+          234
         ],
         [
-          498,
-          503
+          506,
+          511
         ]
       ],
       "formula": "∑_h μ_X(h) = ∑_{g,j} τ(X_{g,j}* X_{g,j})",
@@ -405,8 +417,8 @@
       ],
       "source": [
         [
-          442,
-          468
+          449,
+          476
         ]
       ],
       "formula": "Z¹(G, λ) = ker 𝒥",
@@ -444,12 +456,12 @@
       ],
       "source": [
         [
-          469,
-          470
+          477,
+          478
         ],
         [
-          480,
-          487
+          488,
+          495
         ]
       ],
       "formula": "c_j(q(i)) = A_{i,j} δₑ",
@@ -486,12 +498,14 @@
         "Polar",
         "ColumnMap",
         "OrthogonalSplit",
-        "Dimension"
+        "Dimension",
+        "Definitions.agreement",
+        "Definitions.vanishing"
       ],
       "source": [
         [
-          469,
-          478
+          477,
+          486
         ]
       ],
       "formula": "Tr_G P = 1 + β₁⁽²⁾(q)",
@@ -531,12 +545,12 @@
       ],
       "source": [
         [
-          92,
-          102
+          93,
+          103
         ],
         [
-          469,
-          478
+          477,
+          486
         ]
       ],
       "formula": "Tr_G P = 1 + β₁⁽²⁾(G)     for infinite G",
@@ -566,8 +580,8 @@
       ],
       "source": [
         [
-          707,
-          715
+          716,
+          724
         ]
       ],
       "formula": "0 ≤ X ≤ P     ·     Tr_G(P − X) ≤ b",
@@ -602,8 +616,8 @@
       ],
       "source": [
         [
-          743,
-          754
+          752,
+          763
         ]
       ],
       "formula": "A = ∑_{n≥1} 2⁻ⁿ X_{nK/2}",
@@ -617,7 +631,7 @@
       "id": "2.3",
       "section": "2",
       "ref": "Proposition 2.3",
-      "pages": "6–9",
+      "pages": "6, 9",
       "title": "The universal operator inequality",
       "claim": "For every K > 0, construct a real 0 ≤ A ≤ P of support P for the kernel of a finite rectangular matrix over ℝG.",
       "proved": "KernelInequality.universal proves the inequality in the maximal group C*-algebra for every real rectangular group-ring matrix. The trace constant is chosen before K. CutSelection.estimates constructs the Gaussian witnesses. The proof uses the concrete cases of Lemmas 2.5–2.7 and does not require their abstract semifinite generalizations.",
@@ -640,12 +654,12 @@
       ],
       "source": [
         [
-          504,
-          512
+          512,
+          520
         ],
         [
-          707,
-          754
+          716,
+          763
         ]
       ],
       "formula": "ℒ_{μ_A} ≤ K ℒ_F     ·     Tr_G(P − A) ≤ C_𝒥 / K",
@@ -688,8 +702,8 @@
       ],
       "source": [
         [
-          519,
-          563
+          527,
+          571
         ]
       ],
       "formula": "",
@@ -742,8 +756,8 @@
       ],
       "source": [
         [
-          568,
-          617
+          576,
+          626
         ]
       ],
       "formula": "∑_h (exp(ψ(h)) − 1) μ_X(h) ≤ Tr_G(X − X²) ≤ Tr_G(P − X)",
@@ -789,8 +803,8 @@
       ],
       "source": [
         [
-          622,
-          656
+          631,
+          665
         ]
       ],
       "formula": "Tr_G(P − X) ≤ r ∑_{g∈Y} (1 − q_g)",
@@ -849,8 +863,8 @@
       ],
       "source": [
         [
-          660,
-          705
+          669,
+          714
         ]
       ],
       "formula": "1 − exp(−ψ(g)) ≤ 1 − q_g ≤ √(2ψ(g))",
@@ -886,12 +900,12 @@
       ],
       "source": [
         [
-          341,
-          347
+          348,
+          354
         ],
         [
-          755,
-          763
+          764,
+          772
         ]
       ],
       "formula": "",
@@ -908,7 +922,7 @@
       "id": "3.1",
       "section": "3",
       "ref": "Theorem 3.1",
-      "pages": "3–4, 10–12",
+      "pages": "3–4, 10, 12",
       "title": "Integration of regular cocycles",
       "claim": "Under (1.4) construct trace-preserving embeddings of L(G) into L(G) ∗ L(ℱ∞) with the prescribed first variation.",
       "proved": "CocycleRates.first_variation proves the O(t) error from the maximal inequality and the two free Itô norm identities. Gaussian vectors prove positivity of exp(−s‖c(g⁻¹h)‖²). RotationEstimate bounds the sum of squared rotation errors by Kt² times the total generator energy. GridError and FiniteRotationError prove the exact integrated rotation error for any finite set of coordinates. InfiniteError.variation proves the O(t) L² estimate for the concrete unitary path in the rotated noises, with the full infinite row. The finite error identity and the maximal group algebra bound control every truncation. The rotated series converges in operator norm by equality of moments. FixedVariation.exists_twist pulls the unitaries back through the rotation with their multiplication law, kernel membership and first variation. ScaledVariation.uniform scales the cocycles at time one to give an error at most Cε² uniformly over the generators. FlowEmbedding.exists_embedding gives trace-preserving injective star homomorphisms from L(G) in the concrete free product for arbitrary K, with a uniform Ct error for t positive. FlowSeries.series identifies the velocity by the norm-convergent diagonal series. TheoremFlow.integrate transports these embeddings to any generated tracial free product model with the prescribed group and countable semicircular family. FlowGraph.identify matches the two families pointwise. Only the rotation and action results of Lemma 3.2 enter this route, which uses Lemma 3.4 directly and does not require the separate crossed-product identification.",
@@ -956,24 +970,24 @@
       ],
       "source": [
         [
-          262,
-          268
+          268,
+          274
         ],
         [
-          333,
-          339
+          339,
+          346
         ],
         [
-          768,
-          780
+          777,
+          789
         ],
         [
-          781,
-          793
+          790,
+          802
         ],
         [
-          947,
-          978
+          956,
+          987
         ]
       ],
       "formula": "Φₜ(g) = g + i√t ∑ⱼ (Δ(cⱼ(g)) # Sⱼ)g + O(t) in L²",
@@ -1141,8 +1155,8 @@
       ],
       "source": [
         [
-          810,
-          852
+          819,
+          861
         ]
       ],
       "formula": "",
@@ -1193,8 +1207,8 @@
       ],
       "source": [
         [
-          864,
-          895
+          873,
+          904
         ]
       ],
       "formula": "½ ‖ρ(g)e − e‖² = dist₂(V_g(t), D)²",
@@ -1265,12 +1279,12 @@
       ],
       "source": [
         [
-          325,
-          331
+          331,
+          337
         ],
         [
-          896,
-          945
+          905,
+          954
         ]
       ],
       "formula": "ℬₜ = 𝒲ₜ",
@@ -1337,8 +1351,8 @@
       ],
       "source": [
         [
-          979,
-          1009
+          988,
+          1018
         ]
       ],
       "formula": "ℙ_g(Jₜ = ∞) = dist₂(V_g(t), ℬₜ)²",
@@ -1464,12 +1478,12 @@
       ],
       "source": [
         [
-          1012,
-          1040
+          1021,
+          1049
         ],
         [
-          1042,
-          1163
+          1051,
+          1176
         ]
       ],
       "formula": "δ₀(X) ≥ rank_B T",
@@ -1519,8 +1533,8 @@
       ],
       "source": [
         [
-          1212,
-          1240
+          1225,
+          1253
         ]
       ],
       "formula": "",
@@ -1553,8 +1567,8 @@
       ],
       "source": [
         [
-          1212,
-          1240
+          1225,
+          1253
         ]
       ],
       "formula": "",
@@ -1585,8 +1599,8 @@
       ],
       "source": [
         [
-          1241,
-          1262
+          1254,
+          1275
         ]
       ],
       "formula": "",
@@ -1665,28 +1679,31 @@
         "RootAgreement",
         "RootMean",
         "TreeMean",
-        "RandomTree"
+        "RandomTree",
+        "Definitions.theoremB",
+        "Definitions.presentation"
       ],
       "proved": "RandomTree.examples proves Theorem B, including non-treeability of both groups. RandomTree.numerical gives the numerical Betti statement. RandomTree.criterion proves amenability for countable treeable groups with vanishing first reduced regular cohomology. Treeability uses an invariant random spanning tree. Both limits are countable, ICC, LEF and sofic, have factor L(ℱ₂), and have vanishing first L²-Betti number. The quotient limit is finitely generated. If finitely presented, it would embed in a stage, impossible since its finite subgroups have unbounded order. The injection limit has a strict exhaustion by finitely generated virtually free groups. DirectPrime.numerical uses the finite-restriction definition of the Betti number. Lean derives nonamenability from the factor identification and the free group paradoxical decomposition. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths. TreeLabels.bound proves the outgoing probability bound for finite equivariantly labeled edges of an invariant random tree. The potential and measurable walk constructions are proved directly. TreeOrientation and ForestCharge bound the cost of additional directed edges. With independent uniform vertex labels and marking probability p, MarkedRoots bounds the probability that a fixed edge joins different roots by 2p. RootAgreement applies Borel–Cantelli at p = 2⁻ⁿ. RootMean and TreeMean obtain the invariant mean.",
       "endpoints": [
+        "Definitions.theoremB",
         "RandomTree.examples",
         "RandomTree.numerical",
         "RandomTree.criterion"
       ],
       "formula": "",
-      "pages": "1, 16–17",
+      "pages": "1–2, 16–17",
       "source": [
         [
-          112,
-          124
+          117,
+          129
         ],
         [
-          1264,
-          1277
+          1277,
+          1290
         ],
         [
-          1333,
-          1350
+          1346,
+          1363
         ]
       ],
       "anchors": {
@@ -1871,16 +1888,16 @@
       "pages": "16–18, 20–21",
       "source": [
         [
-          1279,
-          1313
+          1292,
+          1326
         ],
         [
-          1421,
-          1453
+          1434,
+          1466
         ],
         [
-          1612,
-          1694
+          1627,
+          1709
         ]
       ],
       "anchors": {
@@ -1930,12 +1947,12 @@
       "pages": "17–18",
       "source": [
         [
-          1315,
-          1322
+          1328,
+          1335
         ],
         [
-          1386,
-          1419
+          1399,
+          1432
         ]
       ],
       "anchors": {
@@ -1976,12 +1993,12 @@
       "pages": "17",
       "source": [
         [
-          1325,
-          1331
+          1338,
+          1344
         ],
         [
-          1354,
-          1384
+          1367,
+          1397
         ]
       ],
       "anchors": {
@@ -2012,8 +2029,8 @@
       "pages": "17",
       "source": [
         [
-          1341,
-          1349
+          1354,
+          1362
         ]
       ],
       "anchors": {}
@@ -2170,8 +2187,8 @@
       "pages": "18–19",
       "source": [
         [
-          1455,
-          1481
+          1468,
+          1494
         ]
       ],
       "anchors": {
@@ -2265,8 +2282,8 @@
       "pages": "19–20",
       "source": [
         [
-          1482,
-          1610
+          1495,
+          1625
         ]
       ],
       "anchors": {
@@ -2274,5 +2291,16 @@
         "eq:localgroup": "5.3"
       }
     }
-  ]
+  ],
+  "excluded": {
+    "6": {
+      "title": "Applications",
+      "anchors": [
+        "sec:applications",
+        "cor:virtual",
+        "cor:kleinian",
+        "cor:onerelator"
+      ]
+    }
+  }
 }

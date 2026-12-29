@@ -2,6 +2,9 @@
 
 Lean formalization of Dima Shlyakhtenko’s *Vanishing of the first L²-Betti number and W∗-equivalence*.
 
+**Scope.** The formalization covers Sections 1–5. Section 6 (Applications) is excluded from the Lean project and all tracker totals.
+
+- [Definition audit](DEFINITION_AUDIT.md) and [checked statements of Theorems A, B and C](Microstates/Definitions.lean).
 - [LyX manuscript](paper/Microstates.lyx), [LaTeX export](paper/Microstates.tex) and [PDF](paper/Microstates.pdf) from 28 December 2026.
 - [Proof dashboard](index.html). Download this standalone file and open it in a browser. Each row contains the source passage, the precise Lean types, proof code, dependencies, and open work.
 - [Read the strategy](PLAN.md). All 31 targets have audited endpoints. [Theorem B](Microstates/RandomTree.lean), restated as Theorem 5.1, includes a direct proof of non-treeability using invariant random spanning trees.

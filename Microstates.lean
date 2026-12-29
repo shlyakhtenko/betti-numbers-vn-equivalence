@@ -1,3 +1,4 @@
+-- Sections 1–5 only. Section 6 (Applications) is excluded.
 import Microstates.AbelianApproximation
 import Microstates.AbelianBasis
 import Microstates.AbelianModel
@@ -15,6 +16,8 @@ import Microstates.AdaptedLimit
 import Microstates.Admissible
 import Microstates.Aggregate
 import Microstates.AlgebraAction
+import Microstates.AlgebraChange
+import Microstates.AlgebraGenerators
 import Microstates.AllMoments
 import Microstates.AllTimes
 import Microstates.AlternatingTrace
@@ -284,6 +287,7 @@ import Microstates.CyclicRecursion
 import Microstates.CyclicRoot
 import Microstates.CyclicSlices
 import Microstates.CyclicTrace
+import Microstates.Definitions
 import Microstates.DenseBicommutant
 import Microstates.DenseExtension
 import Microstates.DenseGenerators
@@ -736,6 +740,7 @@ import Microstates.OrthogonalSplit
 import Microstates.Overlap
 import Microstates.Packing
 import Microstates.PackingReduction
+import Microstates.PackingScale
 import Microstates.PaddedMatrix
 import Microstates.PaddedTuple
 import Microstates.PaddingMoment
