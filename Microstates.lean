@@ -360,6 +360,7 @@ import Microstates.EqualSupports
 import Microstates.EulerScalar
 import Microstates.ExampleLimits
 import Microstates.Examples
+import Microstates.ExceptionalPaths
 import Microstates.ExpectationGram
 import Microstates.Explosion
 import Microstates.FCCenter
@@ -743,6 +744,8 @@ import Microstates.PartialPolar
 import Microstates.Passage
 import Microstates.PastEndpoints
 import Microstates.PastLaw
+import Microstates.PathBudget
+import Microstates.PathCoefficient
 import Microstates.PathCompression
 import Microstates.PathFreeness
 import Microstates.PathReduction
@@ -1090,6 +1093,8 @@ import Microstates.TransferRelators
 import Microstates.TranslateColumn
 import Microstates.Transvection
 import Microstates.TreeAverage
+import Microstates.TreeConstraints
+import Microstates.TreeDivergence
 import Microstates.TreeSlope
 import Microstates.TreeWalk
 import Microstates.Treeability

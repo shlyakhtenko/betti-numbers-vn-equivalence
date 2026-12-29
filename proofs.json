@@ -1,7 +1,7 @@
 {
   "toolchain": "leanprover/lean4:v4.30.0",
   "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
-  "sha256": "ad2fd254dfc928417929f851d981a9b03f7b797c1071b469c5a5706255034122",
+  "sha256": "dc4b2b6bf807e407b87c7c064ceaa680f81259cc5672859d0cc43b0d59070def",
   "reuse": "e631363ef3f3aa9360db4d58a9c0daba19233dc4",
   "theorems": {
     "Microstates.AbelianApproximation.model": {
@@ -15150,6 +15150,17 @@
       "line": 55,
       "root": "Microstates",
       "signature": "Microstates.Examples.exhaustion (ρ : (i j : ℕ) → i ≤ j → Microstates.StageModel.G i →* Microstates.StageModel.G j)\n  [DirectedSystem Microstates.StageModel.G fun x1 x2 x3 => ⇑(ρ x1 x2 x3)]\n  (h : ∀ (n : ℕ), Function.Injective ⇑(ρ n (n + 1) ⋯)) (p : ∀ (n : ℕ), ¬Function.Surjective ⇑(ρ n (n + 1) ⋯)) :\n  Microstates.Examples.Exhaustion (DirectLimit Microstates.StageModel.G ρ)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ExceptionalPaths.select": {
+      "file": "Microstates/ExceptionalPaths.lean",
+      "line": 13,
+      "root": "Microstates",
+      "signature": "Microstates.ExceptionalPaths.select.{u_1, u_2, u_3} {Ω : Type u_1} {G : Type u_2} {J : Type u_3} [MeasurableSpace Ω]\n  [Countable G] [Countable J] (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (shape : G → Ω → J)\n  (hm : ∀ (g : G) (j : J), MeasurableSet {ω | shape g ω = j}) {ε : ENNReal} (hε : ε ≠ 0) :\n  ∃ good, ∑' (p : (g : G) × { j // j ∉ good g }), μ {ω | shape p.fst ω = ↑p.snd} < ε",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -30746,6 +30757,39 @@
         "propext"
       ]
     },
+    "Microstates.PathBudget.witness": {
+      "file": "Microstates/PathBudget.lean",
+      "line": 34,
+      "root": "Microstates",
+      "signature": "Microstates.PathBudget.witness.{u_1, u_2, u_3, u_4, u_5} {G : Type u_1} {I : Type u_2} {F : Type u_3} {Ω : Type u_4}\n  [Group G] [Fintype I] [Fintype F] [MeasurableSpace Ω] {J : Type u_5} [Countable G] [Countable J]\n  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ]\n  (T : I → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : I → Set Ω)\n  (ht :\n    ∀ (i : I) (g : G) (x : ↥(Complementation.GroupHilbert G)),\n      (T i) ((Complementation.rightRegularOperator g) x) =\n        (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator g)) ((T i) x))\n  (hs : ∀ (i : I), MeasurableSet (S i)) (shape : G → Ω → J) (hm : ∀ (g : G) (j : J), MeasurableSet {ω | shape g ω = j})\n  (v : J → PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (hv : ∀ (j : J), v j ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G))\n  (h : ∑' (i : I), a.μ (S i) < ↑(Fintype.card F)) :\n  ∃ ω w,\n    w ≠ 0 ∧\n      (∀ (i : I) (x : G), a.act x ω ∈ S i → inner ℂ ((T i) (Complementation.groupDelta x)) w = 0) ∧\n        ∃ good,\n          ∀ (g x : G),\n            shape g (a.act x ω) ∉ good g → Microstates.PathCoefficient.evaluate v w (shape g (a.act x ω)) x = 0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.PathCoefficient.squareSummable": {
+      "file": "Microstates/PathCoefficient.lean",
+      "line": 27,
+      "root": "Microstates",
+      "signature": "Microstates.PathCoefficient.squareSummable.{u_1, u_3, u_5} {G : Type u_1} {F : Type u_3} [Group G] [Fintype F]\n  {J : Type u_5} (v : J → PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (hv : ∀ (j : J), v j ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G))\n  (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (shape : G → J) (good : Finset J)\n  (bad : ∀ (x : G), shape x ∉ good → Microstates.PathCoefficient.evaluate v w (shape x) x = 0) :\n  ∃ b, ∀ (x : G), ↑b x = Microstates.PathCoefficient.evaluate v w (shape x) x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.PathCoefficient.regular": {
+      "file": "Microstates/PathCoefficient.lean",
+      "line": 47,
+      "root": "Microstates",
+      "signature": "Microstates.PathCoefficient.regular.{u_1, u_3, u_5} {G : Type u_1} {F : Type u_3} [Group G] [Fintype F] {J : Type u_5}\n  (v : J → PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (hv : ∀ (j : J), v j ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G))\n  (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (shape : G → G → J) (good : G → Finset J)\n  (bad : ∀ (h x : G), shape h x ∉ good h → Microstates.PathCoefficient.evaluate v w (shape h x) x = 0) (f : G → ℂ)\n  (hf : ∀ (h x : G), Microstates.PathCoefficient.evaluate v w (shape h x) x = f (h⁻¹ * x) - f x) :\n  ∃ b, FreeComplements.IsRegularCocycle b ∧ ∀ (h x : G), ↑(b h) x = f (h⁻¹ * x) - f x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
     "Microstates.PathCompression.generator": {
       "file": "Microstates/PathCompression.lean",
       "line": 20,
@@ -45700,6 +45744,50 @@
       "line": 38,
       "root": "Microstates",
       "signature": "Microstates.TreeAverage.defect.{u_1} {V : Type u_1} (P : (V → ℝ) →ₗ[ℝ] V → ℝ)\n  (contract : ∀ (f : V → ℝ) (C : ℝ), (∀ (x : V), |f x| ≤ C) → ∀ (x : V), |P f x| ≤ C) {f : V → ℝ} {C : ℝ}\n  (hb : ∀ (x : V), |f x| ≤ C) (n : ℕ) (x : V) :\n  |P ((Microstates.TreeAverage.avg P n) f) x - (Microstates.TreeAverage.avg P n) f x| ≤ (↑n)⁻¹ * (2 * C)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeConstraints.bound": {
+      "file": "Microstates/TreeConstraints.lean",
+      "line": 18,
+      "root": "Microstates",
+      "signature": "Microstates.TreeConstraints.bound {G F Ω J : Type} [Group G] [Fintype F] [MeasurableSpace Ω] [Countable G] [Countable J]\n  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (f : F → G) (S : F → Set Ω)\n  (hs : ∀ (i : F), MeasurableSet (S i)) (shape : G → Ω → J) (hm : ∀ (g : G) (j : J), MeasurableSet {ω | shape g ω = j})\n  (v : J → PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (hv : ∀ (j : J), v j ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)) (h : Microstates.Examples.Vanishes G)\n  (integrate :\n    ∀ (ω : Ω) (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)),\n      ∃ p, ∀ (g x : G), Microstates.PathCoefficient.evaluate v w (shape g (a.act x ω)) x = p (g⁻¹ * x) - p x)\n  (edge :\n    ∀ (ω : Ω) (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (i : F) (x : G),\n      a.act x ω ∈ S i → Microstates.PathCoefficient.evaluate v w (shape (f i) (a.act x ω)) x = ↑(w.ofLp i) x) :\n  ↑(Fintype.card F) ≤ ∑ i, a.μ (S i)ᶜ + 1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeConstraints.outgoing": {
+      "file": "Microstates/TreeConstraints.lean",
+      "line": 59,
+      "root": "Microstates",
+      "signature": "Microstates.TreeConstraints.outgoing {G F Ω J : Type} [Group G] [Fintype F] [MeasurableSpace Ω] [Countable G]\n  [Countable J] (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (f : F → G)\n  (S : F → Set Ω) (hs : ∀ (i : F), MeasurableSet (S i)) (shape : G → Ω → J)\n  (hm : ∀ (g : G) (j : J), MeasurableSet {ω | shape g ω = j})\n  (v : J → PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (hv : ∀ (j : J), v j ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)) (h : Microstates.Examples.Vanishes G)\n  (integrate :\n    ∀ (ω : Ω) (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)),\n      ∃ p, ∀ (g x : G), Microstates.PathCoefficient.evaluate v w (shape g (a.act x ω)) x = p (g⁻¹ * x) - p x)\n  (edge :\n    ∀ (ω : Ω) (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (i : F) (x : G),\n      a.act x ω ∈ S i → Microstates.PathCoefficient.evaluate v w (shape (f i) (a.act x ω)) x = ↑(w.ofLp i) x) :\n  ∑ i, a.μ (S i) ≤ 1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeDivergence.orthogonal": {
+      "file": "Microstates/TreeDivergence.lean",
+      "line": 9,
+      "root": "Microstates",
+      "signature": "Microstates.TreeDivergence.orthogonal {G F : Type} [Group G] [Fintype F] (f : F → G)\n  (h : Microstates.Examples.Vanishes G) (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (hw : ∀ (x : G), inner ℂ ((Microstates.Coboundary.boundary (FreeGroup.lift f)) (Complementation.groupDelta x)) w = 0)\n  (b : G → ↥(Complementation.GroupHilbert G)) (hb : FreeComplements.IsRegularCocycle b) :\n  inner ℂ (WithLp.toLp 2 fun i => b (f i)) w = 0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeDivergence.zero": {
+      "file": "Microstates/TreeDivergence.lean",
+      "line": 38,
+      "root": "Microstates",
+      "signature": "Microstates.TreeDivergence.zero {G F : Type} [Group G] [Fintype F] (f : F → G) (h : Microstates.Examples.Vanishes G)\n  (w : PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (hw : ∀ (x : G), inner ℂ ((Microstates.Coboundary.boundary (FreeGroup.lift f)) (Complementation.groupDelta x)) w = 0)\n  (b : G → ↥(Complementation.GroupHilbert G)) (hb : FreeComplements.IsRegularCocycle b)\n  (he : ∀ (i : F) (x : G), ↑(w.ofLp i) x = 0 ∨ ↑(b (f i)) x = ↑(w.ofLp i) x) : w = 0",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -88669,5 +88757,5 @@
       ]
     }
   },
-  "checked_at": "2026-12-28T17:25:17-08:00"
+  "checked_at": "2026-12-28T17:32:54-08:00"
 }
