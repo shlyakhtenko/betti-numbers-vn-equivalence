@@ -4,7 +4,7 @@ Lean formalization of Dima Shlyakhtenko’s *Vanishing of the first L²-Betti nu
 
 - [LyX manuscript](paper/Microstates.lyx), [LaTeX export](paper/Microstates.tex) and [PDF](paper/Microstates.pdf) from 28 December 2026.
 - [Proof dashboard](index.html). Download this standalone file and open it in a browser. Each row contains the source passage, the precise Lean types, proof code, dependencies, and open work.
-- [Read the strategy](PLAN.md). All five sections are active. Theorem B is restated as Theorem 5.1.
+- [Read the strategy](PLAN.md). All 31 targets have audited endpoints. [Theorem B](Microstates/RandomTree.lean), restated as Theorem 5.1, includes a direct proof of non-treeability using invariant random spanning trees.
 - [Inspect the target map](targets.json) and [the public declaration audit](proofs.json).
 - [See the upstream source inventory](reuse.json). The necessary Lean files are included. No other project checkout is required.
 

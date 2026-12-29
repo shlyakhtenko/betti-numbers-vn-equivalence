@@ -292,6 +292,7 @@ import Microstates.DensePair
 import Microstates.Density
 import Microstates.DensityPair
 import Microstates.DerivationDescent
+import Microstates.Descent
 import Microstates.DeterminantCriterion
 import Microstates.DeterminantLog
 import Microstates.DiagonalCut
@@ -430,6 +431,8 @@ import Microstates.FlowPair
 import Microstates.FlowRate
 import Microstates.FlowSeries
 import Microstates.FlowTransport
+import Microstates.ForestCharge
+import Microstates.ForestRoot
 import Microstates.FoxColumns
 import Microstates.FoxDerivative
 import Microstates.FoxEntropy
@@ -619,6 +622,9 @@ import Microstates.LogTail
 import Microstates.LogTransfer
 import Microstates.LongWords
 import Microstates.LossContinuity
+import Microstates.MarkHeight
+import Microstates.MarkedAction
+import Microstates.MarkedRoots
 import Microstates.MartingaleSum
 import Microstates.MassTransport
 import Microstates.MatrixAction
@@ -804,6 +810,7 @@ import Microstates.QuotientDistance
 import Microstates.QuotientLift
 import Microstates.RandomDimension
 import Microstates.RandomSpan
+import Microstates.RandomTree
 import Microstates.RangeCut
 import Microstates.RangeTrace
 import Microstates.Rank
@@ -863,6 +870,9 @@ import Microstates.RightCommutant
 import Microstates.RingDensity
 import Microstates.RingLimit
 import Microstates.RiskIntegral
+import Microstates.RootAgreement
+import Microstates.RootCharge
+import Microstates.RootMean
 import Microstates.RotateSummands
 import Microstates.RotatedBounds
 import Microstates.RotatedChaos
@@ -1098,6 +1108,8 @@ import Microstates.TreeAverage
 import Microstates.TreeConstraints
 import Microstates.TreeDivergence
 import Microstates.TreeLabels
+import Microstates.TreeMean
+import Microstates.TreeOrientation
 import Microstates.TreePotential
 import Microstates.TreeRoute
 import Microstates.TreeSlope
@@ -1132,6 +1144,7 @@ import Microstates.VelocityNorm
 import Microstates.VelocityPair
 import Microstates.VelocityRank
 import Microstates.VelocitySeries
+import Microstates.VertexLabels
 import Microstates.VonNeumannPacking
 import Microstates.WeakCompact
 import Microstates.WeakOperators

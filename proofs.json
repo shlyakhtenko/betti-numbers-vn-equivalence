@@ -1,7 +1,7 @@
 {
   "toolchain": "leanprover/lean4:v4.30.0",
   "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
-  "sha256": "1e906451d3a6f8f7852366d4700a52b2e700087cab3dd73f93bfda5388f00129",
+  "sha256": "95fe04f4a7dc377f68a2250c9c8fd46ac8ebae9150d613e7a1860000d5924e2d",
   "reuse": "e631363ef3f3aa9360db4d58a9c0daba19233dc4",
   "theorems": {
     "Microstates.AbelianApproximation.model": {
@@ -12440,6 +12440,17 @@
         "propext"
       ]
     },
+    "Microstates.Descent.choose": {
+      "file": "Microstates/Descent.lean",
+      "line": 16,
+      "root": "Microstates",
+      "signature": "Microstates.Descent.choose {G Ω : Type} [Group G] [Countable G] [MeasurableSpace Ω] (a : Microstates.CutAction.Data G Ω)\n  (T : Ω → SimpleGraph G) (d : Ω → G → ℕ) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k))\n  (dm : ∀ (x : G), Measurable fun ω => d ω x) (dc : ∀ (ω : Ω) (x k : G), d (a.act k ω) x = d ω (x * k))\n  (dl : ∀ (ω : Ω) (x : G), d ω x ≠ 0 → ∃ y, (T ω).Adj x y ∧ d ω y < d ω x) : Nonempty (Microstates.Descent.Step a T d)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
     "Microstates.DeterminantCriterion.of_embedding": {
       "file": "Microstates/DeterminantCriterion.lean",
       "line": 25,
@@ -17350,6 +17361,83 @@
       "line": 27,
       "root": "Microstates",
       "signature": "Microstates.FlowTransport.transport {G A B : Type} [Group G] [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A]\n  [CStarAlgebra B] [PartialOrder B] [StarOrderedRing B] {τ : CStarAbsorption.FaithfulTracialState A}\n  {σ : CStarAbsorption.FaithfulTracialState B} {u : G →* A} {v : G →* B} {S : ℕ → A} {T : ℕ → B} {m : ℕ}\n  (c : Fin m → G → ↥(Complementation.GroupHilbert G)) (M : Microstates.FlowModel.Model τ u S)\n  (N : Microstates.FlowModel.Model σ v T) {F : Finset G} (h : Microstates.FlowTransport.Statement c τ u S F) :\n  Microstates.FlowTransport.Statement c σ v T F",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ForestCharge.budget": {
+      "file": "Microstates/ForestCharge.lean",
+      "line": 9,
+      "root": "Microstates",
+      "signature": "Microstates.ForestCharge.budget {Ω G : Type} [MeasurableSpace Ω] [Countable G] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] (A B : G → Set Ω) (ha : ∀ (y : G), MeasurableSet (A y))\n  (hb : ∀ (y : G), MeasurableSet (B y)) (hd : Pairwise (Function.onFun Disjoint A))\n  (he : ∀ (y : G), Disjoint (A y) (B y)) (ht : ∑' (y : G), μ (A y ∪ B y) ≤ 1) : ∑' (y : G), μ (B y) ≤ μ (⋃ y, A y)ᶜ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ForestCharge.extra": {
+      "file": "Microstates/ForestCharge.lean",
+      "line": 34,
+      "root": "Microstates",
+      "signature": "Microstates.ForestCharge.extra {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G]\n  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)\n  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) (A B : Ω → G → G → Prop)\n  (am : ∀ (x y : G), MeasurableSet {ω | A ω x y}) (bm : ∀ (x y : G), MeasurableSet {ω | B ω x y})\n  (ac : ∀ (ω : Ω) (x y k : G), A (a.act k ω) x y ↔ A ω (x * k) (y * k))\n  (bc : ∀ (ω : Ω) (x y k : G), B (a.act k ω) x y ↔ B ω (x * k) (y * k))\n  (aa : ∀ (ω : Ω) (x y : G), A ω x y → (T ω).Adj x y ∧ ¬A ω y x)\n  (ba : ∀ (ω : Ω) (x y : G), B ω x y → (T ω).Adj x y ∧ ¬B ω y x ∧ ¬A ω x y ∧ ¬A ω y x)\n  (unique : ∀ (ω : Ω) (x y z : G), A ω x y → A ω x z → y = z) (h : Microstates.Examples.Vanishes G) :\n  ∑' (y : G), a.μ {ω | B ω 1 y} ≤ a.μ {ω | ¬∃ y, A ω 1 y}",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ForestRoot.stable": {
+      "file": "Microstates/ForestRoot.lean",
+      "line": 12,
+      "root": "Microstates",
+      "signature": "Microstates.ForestRoot.stable {G Ω : Type} [Group G] [MeasurableSpace Ω] {a : Microstates.CutAction.Data G Ω}\n  {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d) (ω : Ω) (x : G) (n : ℕ)\n  (hn : d ω x ≤ n) : (s.next ω)^[n] x = Microstates.ForestRoot.root s ω x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ForestRoot.same": {
+      "file": "Microstates/ForestRoot.lean",
+      "line": 31,
+      "root": "Microstates",
+      "signature": "Microstates.ForestRoot.same {G Ω : Type} [Group G] [MeasurableSpace Ω] {a : Microstates.CutAction.Data G Ω}\n  {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d) (ω : Ω) (x : G) :\n  Microstates.ForestRoot.root s ω (s.next ω x) = Microstates.ForestRoot.root s ω x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ForestRoot.measurable_iterate": {
+      "file": "Microstates/ForestRoot.lean",
+      "line": 38,
+      "root": "Microstates",
+      "signature": "Microstates.ForestRoot.measurable_iterate {G Ω : Type} [Group G] [Countable G] [MeasurableSpace Ω]\n  {a : Microstates.CutAction.Data G Ω} {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d)\n  (n : ℕ) (x y : G) : MeasurableSet {ω | (s.next ω)^[n] x = y}",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ForestRoot.measurable": {
+      "file": "Microstates/ForestRoot.lean",
+      "line": 50,
+      "root": "Microstates",
+      "signature": "Microstates.ForestRoot.measurable {G Ω : Type} [Group G] [Countable G] [MeasurableSpace Ω]\n  {a : Microstates.CutAction.Data G Ω} {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d)\n  (dm : ∀ (x : G), Measurable fun ω => d ω x) (x y : G) : MeasurableSet {ω | Microstates.ForestRoot.root s ω x = y}",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ForestRoot.shift": {
+      "file": "Microstates/ForestRoot.lean",
+      "line": 61,
+      "root": "Microstates",
+      "signature": "Microstates.ForestRoot.shift {G Ω : Type} [Group G] [MeasurableSpace Ω] {a : Microstates.CutAction.Data G Ω}\n  {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d)\n  (dc : ∀ (ω : Ω) (x k : G), d (a.act k ω) x = d ω (x * k)) (ω : Ω) (x k : G) :\n  Microstates.ForestRoot.root s (a.act k ω) x * k = Microstates.ForestRoot.root s ω (x * k)",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -25121,6 +25209,156 @@
       "line": 119,
       "root": "Microstates",
       "signature": "Microstates.LossContinuity.continuousOn_of_correlation.{u_1} {A : Type u_1} [CStarAlgebra A] {τ : A →ₗ[ℂ] ℂ} {V : ℝ → A}\n  {W B : ℝ → StarSubalgebra ℂ A} {E : ℝ → A → A} {r : ℝ} (ht : Microstates.TraceProjection.FaithfulTrace τ)\n  (hE : ∀ t ≥ 0, Microstates.TraceDistance.IsExpectation τ (B t) (E t)) (had : ∀ s ≥ 0, V s ∈ W s)\n  (hpast : ∀ (s t : ℝ), 0 ≤ s → s ≤ t → ∀ x ∈ W s, E t x = E s x) (hu : ∀ t ≥ 0, V t ∈ unitary A)\n  (hcor : ∀ (s t : ℝ), 0 ≤ s → s ≤ t → (τ (star (V s) * V t)).re = Real.exp (-(t - s) * r / 2)) :\n  ContinuousOn (fun s => Microstates.TraceDistance.distanceSq τ (B s) (V s)) (Set.Ici 0)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkHeight.measurable_near": {
+      "file": "Microstates/MarkHeight.lean",
+      "line": 21,
+      "root": "Microstates",
+      "signature": "Microstates.MarkHeight.measurable_near {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)\n  (M : Ω → G → Prop) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y}) (mm : ∀ (x : G), MeasurableSet {ω | M ω x})\n  (n : ℕ) (x : G) : MeasurableSet {ω | Microstates.MarkHeight.near T M ω n x}",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkHeight.covariant": {
+      "file": "Microstates/MarkHeight.lean",
+      "line": 29,
+      "root": "Microstates",
+      "signature": "Microstates.MarkHeight.covariant {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G]\n  (a : Microstates.CutAction.Data G Ω) (T : Ω → SimpleGraph G) (M : Ω → G → Prop)\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k))\n  (mc : ∀ (ω : Ω) (x k : G), M (a.act k ω) x ↔ M ω (x * k)) (ω : Ω) (k : G) (n : ℕ) (x : G) :\n  Microstates.MarkHeight.near T M (a.act k ω) n x ↔ Microstates.MarkHeight.near T M ω n (x * k)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkHeight.reach": {
+      "file": "Microstates/MarkHeight.lean",
+      "line": 37,
+      "root": "Microstates",
+      "signature": "Microstates.MarkHeight.reach {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)\n  (M : Ω → G → Prop) (ω : Ω) (x y : G) (p : (T ω).Walk x y) (hy : M ω y) : ∃ n, Microstates.MarkHeight.near T M ω n x",
+      "axioms": []
+    },
+    "Microstates.MarkHeight.exists_hit": {
+      "file": "Microstates/MarkHeight.lean",
+      "line": 49,
+      "root": "Microstates",
+      "signature": "Microstates.MarkHeight.exists_hit {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)\n  (M : Ω → G → Prop) (ht : ∀ (ω : Ω), (T ω).Connected) (ω : Ω) (x : G) : ∃ n, Microstates.MarkHeight.hit T M ω x n",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkHeight.measurable_level": {
+      "file": "Microstates/MarkHeight.lean",
+      "line": 61,
+      "root": "Microstates",
+      "signature": "Microstates.MarkHeight.measurable_level {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)\n  (M : Ω → G → Prop) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y}) (mm : ∀ (x : G), MeasurableSet {ω | M ω x})\n  (ht : ∀ (ω : Ω), (T ω).Connected) (x : G) : Measurable fun ω => Microstates.MarkHeight.level T M ht ω x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkHeight.shift": {
+      "file": "Microstates/MarkHeight.lean",
+      "line": 70,
+      "root": "Microstates",
+      "signature": "Microstates.MarkHeight.shift {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G]\n  (a : Microstates.CutAction.Data G Ω) (T : Ω → SimpleGraph G) (M : Ω → G → Prop)\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k))\n  (mc : ∀ (ω : Ω) (x k : G), M (a.act k ω) x ↔ M ω (x * k)) (ht : ∀ (ω : Ω), (T ω).Connected) (ω : Ω) (x k : G) :\n  Microstates.MarkHeight.level T M ht (a.act k ω) x = Microstates.MarkHeight.level T M ht ω (x * k)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkHeight.zero": {
+      "file": "Microstates/MarkHeight.lean",
+      "line": 77,
+      "root": "Microstates",
+      "signature": "Microstates.MarkHeight.zero {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)\n  (M : Ω → G → Prop) (ht : ∀ (ω : Ω), (T ω).Connected) (ω : Ω) (x : G) :\n  Microstates.MarkHeight.level T M ht ω x = 0 ↔ M ω x ∨ ¬∃ y, M ω y",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkHeight.lower": {
+      "file": "Microstates/MarkHeight.lean",
+      "line": 81,
+      "root": "Microstates",
+      "signature": "Microstates.MarkHeight.lower {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)\n  (M : Ω → G → Prop) (ht : ∀ (ω : Ω), (T ω).Connected) (ω : Ω) (x : G)\n  (h : Microstates.MarkHeight.level T M ht ω x ≠ 0) :\n  ∃ y, (T ω).Adj x y ∧ Microstates.MarkHeight.level T M ht ω y < Microstates.MarkHeight.level T M ht ω x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkedAction.first": {
+      "file": "Microstates/MarkedAction.lean",
+      "line": 30,
+      "root": "Microstates",
+      "signature": "Microstates.MarkedAction.first {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)\n  [MeasureTheory.IsProbabilityMeasure a.μ] :\n  MeasureTheory.MeasurePreserving Prod.fst (Microstates.MarkedAction.extend a).μ a.μ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkedAction.second": {
+      "file": "Microstates/MarkedAction.lean",
+      "line": 33,
+      "root": "Microstates",
+      "signature": "Microstates.MarkedAction.second {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)\n  [MeasureTheory.IsProbabilityMeasure a.μ] :\n  MeasureTheory.MeasurePreserving Prod.snd (Microstates.MarkedAction.extend a).μ (Microstates.VertexLabels.law G)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkedAction.marked": {
+      "file": "Microstates/MarkedAction.lean",
+      "line": 36,
+      "root": "Microstates",
+      "signature": "Microstates.MarkedAction.marked {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)\n  [MeasureTheory.IsProbabilityMeasure a.μ] (x : G) (p : ↑unitInterval) :\n  (Microstates.MarkedAction.extend a).μ {ω | ω.2 x ≤ p} = ENNReal.ofReal ↑p",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkedAction.exists_mark": {
+      "file": "Microstates/MarkedAction.lean",
+      "line": 42,
+      "root": "Microstates",
+      "signature": "Microstates.MarkedAction.exists_mark {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)\n  [MeasureTheory.IsProbabilityMeasure a.μ] [Infinite G] (p : ↑unitInterval) (hp : 0 < ↑p) :\n  ∀ᵐ (ω : Ω × (G → ↑unitInterval)) ∂(Microstates.MarkedAction.extend a).μ, ∃ x, ω.2 x ≤ p",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkedAction.distinct": {
+      "file": "Microstates/MarkedAction.lean",
+      "line": 46,
+      "root": "Microstates",
+      "signature": "Microstates.MarkedAction.distinct {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)\n  [MeasureTheory.IsProbabilityMeasure a.μ] {x y : G} (h : x ≠ y) :\n  ∀ᵐ (ω : Ω × (G → ↑unitInterval)) ∂(Microstates.MarkedAction.extend a).μ, ω.2 x ≠ ω.2 y",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.MarkedRoots.exists_roots": {
+      "file": "Microstates/MarkedRoots.lean",
+      "line": 16,
+      "root": "Microstates",
+      "signature": "Microstates.MarkedRoots.exists_roots {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G]\n  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)\n  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) [Infinite G]\n  (h : Microstates.Examples.Vanishes G) (p : ↑unitInterval) (hp : 0 < ↑p) :\n  ∃ r,\n    (∀ (x y : G), MeasurableSet {ω | r ω x = y}) ∧\n      (∀ (ω : Ω × (G → ↑unitInterval)) (x k : G), r ((Microstates.MarkedAction.extend a).act k ω) x * k = r ω (x * k)) ∧\n        ∀ (x y : G),\n          (Microstates.MarkedAction.extend a).μ {ω | (T ω.1).Adj x y ∧ r ω x ≠ r ω y} ≤\n            ENNReal.ofReal ↑p + ENNReal.ofReal ↑p",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -33359,6 +33597,39 @@
         "propext"
       ]
     },
+    "Microstates.RandomTree.criterion": {
+      "file": "Microstates/RandomTree.lean",
+      "line": 18,
+      "root": "Microstates",
+      "signature": "Microstates.RandomTree.criterion : Microstates.Treeability.Criterion Microstates.RandomTree.Treeable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RandomTree.examples": {
+      "file": "Microstates/RandomTree.lean",
+      "line": 31,
+      "root": "Microstates",
+      "signature": "Microstates.RandomTree.examples : Microstates.Treeability.TheoremB Microstates.RandomTree.Treeable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RandomTree.numerical": {
+      "file": "Microstates/RandomTree.lean",
+      "line": 34,
+      "root": "Microstates",
+      "signature": "Microstates.RandomTree.numerical :\n  ∃ Λ Γ x x_1,\n    Microstates.Examples.Pair Λ Γ ∧\n      Microstates.RestrictionBetti.beta Λ = 0 ∧\n        Microstates.RestrictionBetti.beta Γ = 0 ∧\n          ¬Microstates.RandomTree.Treeable Λ ∧ ¬Microstates.RandomTree.Treeable Γ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
     "Microstates.RangeCut.R_isStar": {
       "file": "Microstates/RangeCut.lean",
       "line": 32,
@@ -36189,6 +36460,50 @@
       "line": 66,
       "root": "Microstates",
       "signature": "Microstates.RiskIntegral.total {V r : ℝ → ℝ} {K T : ℝ} (hk : 0 ≤ K) (hb : ∀ (x : ℝ), r x ≤ K)\n  (step : ∀ (s t : ℝ), 0 ≤ s → s ≤ t → V t - V s ≤ (Real.exp (t - s) - 1) * r s) (hr : ∀ (x : ℝ), 0 ≤ r x)\n  (hi : IntervalIntegrable r MeasureTheory.volume 0 T) (ht : 0 < T) : V T - V 0 ≤ ∫ (x : ℝ) in 0..T, r x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RootAgreement.agree": {
+      "file": "Microstates/RootAgreement.lean",
+      "line": 12,
+      "root": "Microstates",
+      "signature": "Microstates.RootAgreement.agree {Ω G : Type} [MeasurableSpace Ω] [Countable G] (μ : MeasureTheory.Measure Ω)\n  (T : Ω → SimpleGraph G) (ht : ∀ (ω : Ω), (T ω).Connected) (r : ℕ → Ω → G → G)\n  (hb :\n    ∀ (n : ℕ) (x y : G),\n      μ {ω | (T ω).Adj x y ∧ r n ω x ≠ r n ω y} ≤ ENNReal.ofReal ((1 / 2) ^ n) + ENNReal.ofReal ((1 / 2) ^ n)) :\n  ∀ᵐ (ω : Ω) ∂μ, ∀ (x y : G), ∀ᶠ (n : ℕ) in Filter.atTop, r n ω x = r n ω y",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RootCharge.oriented": {
+      "file": "Microstates/RootCharge.lean",
+      "line": 16,
+      "root": "Microstates",
+      "signature": "Microstates.RootCharge.oriented {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G]\n  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)\n  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) {d : Ω → G → ℕ}\n  (dm : ∀ (x : G), Measurable fun ω => d ω x) (dc : ∀ (ω : Ω) (x k : G), d (a.act k ω) x = d ω (x * k))\n  (s : Microstates.Descent.Step a T d) (h : Microstates.Examples.Vanishes G) (L : Ω → G → G → Prop)\n  (lm : ∀ (x y : G), MeasurableSet {ω | L ω x y}) (lc : ∀ (ω : Ω) (x y k : G), L (a.act k ω) x y ↔ L ω (x * k) (y * k))\n  (la : ∀ (ω : Ω) (x y : G), L ω x y → ¬L ω y x) (x y : G) :\n  a.μ {ω | (T ω).Adj x y ∧ Microstates.ForestRoot.root s ω x ≠ Microstates.ForestRoot.root s ω y ∧ L ω x y} ≤\n    a.μ {ω | d ω 1 = 0}",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RootMean.test": {
+      "file": "Microstates/RootMean.lean",
+      "line": 13,
+      "root": "Microstates",
+      "signature": "Microstates.RootMean.test {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G] (r : ℕ → Ω → G → G)\n  (rm : ∀ (n : ℕ) (x y : G), MeasurableSet {ω | r n ω x = y}) (n : ℕ) (x : G) (f : G → ℝ) :\n  Measurable fun ω => f (r n ω x)⁻¹",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RootMean.mean": {
+      "file": "Microstates/RootMean.lean",
+      "line": 24,
+      "root": "Microstates",
+      "signature": "Microstates.RootMean.mean {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G] (a : Microstates.CutAction.Data G Ω)\n  [MeasureTheory.IsProbabilityMeasure a.μ] (r : ℕ → Ω → G → G)\n  (rm : ∀ (n : ℕ) (x y : G), MeasurableSet {ω | r n ω x = y})\n  (rc : ∀ (n : ℕ) (ω : Ω) (x k : G), r n (a.act k ω) x * k = r n ω (x * k))\n  (ha : ∀ᵐ (ω : Ω) ∂a.μ, ∀ (x y : G), ∀ᶠ (n : ℕ) in Filter.atTop, r n ω x = r n ω y) :\n  Nonempty (Microstates.InvariantMean.Mean G)",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -45860,6 +46175,39 @@
         "propext"
       ]
     },
+    "Microstates.TreeMean.infinite_mean": {
+      "file": "Microstates/TreeMean.lean",
+      "line": 16,
+      "root": "Microstates",
+      "signature": "Microstates.TreeMean.infinite_mean {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G]\n  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)\n  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) [Infinite G]\n  (h : Microstates.Examples.Vanishes G) : Nonempty (Microstates.InvariantMean.Mean G)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeMean.finite_mean": {
+      "file": "Microstates/TreeMean.lean",
+      "line": 24,
+      "root": "Microstates",
+      "signature": "Microstates.TreeMean.finite_mean (H : Type) [Group H] [Finite H] : Nonempty (Microstates.InvariantMean.Mean H)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TreeOrientation.outgoing": {
+      "file": "Microstates/TreeOrientation.lean",
+      "line": 18,
+      "root": "Microstates",
+      "signature": "Microstates.TreeOrientation.outgoing {G Ω : Type} [Group G] [Countable G] [MeasurableSpace Ω]\n  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)\n  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})\n  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) (E : Ω → G → G → Prop)\n  (em : ∀ (x y : G), MeasurableSet {ω | E ω x y}) (ec : ∀ (ω : Ω) (x y k : G), E (a.act k ω) x y ↔ E ω (x * k) (y * k))\n  (ea : ∀ (ω : Ω) (x y : G), E ω x y → (T ω).Adj x y ∧ ¬E ω y x) (h : Microstates.Examples.Vanishes G) :\n  ∑' (y : G), a.μ {ω | E ω 1 y} ≤ 1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
     "Microstates.TreePotential.append": {
       "file": "Microstates/TreePotential.lean",
       "line": 12,
@@ -47136,6 +47484,50 @@
       "line": 20,
       "root": "Microstates",
       "signature": "Microstates.VelocitySeries.total {G : Type} [Group G] {m : ℕ} (c : Fin m → G → ↥(Complementation.GroupHilbert G))\n  (g : G) :\n  HasSum (fun h => ∑ j, ↑(c j g) h • Microstates.DiagonalNoise.basic (j, h⁻¹)) (Microstates.InverseVelocity.vector c g)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.VertexLabels.shift": {
+      "file": "Microstates/VertexLabels.lean",
+      "line": 13,
+      "root": "Microstates",
+      "signature": "Microstates.VertexLabels.shift {G : Type} [Group G] (g : G) :\n  MeasureTheory.MeasurePreserving (fun u x => u (x * g)) (Microstates.VertexLabels.law G)\n    (Microstates.VertexLabels.law G)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.VertexLabels.marked": {
+      "file": "Microstates/VertexLabels.lean",
+      "line": 19,
+      "root": "Microstates",
+      "signature": "Microstates.VertexLabels.marked {G : Type} (x : G) (p : ↑unitInterval) :\n  (Microstates.VertexLabels.law G) {u | u x ≤ p} = ENNReal.ofReal ↑p",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.VertexLabels.exists_mark": {
+      "file": "Microstates/VertexLabels.lean",
+      "line": 25,
+      "root": "Microstates",
+      "signature": "Microstates.VertexLabels.exists_mark {G : Type} [Infinite G] (p : ↑unitInterval) (hp : 0 < ↑p) :\n  ∀ᵐ (u : G → ↑unitInterval) ∂Microstates.VertexLabels.law G, ∃ x, u x ≤ p",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.VertexLabels.distinct": {
+      "file": "Microstates/VertexLabels.lean",
+      "line": 41,
+      "root": "Microstates",
+      "signature": "Microstates.VertexLabels.distinct {G : Type} {x y : G} (h : x ≠ y) :\n  (Microstates.VertexLabels.law G) {u | u x = u y} = 0",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -88874,5 +89266,5 @@
       ]
     }
   },
-  "checked_at": "2026-12-28T17:39:13-08:00"
+  "checked_at": "2026-12-28T17:57:07-08:00"
 }

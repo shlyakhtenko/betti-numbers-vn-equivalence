@@ -55,8 +55,10 @@ class Checks(unittest.TestCase):
         self.assertEqual(next_step(rows, priority), "All targets are checked.")
 
     def test_prime_independent_of_treeability(self):
-        self.assertIn("Bprime", self.lookup["B"]["deps"])
-        pending = list(self.lookup["Bprime"]["modules"])
+        self.assertNotIn("Bprime", self.lookup)
+        self.assertIn("RandomTree.examples", self.lookup["B"]["endpoints"])
+        self.assertIn("DirectPrime.pair", self.lookup["B"]["endpoints"])
+        pending = ["DirectPrime"]
         seen = set()
         while pending:
             name = pending.pop()

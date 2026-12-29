@@ -85,25 +85,25 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere}
 <defs><g id="arm" stroke="currentColor" stroke-width="1.45"><path d="M0 0H53M53 0L84 -31M53 0H97M53 0L84 31M84 -31H106M84 -31V-54M84 -31L100 -47M97 0H122M97 0L113 -16M97 0L113 16M84 31V54M84 31H106M84 31L100 47"/>
 <g fill="currentColor"><circle cx="53" r="4"/><circle cx="84" cy="-31" r="3"/><circle cx="84" cy="31" r="3"/><circle cx="97" r="3"/><circle cx="122" r="2"/></g></g></defs>
 <g transform="translate(145 92) scale(.95 .70) rotate(45)"><use href="#arm" color="#80e4bb"/><use href="#arm" color="#6797a0" transform="rotate(90)"/><use href="#arm" color="#80e4bb" transform="rotate(180)"/><use href="#arm" color="#6797a0" transform="rotate(270)"/></g><circle cx="145" cy="92" r="4" fill="white"/></svg></div>
-<div class="counts"><span><b>4421</b> active proofs</span><span><b>1173</b> Lean files with active proofs</span><span><b>31 / 32</b> active targets checked</span><span><b>1</b> partial</span>
+<div class="counts"><span><b>4457</b> active proofs</span><span><b>1186</b> Lean files with active proofs</span><span><b>31 / 31</b> active targets checked</span><span><b>0</b> partial</span>
 <a href="#rC">Theorem C ↘</a></div></div></header>
 <div class="wrap"><div class="layout">
 <aside><h3>Contents</h3><nav aria-label="Sections"><a href="#s1"><span>1</span>Main results and notation</a><a href="#s2"><span>2</span>Cocycles and the universal inequality</a><a href="#s3"><span>3</span>Free stochastic integration</a><a href="#s4"><span>4</span>The microstates dimension estimate</a><a href="#s5"><span>5</span>Proof of Theorem B</a></nav>
 <div class="audit"><h3>Verification</h3>
-<p class="fine">Last verified<br>28 Dec 2026 · 17:39 UTC-0800</p>
-<p class="fine">Git checkpoint<br>29 Dec 2026 · 01:39:29 UTC</p>
+<p class="fine">Last verified<br>28 Dec 2026 · 17:57 UTC-0800</p>
+<p class="fine">Git checkpoint<br>29 Dec 2026 · 01:57:14 UTC</p>
 <p><b>Lean 4.30.0</b> · Build passed<br>Mathlib <code>c5ea00351c</code></p>
-<p>The axiom audit covers all 8108 public theorems in the active build, including 3687 reused theorems from 559 files. All 560 upstream source files are stored in Git and checked against their recorded hashes. The header counts proofs from Sections 1–5 and the distinct Lean files containing them. Open a row to inspect its assumptions, Lean source and dependencies.</p>
+<p>The axiom audit covers all 8144 public theorems in the active build, including 3687 reused theorems from 559 files. All 560 upstream source files are stored in Git and checked against their recorded hashes. The header counts proofs from Sections 1–5 and the distinct Lean files containing them. Open a row to inspect its assumptions, Lean source and dependencies.</p>
 <p><b>Reading the totals</b></p><p>The header counts public theorems and active manuscript targets separately. A partial target has checked steps and open obligations. Theorem C and Theorem 4.2 count once. See <a href="#r2.4">Lemma 2.4</a> for the vector form of the universal inequality.</p>
 <p><a href="#rB">Theorem B</a> is restated as Theorem 5.1. Its two examples use the same stages with different connecting maps.</p>
-<p><b>Next step</b></p><p><a href="#rB">Theorem B · Theorem 5.1</a> · Apply the outgoing bound to a forest directed toward sparse marks. Bound the probability of a discarded edge and obtain an invariant mean from root distributions.</p>
-<p class="fine">Lean source fingerprint<br><code>1e906451d3a6f8f7</code></p></div>
+<p><b>Next step</b></p><p>All targets are checked.</p>
+<p class="fine">Lean source fingerprint<br><code>95fe04f4a7dc377f</code></p></div>
 </aside>
 <main>
 <div class="tools"><input type="search" id="query" placeholder="Search by number, topic or Lean name" aria-label="Search statements">
-<select id="filter" aria-label="Filter by status"><option value="">All statuses</option><option value="checked">Checked (31)</option><option value="partial">Partial (1)</option><option value="open">Open (0)</option></select>
+<select id="filter" aria-label="Filter by status"><option value="">All statuses</option><option value="checked">Checked (31)</option><option value="partial">Partial (0)</option><option value="open">Open (0)</option></select>
 <button type="button" id="toggle">Expand all</button></div>
-<div id="count" aria-live="polite">32 targets</div>
+<div id="count" aria-live="polite">31 targets</div>
 <div id="empty" hidden>No matching statements. <button id="reset">Clear filters</button></div>
 <section id="s1"><h2><small>§ 1</small>Main results and notation</h2><details class="entry" id="rA" data-state="checked">
 <summary><span class="head"><span class="ref">Theorem A</span><span class="badge checked">Checked</span>
@@ -53283,10 +53283,10 @@ so the determinant conjecture for $G$ suffices.
   have hne := GroupDimension.of_embedding q D tr f p hp σ hu π hπ
   exact ⟨FiniteCriterion.criterion q hq sym hf hne hl,
     FiniteCriterion.generators q hq sym hf hne hl⟩</pre></details></div></details>
-</section><section id="s5"><h2><small>§ 5</small>Proof of Theorem B</h2><details class="entry" id="rBprime" data-state="checked">
-<summary><span class="head"><span class="ref">Theorem B′ · core of Theorem 5.1</span><span class="badge checked">Checked</span>
-<span class="page">pp. 1, 16–17</span></span><span class="title">Two groups with the same factor and vanishing first Betti number</span>
-<span class="claim">Countable ICC groups Λ and Γ are LEF and sofic. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r5.2">Lemma 5.2</a><a class="dep" href="#r5.3">Lemma 5.3</a><a class="dep" href="#r5.4">Lemma 5.4</a><a class="dep" href="#rlef">Theorem 5.1 · LEF step</a></div><h3>Proved in Lean</h3><p>DirectPrime.pair proves B′ with no external hypothesis. Both limits are countable, ICC, LEF and sofic, have factor L(ℱ₂), and have vanishing first L²-Betti number. The quotient limit is finitely generated. If finitely presented, it would embed in a stage, impossible since its finite subgroups have unbounded order. The injection limit has a strict exhaustion by finitely generated virtually free groups. DirectPrime.numerical uses the finite-restriction definition of the Betti number.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 112–124</summary><pre class="tex">\begin{mainresult}[Theorem~\ref{thm:examples}]
+</section><section id="s5"><h2><small>§ 5</small>Proof of Theorem B</h2><details class="entry" id="rB" data-state="checked">
+<summary><span class="head"><span class="ref">Theorem B · Theorem 5.1</span><span class="badge checked">Checked</span>
+<span class="page">pp. 1, 16–17</span></span><span class="title">Two groups with the same free group factor</span>
+<span class="claim">Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#r5.2">Lemma 5.2</a><a class="dep" href="#r5.3">Lemma 5.3</a><a class="dep" href="#r5.4">Lemma 5.4</a><a class="dep" href="#rlef">Theorem 5.1 · LEF step</a></div><h3>Proved in Lean</h3><p>RandomTree.examples proves Theorem B, including non-treeability of both groups. RandomTree.numerical gives the numerical Betti statement. RandomTree.criterion proves amenability for countable treeable groups with vanishing first reduced regular cohomology. Treeability uses an invariant random spanning tree. Both limits are countable, ICC, LEF and sofic, have factor L(ℱ₂), and have vanishing first L²-Betti number. The quotient limit is finitely generated. If finitely presented, it would embed in a stage, impossible since its finite subgroups have unbounded order. The injection limit has a strict exhaustion by finitely generated virtually free groups. DirectPrime.numerical uses the finite-restriction definition of the Betti number. Lean derives nonamenability from the factor identification and the free group paradoxical decomposition. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths. TreeLabels.bound proves the outgoing probability bound for finite equivariantly labeled edges of an invariant random tree. The potential and measurable walk constructions are proved directly. TreeOrientation and ForestCharge bound the cost of additional directed edges. With independent uniform vertex labels and marking probability p, MarkedRoots bounds the probability that a fixed edge joins different roots by 2p. RootAgreement applies Borel–Cantelli at p = 2⁻ⁿ. RootMean and TreeMean obtain the invariant mean.</p><details class="code"><summary>Manuscript · Microstates.tex, lines 112–124</summary><pre class="tex">\begin{mainresult}[Theorem~\ref{thm:examples}]
 \label{thm:counter} There exist countable ICC groups $\Lambda$
 and $\Gamma$ with the following properties.
 \begin{itemize}
@@ -53328,7 +53328,28 @@ into finite groups and hence sofic.
 As a quotient of $G_{0}$, $\Lambda$ is finitely generated. By Theorem~\ref{thm:invariance}
 it is not finitely presented. The group $\Gamma$ is the strictly
 increasing union of the images of the $G_{n}$.
-\end{proof}</pre></details><details class="code"><summary>Lean definitions used here</summary><pre>-- Examples.Presented  · line 13
+\end{proof}</pre></details><details class="code"><summary>Lean definitions used here</summary><pre>-- ActiveColumns.active  · line 20
+def active (i : ι) (x : G) := a.act x ⁻¹&#x27; S i
+
+-- ActiveColumns.column  · line 21
+def column (i : ι) (ω : Ω) :=
+  (T i).comp (mask {x | ω ∈ active a S i x})
+
+-- ActiveColumns.synthesis  · line 23
+def synthesis (s : Finset ι) (ω : Ω) :
+    PiLp 2 (fun _ : ↥s =&gt; GroupHilbert G) →L[ℂ] HF :=
+  ∑ i : s, (column a T S i ω).comp (PiLp.proj 2 _ i)
+
+-- ColumnSpan.space  · line 20
+def space (ω : Ω) (s : Finset ι) :=
+  (synthesis a T S s ω).range.topologicalClosure
+
+-- ColumnTrace.Covariant  · line 16
+def Covariant : Prop :=
+  ∀ g ω x, D (a.act g ω) (diagMap I (rightRegularOperator g) x) =
+    diagMap F (rightRegularOperator g) (D ω x)
+
+-- Examples.Presented  · line 13
 def Presented (G : Type) [Group G] : Prop :=
   ∃ (n : ℕ) (q : FreeGroup (Fin n) →* G) (s : Set (FreeGroup (Fin n))),
     Function.Surjective q ∧ s.Finite ∧ q.ker = Subgroup.normalClosure s
@@ -53366,11 +53387,142 @@ def conj (x g : G) : conjugates x ≃ conjugates x where
   left_inv y := Subtype.ext (by change g⁻¹*(g*y.val*g⁻¹)*g = _; simp [mul_assoc])
   right_inv y := Subtype.ext (by change g*(g⁻¹*y.val*g)*g⁻¹ = _; simp [mul_assoc])
 
+-- ForestRoot.root  · line 9
+def root (ω : Ω) (x : G) := (s.next ω)^[d ω x] x
+
+-- FreeCones.Probability  · line 7
+def Probability (G : Type) [Group G] : Prop :=
+  ∃ m : Set G → ℝ, m Set.univ = 1 ∧ (∀ s, 0 ≤ m s) ∧
+    (∀ s t, Disjoint s t → m (s ∪ t) = m s + m t) ∧
+    ∀ (g : G) (s : Set G), m ((g * ·) ⁻¹&#x27; s) = m s
+
+-- FreeCones.cone  · line 13
+def cone (i : Fin 2) (b : Bool) : Set F := {x | x.toWord.head? = some (i,b)}
+
+-- InvariantMean.Bounded  · line 6
+def Bounded (f : G → ℝ) := ∃ C, ∀ g, |f g| ≤ C
+
+-- MarkHeight.near  · line 16
+def near (ω : Ω) : ℕ → G → Prop
+  | 0, x =&gt; M ω x
+  | n+1, x =&gt; near ω n x ∨ ∃ y, (T ω).Adj x y ∧ near ω n y
+
+-- MarkHeight.hit  · line 45
+def hit (ω : Ω) (x : G) (n : ℕ) := near T M ω n x ∨ ¬ ∃ y, M ω y
+
+-- MarkHeight.level  · line 57
+def level (ht : ∀ ω, (T ω).Connected) (ω : Ω) (x : G) :=
+  Nat.find (exists_hit T M ht ω x)
+
+-- MarkedAction.extend  · line 11
+def extend : CutAction.Data G (Ω × (G → I)) where
+  μ := a.μ.prod (law G)
+  act g := Prod.map (a.act g) (fun u x =&gt; u (x*g))
+  act_one := by
+    rintro ⟨ω,u⟩
+    simp [a.act_one]
+  act_mul := by
+    rintro g h ⟨ω,u⟩
+    simp [a.act_mul,mul_assoc]
+  preserves g := (a.preserves g).prod (shift g)
+  S _ := univ
+  meas _ := MeasurableSet.univ
+  mass _ := measure_univ
+  cov _ _ := rfl
+
+-- MeanLimit.u  · line 9
+def u : Ultrafilter ℕ := Ultrafilter.of atTop
+
+-- MeanMask.cut  · line 17
+def cut (S : Set K) : Alg K →ₗ[ℂ] GroupHilbert K :=
+  (mask S).toLinearMap.comp column
+
+-- MeanPair.coeff  · line 14
+def coeff (x y : A) (g : G) : ℝ := (⟪L (x * (u g).val),L (y * (u g).val)⟫_ℂ).re
+
+-- MeanPair.pair  · line 15
+def pair (x y : A) := m.avg (coeff u L x y)
+
+-- PathCoefficient.evaluate  · line 23
+def evaluate (j : J) (x : G) :=
+  inner ℂ (diagMap F (rightRegularOperator x⁻¹) (v j)) w
+
 -- Presentation.Invariance  · line 52
 def Invariance : Prop :=
   ∀ (L M : Type) [Group L] [Group M] [Group.FG L] [Group.FG M],
     Presented L → Presented M → Sofic.IsSofic L → Sofic.IsSofic M →
-    Nonempty (Iso L M) → Betti.betaOne L = 0 → Betti.betaOne M = 0</pre></details><h3 style="margin-top:18px">Lean declarations · 32</h3><details class="code"><summary><code>LimitStages.next</code></summary>
+    Nonempty (Iso L M) → Betti.betaOne L = 0 → Betti.betaOne M = 0
+
+-- RandomDimension.K  · line 21
+def K (ω : Ω) := (⨆ s, space a T S ω s).topologicalClosure
+
+-- RandomSpan.generators  · line 23
+def generators (ω : Ω) : Set HF :=
+  {u | ∃ i x, a.act x ω ∈ S i ∧ u = diagMap F (rightRegularOperator x⁻¹) (v i)}
+
+-- RandomTree.Treeable  · line 10
+def Treeable (G : Type) [Group G] : Prop :=
+  ∃ (Ω : Type) (_ : MeasurableSpace Ω) (μ : Measure Ω) (_ : IsProbabilityMeasure μ)
+    (act : G → Ω → Ω) (T : Ω → SimpleGraph G),
+    (∀ ω, act 1 ω = ω) ∧ (∀ g h ω, act (g*h) ω = act g (act h ω)) ∧
+    (∀ g, MeasurePreserving (act g) μ μ) ∧
+    (∀ ω, (T ω).IsTree) ∧ (∀ x y, MeasurableSet {ω | (T ω).Adj x y}) ∧
+    (∀ ω x y k, (T (act k ω)).Adj x y ↔ (T ω).Adj (x*k) (y*k))
+
+-- RouteValue.atom  · line 12
+def atom (x : G) : Option F → HF
+  | none =&gt; 0
+  | some i =&gt; PiLp.single 2 i (groupDelta x)
+
+-- RouteValue.vector  · line 16
+def vector : G → Code → HF
+  | _, [] =&gt; 0
+  | x, (y,i,j)::l =&gt; atom x i - atom y j + vector y l
+
+-- RouteValue.read  · line 34
+def read (w : HF) (x : G) : Option F → ℂ
+  | none =&gt; 0
+  | some i =&gt; w i x
+
+-- TranslateColumn.Represents  · line 17
+def Represents (v : HF) (T : GroupHilbert G →L[ℂ] HF) :=
+  T (groupDelta 1) = v ∧ ∀ g x, T (rightRegularOperator g x) =
+      diagMap F (rightRegularOperator g) (T x)
+
+-- TreeAverage.avg  · line 11
+def avg (n : ℕ) : (V → ℝ) →ₗ[ℝ] (V → ℝ) :=
+  (n : ℝ)⁻¹ • ∑ i ∈ Finset.range n, P^i
+
+-- TreePotential.integral  · line 9
+def integral {x y : G} (p : T.Walk x y) :=
+  (p.darts.map (fun d =&gt; w d.fst d.snd)).sum
+
+-- TreeRoute.Valid  · line 11
+def Valid (ω : Ω) (z : G) : G → List (G × L) → Prop
+  | x, [] =&gt; x = z
+  | x, (y,l) :: rest =&gt; (T ω).Adj x y ∧ label ω x y = l ∧ Valid ω z y rest
+
+-- TreeWalk.Copy  · line 7
+def Copy (x y : V) : Prop := ∀ f, P f x = f y
+
+-- TreeWalk.Along  · line 10
+def Along (R : V → V → Prop) : Prop :=
+  ∀ x y, R x y → ∃ z, R y z ∧ ∀ f, 2 * P f y = f x + f z
+
+-- TreeWalk.Edge  · line 13
+def Edge (R : V → V → Prop) (x y : V) : Prop :=
+  Copy P x y ∨ Copy P y x ∨ R x y
+
+-- Treeability.Amenable  · line 9
+def Amenable (G : Type) [Group G] : Prop := Nonempty (InvariantMean.Mean G)
+
+-- Treeability.Criterion  · line 18
+def Criterion : Prop :=
+  ∀ (G : Type) [Group G] [Countable G], Vanishes G → Treeable G → Amenable G
+
+-- Treeability.TheoremB  · line 21
+def TheoremB : Prop :=
+  ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ</pre></details><h3 style="margin-top:18px">Lean declarations · 146</h3><details class="code"><summary><code>LimitStages.next</code></summary>
 <div class="source">Microstates/LimitStages.lean · line 11 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.LimitStages.next.{u} {G : ℕ → Type u} [(i : ℕ) → Group (G i)] (ρ : (i j : ℕ) → i ≤ j → G i →* G j)
   [DirectedSystem G fun x1 x2 x3 =&gt; ⇑(ρ x1 x2 x3)] (n : ℕ) (x : G n) :
@@ -53842,163 +53994,7 @@ def Invariance : Prop :=
 <h3>Proof source</h3><pre>theorem numerical :
     ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧
       RestrictionBetti.beta Λ = 0 ∧ RestrictionBetti.beta Γ = 0 :=
-  LimitBetti.examples pair</pre></details></div></details>
-<details class="entry" id="rB" data-state="partial">
-<summary><span class="head"><span class="ref">Theorem B · Theorem 5.1</span><span class="badge partial">Partial</span>
-<span class="page">pp. 1, 16–17</span></span><span class="title">Two groups with the same free group factor</span>
-<span class="claim">Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rBprime">Theorem B′ · core of Theorem 5.1</a></div><h3>Proved in Lean</h3><p>TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths. TreeLabels.bound proves the outgoing probability bound for finite equivariantly labeled edges of an invariant random tree. The potential and measurable walk constructions are proved directly.</p><div class="next"><h3>Remaining work</h3>Apply the outgoing bound to a forest directed toward sparse marks. Bound the probability of a discarded edge and obtain an invariant mean from root distributions.</div><details class="code"><summary>Manuscript · Microstates.tex, lines 112–124</summary><pre class="tex">\begin{mainresult}[Theorem~\ref{thm:examples}]
-\label{thm:counter} There exist countable ICC groups $\Lambda$
-and $\Gamma$ with the following properties.
-\begin{itemize}
-\item $L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2})$, yet $\beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0$.
-\item Both $\Lambda$ and $\Gamma$ are locally embeddable into finite groups
-and hence sofic.
-\item Neither $\Lambda$ nor $\Gamma$ is treeable.
-\item $\Lambda$ is finitely generated but not finitely presented.
-\item $\Gamma$ is a strictly increasing union of finitely generated virtually
-free groups.
-\end{itemize}
-\end{mainresult}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1264–1277</summary><pre class="tex">\section{Proof of Theorem~\ref{thm:counter}}\label{sec:examples}
-\begin{thm}
-\label{thm:examples} There exist countable ICC groups $\Lambda$
-and $\Gamma$ with the following properties.
-\begin{itemize}
-\item $L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2})$, yet $\beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0$.
-\item Both $\Lambda$ and $\Gamma$ are locally embeddable into finite groups
-and hence sofic.
-\item Neither $\Lambda$ nor $\Gamma$ is treeable.
-\item $\Lambda$ is finitely generated but not finitely presented.
-\item $\Gamma$ is a strictly increasing union of finitely generated virtually
-free groups.
-\end{itemize}
-\end{thm}</pre></details><details class="code"><summary>Manuscript · Microstates.tex, lines 1333–1350</summary><pre class="tex">\begin{proof}[Proof of Theorem~\ref{thm:examples}]
-By Lemmas~\ref{lem:connecting} and~\ref{lem:intertwine} we can
-choose the two sequences of connecting maps so that the limits satisfy
-\[
-L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2}).
-\]
-Thus both groups are ICC and nonamenable. By Lemma~\ref{lem:limitcohom}
-their first $L^{2}$-Betti numbers vanish, so neither is treeable
-\cite[Proposition~6.10]{Gab}.
-
-Since direct limits of residually finite groups are locally embeddable
-into finite groups, both $\Lambda$ and $\Gamma$ are locally embeddable
-into finite groups and hence sofic.
-
-As a quotient of $G_{0}$, $\Lambda$ is finitely generated. By Theorem~\ref{thm:invariance}
-it is not finitely presented. The group $\Gamma$ is the strictly
-increasing union of the images of the $G_{n}$.
-\end{proof}</pre></details><details class="code"><summary>Lean definitions used here</summary><pre>-- ActiveColumns.active  · line 20
-def active (i : ι) (x : G) := a.act x ⁻¹&#x27; S i
-
--- ActiveColumns.column  · line 21
-def column (i : ι) (ω : Ω) :=
-  (T i).comp (mask {x | ω ∈ active a S i x})
-
--- ActiveColumns.synthesis  · line 23
-def synthesis (s : Finset ι) (ω : Ω) :
-    PiLp 2 (fun _ : ↥s =&gt; GroupHilbert G) →L[ℂ] HF :=
-  ∑ i : s, (column a T S i ω).comp (PiLp.proj 2 _ i)
-
--- ColumnSpan.space  · line 20
-def space (ω : Ω) (s : Finset ι) :=
-  (synthesis a T S s ω).range.topologicalClosure
-
--- ColumnTrace.Covariant  · line 16
-def Covariant : Prop :=
-  ∀ g ω x, D (a.act g ω) (diagMap I (rightRegularOperator g) x) =
-    diagMap F (rightRegularOperator g) (D ω x)
-
--- FreeCones.Probability  · line 7
-def Probability (G : Type) [Group G] : Prop :=
-  ∃ m : Set G → ℝ, m Set.univ = 1 ∧ (∀ s, 0 ≤ m s) ∧
-    (∀ s t, Disjoint s t → m (s ∪ t) = m s + m t) ∧
-    ∀ (g : G) (s : Set G), m ((g * ·) ⁻¹&#x27; s) = m s
-
--- FreeCones.cone  · line 13
-def cone (i : Fin 2) (b : Bool) : Set F := {x | x.toWord.head? = some (i,b)}
-
--- InvariantMean.Bounded  · line 6
-def Bounded (f : G → ℝ) := ∃ C, ∀ g, |f g| ≤ C
-
--- MeanLimit.u  · line 9
-def u : Ultrafilter ℕ := Ultrafilter.of atTop
-
--- MeanMask.cut  · line 17
-def cut (S : Set K) : Alg K →ₗ[ℂ] GroupHilbert K :=
-  (mask S).toLinearMap.comp column
-
--- MeanPair.coeff  · line 14
-def coeff (x y : A) (g : G) : ℝ := (⟪L (x * (u g).val),L (y * (u g).val)⟫_ℂ).re
-
--- MeanPair.pair  · line 15
-def pair (x y : A) := m.avg (coeff u L x y)
-
--- PathCoefficient.evaluate  · line 23
-def evaluate (j : J) (x : G) :=
-  inner ℂ (diagMap F (rightRegularOperator x⁻¹) (v j)) w
-
--- RandomDimension.K  · line 21
-def K (ω : Ω) := (⨆ s, space a T S ω s).topologicalClosure
-
--- RandomSpan.generators  · line 23
-def generators (ω : Ω) : Set HF :=
-  {u | ∃ i x, a.act x ω ∈ S i ∧ u = diagMap F (rightRegularOperator x⁻¹) (v i)}
-
--- RouteValue.atom  · line 12
-def atom (x : G) : Option F → HF
-  | none =&gt; 0
-  | some i =&gt; PiLp.single 2 i (groupDelta x)
-
--- RouteValue.vector  · line 16
-def vector : G → Code → HF
-  | _, [] =&gt; 0
-  | x, (y,i,j)::l =&gt; atom x i - atom y j + vector y l
-
--- RouteValue.read  · line 34
-def read (w : HF) (x : G) : Option F → ℂ
-  | none =&gt; 0
-  | some i =&gt; w i x
-
--- TranslateColumn.Represents  · line 17
-def Represents (v : HF) (T : GroupHilbert G →L[ℂ] HF) :=
-  T (groupDelta 1) = v ∧ ∀ g x, T (rightRegularOperator g x) =
-      diagMap F (rightRegularOperator g) (T x)
-
--- TreeAverage.avg  · line 11
-def avg (n : ℕ) : (V → ℝ) →ₗ[ℝ] (V → ℝ) :=
-  (n : ℝ)⁻¹ • ∑ i ∈ Finset.range n, P^i
-
--- TreePotential.integral  · line 9
-def integral {x y : G} (p : T.Walk x y) :=
-  (p.darts.map (fun d =&gt; w d.fst d.snd)).sum
-
--- TreeRoute.Valid  · line 11
-def Valid (ω : Ω) (z : G) : G → List (G × L) → Prop
-  | x, [] =&gt; x = z
-  | x, (y,l) :: rest =&gt; (T ω).Adj x y ∧ label ω x y = l ∧ Valid ω z y rest
-
--- TreeWalk.Copy  · line 7
-def Copy (x y : V) : Prop := ∀ f, P f x = f y
-
--- TreeWalk.Along  · line 10
-def Along (R : V → V → Prop) : Prop :=
-  ∀ x y, R x y → ∃ z, R y z ∧ ∀ f, 2 * P f y = f x + f z
-
--- TreeWalk.Edge  · line 13
-def Edge (R : V → V → Prop) (x y : V) : Prop :=
-  Copy P x y ∨ Copy P y x ∨ R x y
-
--- Treeability.Amenable  · line 9
-def Amenable (G : Type) [Group G] : Prop := Nonempty (InvariantMean.Mean G)
-
--- Treeability.Criterion  · line 18
-def Criterion : Prop :=
-  ∀ (G : Type) [Group G] [Countable G], Vanishes G → Treeable G → Amenable G
-
--- Treeability.TheoremB  · line 21
-def TheoremB : Prop :=
-  ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ</pre></details><h3 style="margin-top:18px">Lean declarations · 78</h3><details class="code"><summary><code>Treeability.nonamenable</code></summary>
+  LimitBetti.examples pair</pre></details><details class="code"><summary><code>Treeability.nonamenable</code></summary>
 <div class="source">Microstates/Treeability.lean · line 11 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.Treeability.nonamenable (G : Type) [Group G] (h : Microstates.Examples.Common G) :
   ¬Microstates.Treeability.Amenable G</pre>
@@ -55403,7 +55399,637 @@ def TheoremB : Prop :=
       simpa only [label,he,d] using hp _ _ ((hc ω x y k).mp hxy)
     obtain ⟨hxy,hi,hj⟩ := ha i _ hk
     rw [telescope T label _ w k p step _ _ _ (valid (f i) (a.act k ω)),step _ _ hxy]
-    simp [label,hi,hj,RouteValue.read]</pre></details></div></details>
+    simp [label,hi,hj,RouteValue.read]</pre></details><details class="code"><summary><code>TreeOrientation.outgoing</code></summary>
+<div class="source">Microstates/TreeOrientation.lean · line 18 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreeOrientation.outgoing {G Ω : Type} [Group G] [Countable G] [MeasurableSpace Ω]
+  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)
+  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) (E : Ω → G → G → Prop)
+  (em : ∀ (x y : G), MeasurableSet {ω | E ω x y}) (ec : ∀ (ω : Ω) (x y k : G), E (a.act k ω) x y ↔ E ω (x * k) (y * k))
+  (ea : ∀ (ω : Ω) (x y : G), E ω x y → (T ω).Adj x y ∧ ¬E ω y x) (h : Microstates.Examples.Vanishes G) :
+  ∑&#x27; (y : G), a.μ {ω | E ω 1 y} ≤ 1</pre>
+<h3>Proof source</h3><pre>theorem outgoing (h : Vanishes G) :
+    (∑&#x27; y, a.μ {ω | E ω 1 y}) ≤ 1 := by
+  rw [ENNReal.tsum_eq_iSup_sum]
+  refine iSup_le fun s =&gt; ?_
+  let tag := fun g =&gt; if hg : g ∈ s then some (⟨g,hg⟩ : s) else none
+  let L := fun ω x y =&gt; if E ω x y then tag (y*x⁻¹) else none
+  have hl (x y : G) (i : Option (↥s)) : MeasurableSet {ω | L ω x y = i} := by
+    have e : {ω | L ω x y = i} =
+        ({ω | E ω x y} ∩ { _ω : Ω | tag (y*x⁻¹) = i}) ∪
+        ({ω | E ω x y}ᶜ ∩ { _ω : Ω | (none : Option (↥s)) = i}) := by
+      ext ω
+      by_cases he : E ω x y &lt;;&gt; simp [L,he]
+    rw [e]
+    exact ((em x y).inter (MeasurableSet.const _)).union
+      ((em x y).compl.inter (MeasurableSet.const _))
+  have he (ω : Ω) (x y k : G) : L (a.act k ω) x y = L ω (x*k) (y*k) := by
+    simp only [L,ec,mul_inv_rev,← mul_assoc,mul_inv_cancel_right]
+  rw [← Finset.sum_attach]
+  refine TreeLabels.bound a T ht hm hc L hl he (fun i : ↥s =&gt; i.val⁻¹)
+    (fun i =&gt; {ω | E ω 1 i.val}) (fun i =&gt; em 1 i.val) ?_ h
+  intro i ω hi
+  change E ω 1 i.val at hi
+  obtain ⟨ha,hn⟩ := ea _ _ _ hi
+  simp [L,tag,hi,ha,hn,i.property]</pre></details><details class="code"><summary><code>VertexLabels.shift</code></summary>
+<div class="source">Microstates/VertexLabels.lean · line 13 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.VertexLabels.shift {G : Type} [Group G] (g : G) :
+  MeasureTheory.MeasurePreserving (fun u x =&gt; u (x * g)) (Microstates.VertexLabels.law G)
+    (Microstates.VertexLabels.law G)</pre>
+<h3>Proof source</h3><pre>theorem shift [Group G] (g : G) :
+    MeasurePreserving (fun u x =&gt; u (x*g)) (law G) (law G) := by
+  refine ⟨measurable_pi_lambda _ (fun x =&gt; measurable_pi_apply _),?_⟩
+  exact Measure.map_infinitePi_infinitePi_of_inj
+    (P := fun _ : G =&gt; (volume : Measure I)) (Equiv.mulRight g).injective</pre></details><details class="code"><summary><code>VertexLabels.marked</code></summary>
+<div class="source">Microstates/VertexLabels.lean · line 19 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.VertexLabels.marked {G : Type} (x : G) (p : ↑unitInterval) :
+  (Microstates.VertexLabels.law G) {u | u x ≤ p} = ENNReal.ofReal ↑p</pre>
+<h3>Proof source</h3><pre>theorem marked (x : G) (p : I) :
+    law G {u | u x ≤ p} = ENNReal.ofReal p := by
+  have e := (measurePreserving_eval_infinitePi (fun _ : G =&gt; (volume : Measure I)) x).measure_preimage
+    (measurableSet_Iic (a := p)).nullMeasurableSet
+  exact e.trans (unitInterval.volume_Iic p)</pre></details><details class="code"><summary><code>VertexLabels.exists_mark</code></summary>
+<div class="source">Microstates/VertexLabels.lean · line 25 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.VertexLabels.exists_mark {G : Type} [Infinite G] (p : ↑unitInterval) (hp : 0 &lt; ↑p) :
+  ∀ᵐ (u : G → ↑unitInterval) ∂Microstates.VertexLabels.law G, ∃ x, u x ≤ p</pre>
+<h3>Proof source</h3><pre>theorem exists_mark [Infinite G] (p : I) (hp : 0 &lt; (p : ℝ)) :
+    ∀ᵐ u ∂law G, ∃ x, u x ≤ p := by
+  have ht : ENNReal.ofReal (1 - (p : ℝ)) &lt; 1 := by
+    rw [← ENNReal.ofReal_one]
+    exact ENNReal.ofReal_lt_ofReal_iff_of_nonneg (by linarith [p.property.2]) |&gt;.mpr (by linarith)
+  rw [ae_iff]
+  apply le_zero_iff.mp
+  refine ge_of_tendsto (ENNReal.tendsto_pow_atTop_nhds_zero_of_lt_one ht) ?_
+  filter_upwards with n
+  obtain ⟨s,hs⟩ := Infinite.exists_subset_card_eq G n
+  refine (measure_mono (t := (s : Set G).pi (fun _ =&gt; Ioi p)) ?_).trans ?_
+  · intro u hu x _
+    exact lt_of_not_ge (fun h =&gt; hu ⟨x,h⟩)
+  · rw [Measure.infinitePi_pi _ (fun _ _ =&gt; measurableSet_Ioi)]
+    simp [unitInterval.volume_Ioi,hs]</pre></details><details class="code"><summary><code>VertexLabels.distinct</code></summary>
+<div class="source">Microstates/VertexLabels.lean · line 41 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.VertexLabels.distinct {G : Type} {x y : G} (h : x ≠ y) :
+  (Microstates.VertexLabels.law G) {u | u x = u y} = 0</pre>
+<h3>Proof source</h3><pre>theorem distinct {x y : G} (h : x ≠ y) : law G {u | u x = u y} = 0 := by
+  have hi : iIndepFun (fun i (u : G → I) =&gt; u i) (law G) :=
+    iIndepFun_infinitePi (X := fun (_ : G) (t : I) =&gt; t)
+      (P := fun _ : G =&gt; (volume : Measure I)) (fun _ =&gt; measurable_id)
+  have he := (hi.indepFun h).map_prod_eq_prod_map_map
+    (measurable_pi_apply x).aemeasurable (measurable_pi_apply y).aemeasurable
+  have hm (z : G) : (law G).map (fun u =&gt; u z) = volume :=
+    (measurePreserving_eval_infinitePi (fun _ : G =&gt; (volume : Measure I)) z).map_eq
+  rw [hm,hm] at he
+  let D := {v : I × I | v.1 = v.2}
+  have hd : MeasurableSet D := measurableSet_eq_fun measurable_fst measurable_snd
+  change law G ((fun u : G → I =&gt; (u x,u y)) ⁻¹&#x27; D) = 0
+  rw [← Measure.map_apply (by fun_prop) hd,he,Measure.prod_apply hd]
+  have e (t : I) : Prod.mk t ⁻¹&#x27; D = {t} := by ext; simp [D,eq_comm]
+  simp [e]</pre></details><details class="code"><summary><code>ForestCharge.budget</code></summary>
+<div class="source">Microstates/ForestCharge.lean · line 9 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ForestCharge.budget {Ω G : Type} [MeasurableSpace Ω] [Countable G] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (A B : G → Set Ω) (ha : ∀ (y : G), MeasurableSet (A y))
+  (hb : ∀ (y : G), MeasurableSet (B y)) (hd : Pairwise (Function.onFun Disjoint A))
+  (he : ∀ (y : G), Disjoint (A y) (B y)) (ht : ∑&#x27; (y : G), μ (A y ∪ B y) ≤ 1) : ∑&#x27; (y : G), μ (B y) ≤ μ (⋃ y, A y)ᶜ</pre>
+<h3>Proof source</h3><pre>theorem budget (μ : Measure Ω) [IsProbabilityMeasure μ] (A B : G → Set Ω)
+    (ha : ∀ y, MeasurableSet (A y)) (hb : ∀ y, MeasurableSet (B y))
+    (hd : Pairwise (Function.onFun Disjoint A)) (he : ∀ y, Disjoint (A y) (B y))
+    (ht : (∑&#x27; y, μ (A y ∪ B y)) ≤ 1) :
+    (∑&#x27; y, μ (B y)) ≤ μ (⋃ y, A y)ᶜ := by
+  have hu (y : G) : μ (A y ∪ B y) = μ (A y) + μ (B y) := measure_union (he y) (hb y)
+  simp_rw [hu] at ht
+  rw [ENNReal.tsum_add, ← measure_iUnion hd ha] at ht
+  have hm := MeasurableSet.iUnion ha
+  apply (ENNReal.add_le_add_iff_left (measure_ne_top μ (⋃ y, A y))).mp
+  rwa [measure_add_measure_compl hm, measure_univ]</pre></details><details class="code"><summary><code>ForestCharge.extra</code></summary>
+<div class="source">Microstates/ForestCharge.lean · line 34 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ForestCharge.extra {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G]
+  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)
+  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) (A B : Ω → G → G → Prop)
+  (am : ∀ (x y : G), MeasurableSet {ω | A ω x y}) (bm : ∀ (x y : G), MeasurableSet {ω | B ω x y})
+  (ac : ∀ (ω : Ω) (x y k : G), A (a.act k ω) x y ↔ A ω (x * k) (y * k))
+  (bc : ∀ (ω : Ω) (x y k : G), B (a.act k ω) x y ↔ B ω (x * k) (y * k))
+  (aa : ∀ (ω : Ω) (x y : G), A ω x y → (T ω).Adj x y ∧ ¬A ω y x)
+  (ba : ∀ (ω : Ω) (x y : G), B ω x y → (T ω).Adj x y ∧ ¬B ω y x ∧ ¬A ω x y ∧ ¬A ω y x)
+  (unique : ∀ (ω : Ω) (x y z : G), A ω x y → A ω x z → y = z) (h : Microstates.Examples.Vanishes G) :
+  ∑&#x27; (y : G), a.μ {ω | B ω 1 y} ≤ a.μ {ω | ¬∃ y, A ω 1 y}</pre>
+<h3>Proof source</h3><pre>theorem extra (h : Vanishes G) :
+    (∑&#x27; y, a.μ {ω | B ω 1 y}) ≤ a.μ {ω | ¬ ∃ y, A ω 1 y} := by
+  have ho := TreeOrientation.outgoing a T ht hm hc (fun ω x y =&gt; A ω x y ∨ B ω x y)
+    (fun x y =&gt; (am x y).union (bm x y)) (fun ω x y k =&gt; or_congr (ac ω x y k) (bc ω x y k))
+    (by
+      intro ω x y e
+      rcases e with e|e
+      · exact ⟨(aa ω x y e).1,fun hn =&gt; hn.elim (aa ω x y e).2 (fun b =&gt; (ba ω y x b).2.2.2 e)⟩
+      · exact ⟨(ba ω x y e).1,fun hn =&gt; hn.elim (ba ω x y e).2.2.2 (ba ω x y e).2.1⟩) h
+  have hb := budget a.μ (fun y =&gt; {ω | A ω 1 y}) (fun y =&gt; {ω | B ω 1 y})
+    (am 1) (bm 1) (fun y z hyz =&gt; disjoint_left.mpr fun ω u v =&gt; hyz (unique ω 1 y z u v))
+    (fun y =&gt; disjoint_left.mpr fun ω u v =&gt; (ba ω 1 y v).2.2.1 u) ho
+  exact hb.trans (measure_mono fun ω hω ⟨y,hy⟩ =&gt; hω (mem_iUnion.mpr ⟨y,hy⟩))</pre></details><details class="code"><summary><code>MarkedAction.first</code></summary>
+<div class="source">Microstates/MarkedAction.lean · line 30 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkedAction.first {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)
+  [MeasureTheory.IsProbabilityMeasure a.μ] :
+  MeasureTheory.MeasurePreserving Prod.fst (Microstates.MarkedAction.extend a).μ a.μ</pre>
+<h3>Proof source</h3><pre>theorem first : MeasurePreserving Prod.fst (extend a).μ a.μ :=
+  measurePreserving_fst (ν := law G)</pre></details><details class="code"><summary><code>MarkedAction.second</code></summary>
+<div class="source">Microstates/MarkedAction.lean · line 33 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkedAction.second {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)
+  [MeasureTheory.IsProbabilityMeasure a.μ] :
+  MeasureTheory.MeasurePreserving Prod.snd (Microstates.MarkedAction.extend a).μ (Microstates.VertexLabels.law G)</pre>
+<h3>Proof source</h3><pre>theorem second : MeasurePreserving Prod.snd (extend a).μ (law G) :=
+  measurePreserving_snd (μ := a.μ)</pre></details><details class="code"><summary><code>MarkedAction.marked</code></summary>
+<div class="source">Microstates/MarkedAction.lean · line 36 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkedAction.marked {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)
+  [MeasureTheory.IsProbabilityMeasure a.μ] (x : G) (p : ↑unitInterval) :
+  (Microstates.MarkedAction.extend a).μ {ω | ω.2 x ≤ p} = ENNReal.ofReal ↑p</pre>
+<h3>Proof source</h3><pre>theorem marked (x : G) (p : I) :
+    (extend a).μ {ω | ω.2 x ≤ p} = ENNReal.ofReal p := by
+  have hm : MeasurableSet {u : G → I | u x ≤ p} :=
+    measurableSet_le (measurable_pi_apply x) measurable_const
+  exact ((second a).measure_preimage hm.nullMeasurableSet).trans (VertexLabels.marked x p)</pre></details><details class="code"><summary><code>MarkedAction.exists_mark</code></summary>
+<div class="source">Microstates/MarkedAction.lean · line 42 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkedAction.exists_mark {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)
+  [MeasureTheory.IsProbabilityMeasure a.μ] [Infinite G] (p : ↑unitInterval) (hp : 0 &lt; ↑p) :
+  ∀ᵐ (ω : Ω × (G → ↑unitInterval)) ∂(Microstates.MarkedAction.extend a).μ, ∃ x, ω.2 x ≤ p</pre>
+<h3>Proof source</h3><pre>theorem exists_mark [Infinite G] (p : I) (hp : 0 &lt; (p : ℝ)) :
+    ∀ᵐ ω ∂(extend a).μ, ∃ x, ω.2 x ≤ p :=
+  (second a).quasiMeasurePreserving.ae (VertexLabels.exists_mark p hp)</pre></details><details class="code"><summary><code>MarkedAction.distinct</code></summary>
+<div class="source">Microstates/MarkedAction.lean · line 46 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkedAction.distinct {Ω G : Type} [MeasurableSpace Ω] [Group G] (a : Microstates.CutAction.Data G Ω)
+  [MeasureTheory.IsProbabilityMeasure a.μ] {x y : G} (h : x ≠ y) :
+  ∀ᵐ (ω : Ω × (G → ↑unitInterval)) ∂(Microstates.MarkedAction.extend a).μ, ω.2 x ≠ ω.2 y</pre>
+<h3>Proof source</h3><pre>theorem distinct {x y : G} (h : x ≠ y) : ∀ᵐ ω ∂(extend a).μ, ω.2 x ≠ ω.2 y := by
+  have hn : ∀ᵐ u ∂law G, u x ≠ u y := by
+    rw [ae_iff]
+    simpa only [not_not] using VertexLabels.distinct h
+  exact (second a).quasiMeasurePreserving.ae hn</pre></details><details class="code"><summary><code>MarkHeight.measurable_near</code></summary>
+<div class="source">Microstates/MarkHeight.lean · line 21 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkHeight.measurable_near {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)
+  (M : Ω → G → Prop) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y}) (mm : ∀ (x : G), MeasurableSet {ω | M ω x})
+  (n : ℕ) (x : G) : MeasurableSet {ω | Microstates.MarkHeight.near T M ω n x}</pre>
+<h3>Proof source</h3><pre>theorem measurable_near (n : ℕ) (x : G) : MeasurableSet {ω | near T M ω n x} := by
+  induction n generalizing x with
+  | zero =&gt; exact mm x
+  | succ n ih =&gt;
+    simp only [near, setOf_or, setOf_exists]
+    exact (ih x).union (MeasurableSet.iUnion fun y =&gt; (hm x y).inter (ih y))</pre></details><details class="code"><summary><code>MarkHeight.covariant</code></summary>
+<div class="source">Microstates/MarkHeight.lean · line 29 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkHeight.covariant {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G]
+  (a : Microstates.CutAction.Data G Ω) (T : Ω → SimpleGraph G) (M : Ω → G → Prop)
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k))
+  (mc : ∀ (ω : Ω) (x k : G), M (a.act k ω) x ↔ M ω (x * k)) (ω : Ω) (k : G) (n : ℕ) (x : G) :
+  Microstates.MarkHeight.near T M (a.act k ω) n x ↔ Microstates.MarkHeight.near T M ω n (x * k)</pre>
+<h3>Proof source</h3><pre>theorem covariant (ω : Ω) (k : G) (n : ℕ) (x : G) :
+    near T M (a.act k ω) n x ↔ near T M ω n (x*k) := by
+  induction n generalizing x with
+  | zero =&gt; exact mc ω x k
+  | succ n ih =&gt;
+    simp only [near,ih,hc]
+    exact or_congr Iff.rfl ((Equiv.mulRight k).surjective.exists (p := fun y =&gt; (T ω).Adj (x*k) y ∧ near T M ω n y)).symm</pre></details><details class="code"><summary><code>MarkHeight.reach</code></summary>
+<div class="source">Microstates/MarkHeight.lean · line 37 · Axioms · none</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkHeight.reach {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)
+  (M : Ω → G → Prop) (ω : Ω) (x y : G) (p : (T ω).Walk x y) (hy : M ω y) : ∃ n, Microstates.MarkHeight.near T M ω n x</pre>
+<h3>Proof source</h3><pre>theorem reach (ω : Ω) (x y : G) (p : (T ω).Walk x y) (hy : M ω y) :
+    ∃ n, near T M ω n x := by
+  induction p with
+  | nil =&gt; exact ⟨0,hy⟩
+  | cons h _ ih =&gt;
+    obtain ⟨n,hn⟩ := ih hy
+    exact ⟨n+1,Or.inr ⟨_,h,hn⟩⟩</pre></details><details class="code"><summary><code>MarkHeight.exists_hit</code></summary>
+<div class="source">Microstates/MarkHeight.lean · line 49 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkHeight.exists_hit {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)
+  (M : Ω → G → Prop) (ht : ∀ (ω : Ω), (T ω).Connected) (ω : Ω) (x : G) : ∃ n, Microstates.MarkHeight.hit T M ω x n</pre>
+<h3>Proof source</h3><pre>theorem exists_hit (ω : Ω) (x : G) : ∃ n, hit T M ω x n := by
+  by_cases h : ∃ y, M ω y
+  · obtain ⟨y,hy⟩ := h
+    obtain ⟨p⟩ := (ht ω).preconnected x y
+    obtain ⟨n,hn⟩ := reach T M ω x y p hy
+    exact ⟨n,Or.inl hn⟩
+  · exact ⟨0,Or.inr h⟩</pre></details><details class="code"><summary><code>MarkHeight.measurable_level</code></summary>
+<div class="source">Microstates/MarkHeight.lean · line 61 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkHeight.measurable_level {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)
+  (M : Ω → G → Prop) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y}) (mm : ∀ (x : G), MeasurableSet {ω | M ω x})
+  (ht : ∀ (ω : Ω), (T ω).Connected) (x : G) : Measurable fun ω =&gt; Microstates.MarkHeight.level T M ht ω x</pre>
+<h3>Proof source</h3><pre>theorem measurable_level (x : G) : Measurable (fun ω =&gt; level T M ht ω x) := by
+  refine measurable_find (p := fun ω n =&gt; hit T M ω x n) (fun ω =&gt; exists_hit T M ht ω x) ?_
+  intro n
+  have h : MeasurableSet {ω | ∃ y, M ω y} := by
+    rw [setOf_exists]
+    exact MeasurableSet.iUnion mm
+  exact (measurable_near T M hm mm n x).union h.compl</pre></details><details class="code"><summary><code>MarkHeight.shift</code></summary>
+<div class="source">Microstates/MarkHeight.lean · line 70 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkHeight.shift {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G]
+  (a : Microstates.CutAction.Data G Ω) (T : Ω → SimpleGraph G) (M : Ω → G → Prop)
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k))
+  (mc : ∀ (ω : Ω) (x k : G), M (a.act k ω) x ↔ M ω (x * k)) (ht : ∀ (ω : Ω), (T ω).Connected) (ω : Ω) (x k : G) :
+  Microstates.MarkHeight.level T M ht (a.act k ω) x = Microstates.MarkHeight.level T M ht ω (x * k)</pre>
+<h3>Proof source</h3><pre>theorem shift (ω : Ω) (x k : G) : level T M ht (a.act k ω) x = level T M ht ω (x*k) := by
+  have e (n : ℕ) : hit T M (a.act k ω) x n ↔ hit T M ω (x*k) n := by
+    simp only [hit,covariant a T M hc mc,mc]
+    exact or_congr Iff.rfl (not_congr (Equiv.mulRight k).surjective.exists.symm)
+  exact le_antisymm (Nat.find_min&#x27; _ ((e _).mpr (Nat.find_spec _)))
+    (Nat.find_min&#x27; _ ((e _).mp (Nat.find_spec _)))</pre></details><details class="code"><summary><code>MarkHeight.zero</code></summary>
+<div class="source">Microstates/MarkHeight.lean · line 77 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkHeight.zero {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)
+  (M : Ω → G → Prop) (ht : ∀ (ω : Ω), (T ω).Connected) (ω : Ω) (x : G) :
+  Microstates.MarkHeight.level T M ht ω x = 0 ↔ M ω x ∨ ¬∃ y, M ω y</pre>
+<h3>Proof source</h3><pre>theorem zero (ω : Ω) (x : G) :
+    level T M ht ω x = 0 ↔ M ω x ∨ ¬ ∃ y, M ω y := by
+  exact Nat.find_eq_zero _</pre></details><details class="code"><summary><code>MarkHeight.lower</code></summary>
+<div class="source">Microstates/MarkHeight.lean · line 81 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkHeight.lower {Ω G : Type} [MeasurableSpace Ω] [Group G] [Countable G] (T : Ω → SimpleGraph G)
+  (M : Ω → G → Prop) (ht : ∀ (ω : Ω), (T ω).Connected) (ω : Ω) (x : G)
+  (h : Microstates.MarkHeight.level T M ht ω x ≠ 0) :
+  ∃ y, (T ω).Adj x y ∧ Microstates.MarkHeight.level T M ht ω y &lt; Microstates.MarkHeight.level T M ht ω x</pre>
+<h3>Proof source</h3><pre>theorem lower (ω : Ω) (x : G) (h : level T M ht ω x ≠ 0) :
+    ∃ y, (T ω).Adj x y ∧ level T M ht ω y &lt; level T M ht ω x := by
+  have hs : hit T M ω x (level T M ht ω x) := Nat.find_spec _
+  obtain ⟨n,hn⟩ := Nat.exists_eq_succ_of_ne_zero h
+  rw [hn] at hs ⊢
+  have bad (he : hit T M ω x n) : False := by
+    have hb : level T M ht ω x ≤ n := Nat.find_min&#x27; _ he
+    omega
+  rcases hs with hnear|none
+  · rw [near] at hnear
+    rcases hnear with hx|⟨y,hy,he⟩
+    · exact (bad (Or.inl hx)).elim
+    · exact ⟨y,hy,Nat.lt_succ_of_le (Nat.find_min&#x27; _ (Or.inl he))⟩
+  · exact (bad (Or.inr none)).elim</pre></details><details class="code"><summary><code>Descent.choose</code></summary>
+<div class="source">Microstates/Descent.lean · line 16 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.Descent.choose {G Ω : Type} [Group G] [Countable G] [MeasurableSpace Ω] (a : Microstates.CutAction.Data G Ω)
+  (T : Ω → SimpleGraph G) (d : Ω → G → ℕ) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k))
+  (dm : ∀ (x : G), Measurable fun ω =&gt; d ω x) (dc : ∀ (ω : Ω) (x k : G), d (a.act k ω) x = d ω (x * k))
+  (dl : ∀ (ω : Ω) (x : G), d ω x ≠ 0 → ∃ y, (T ω).Adj x y ∧ d ω y &lt; d ω x) : Nonempty (Microstates.Descent.Step a T d)</pre>
+<h3>Proof source</h3><pre>theorem choose (hm : ∀ x y, MeasurableSet {ω | (T ω).Adj x y})
+    (hc : ∀ ω x y k, (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x*k) (y*k))
+    (dm : ∀ x, Measurable (fun ω =&gt; d ω x))
+    (dc : ∀ ω x k, d (a.act k ω) x = d ω (x*k))
+    (dl : ∀ ω x, d ω x ≠ 0 → ∃ y, (T ω).Adj x y ∧ d ω y &lt; d ω x) :
+    Nonempty (Step a T d) := by
+  let P := fun ω y =&gt; (d ω 1 = 0 ∧ y = 1) ∨ ((T ω).Adj 1 y ∧ d ω y &lt; d ω 1)
+  have hp (y) : MeasurableSet {ω | P ω y} :=
+    ((measurableSet_eq_fun (dm 1) (measurable_const (a := 0))).inter
+      (MeasurableSet.const (y = 1))).union ((hm 1 y).inter (measurableSet_lt (dm y) (dm 1)))
+  have hex (ω) : ∃ y, P ω y := by
+    by_cases h : d ω 1 = 0
+    · exact ⟨1,Or.inl ⟨h,rfl⟩⟩
+    obtain ⟨y,hy⟩ := dl ω 1 h
+    exact ⟨y,Or.inr hy⟩
+  obtain ⟨s,hs,hsm⟩ := ShapeChoice.select P hp hex
+  have e (ω x) : (d ω x = 0 ∧ s (a.act x ω) = 1) ∨
+      ((T ω).Adj x (s (a.act x ω)*x) ∧ d ω (s (a.act x ω)*x) &lt; d ω x) := by
+    simpa only [P,dc,hc,one_mul] using hs (a.act x ω)
+  refine ⟨⟨fun ω x =&gt; s (a.act x ω)*x,?_,?_,?_,?_⟩⟩
+  · intro x y
+    simp only [← eq_mul_inv_iff_mul_eq]
+    exact (a.preserves x).measurable (hsm _)
+  · intro ω x k
+    simp only [a.act_mul,mul_assoc]
+  · intro ω x hx
+    rcases e ω x with h|h
+    · simp only [h.2,one_mul]
+    · exact (Nat.not_lt_zero _ (hx ▸ h.2)).elim
+  · intro ω x hx
+    exact (e ω x).resolve_left (fun h =&gt; hx h.1)</pre></details><details class="code"><summary><code>ForestRoot.stable</code></summary>
+<div class="source">Microstates/ForestRoot.lean · line 12 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ForestRoot.stable {G Ω : Type} [Group G] [MeasurableSpace Ω] {a : Microstates.CutAction.Data G Ω}
+  {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d) (ω : Ω) (x : G) (n : ℕ)
+  (hn : d ω x ≤ n) : (s.next ω)^[n] x = Microstates.ForestRoot.root s ω x</pre>
+<h3>Proof source</h3><pre>theorem stable (ω : Ω) (x : G) (n : ℕ) (hn : d ω x ≤ n) :
+    (s.next ω)^[n] x = root s ω x := by
+  have h0 (m : ℕ) (z : G) (hz : d ω z ≤ m) : d ω ((s.next ω)^[m] z) = 0 := by
+    induction m generalizing z with
+    | zero =&gt; exact Nat.eq_zero_of_le_zero hz
+    | succ m ih =&gt;
+      rw [Function.iterate_succ_apply]
+      apply ih
+      by_cases h : d ω z = 0
+      · rw [s.fixed ω z h,h]
+        exact Nat.zero_le _
+      have := (s.lower ω z h).2
+      omega
+  induction n,hn using Nat.le_induction with
+  | base =&gt; rfl
+  | succ n hn ih =&gt;
+    rw [Function.iterate_succ_apply&#x27;,s.fixed _ _ (h0 n x hn),ih]</pre></details><details class="code"><summary><code>ForestRoot.same</code></summary>
+<div class="source">Microstates/ForestRoot.lean · line 31 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ForestRoot.same {G Ω : Type} [Group G] [MeasurableSpace Ω] {a : Microstates.CutAction.Data G Ω}
+  {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d) (ω : Ω) (x : G) :
+  Microstates.ForestRoot.root s ω (s.next ω x) = Microstates.ForestRoot.root s ω x</pre>
+<h3>Proof source</h3><pre>theorem same (ω : Ω) (x : G) : root s ω (s.next ω x) = root s ω x := by
+  by_cases h : d ω x = 0
+  · rw [s.fixed ω x h]
+  have hl := (s.lower ω x h).2
+  exact (stable s ω _ (d ω x) hl.le).symm.trans
+    ((Function.iterate_succ_apply (s.next ω) (d ω x) x).symm.trans (stable s ω x _ (Nat.le_succ _)))</pre></details><details class="code"><summary><code>ForestRoot.measurable_iterate</code></summary>
+<div class="source">Microstates/ForestRoot.lean · line 38 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ForestRoot.measurable_iterate {G Ω : Type} [Group G] [Countable G] [MeasurableSpace Ω]
+  {a : Microstates.CutAction.Data G Ω} {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d)
+  (n : ℕ) (x y : G) : MeasurableSet {ω | (s.next ω)^[n] x = y}</pre>
+<h3>Proof source</h3><pre>theorem measurable_iterate (n : ℕ) (x y : G) :
+    MeasurableSet {ω | (s.next ω)^[n] x = y} := by
+  induction n generalizing x with
+  | zero =&gt; exact MeasurableSet.const (x = y)
+  | succ n ih =&gt;
+    have e : {ω | (s.next ω)^[n+1] x = y} =
+        ⋃ z, {ω | s.next ω x = z} ∩ {ω | (s.next ω)^[n] z = y} := by
+      ext ω
+      simp [Function.iterate_succ_apply]
+    rw [e]
+    exact MeasurableSet.iUnion fun z =&gt; (s.measurable x z).inter (ih z)</pre></details><details class="code"><summary><code>ForestRoot.measurable</code></summary>
+<div class="source">Microstates/ForestRoot.lean · line 50 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ForestRoot.measurable {G Ω : Type} [Group G] [Countable G] [MeasurableSpace Ω]
+  {a : Microstates.CutAction.Data G Ω} {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d)
+  (dm : ∀ (x : G), Measurable fun ω =&gt; d ω x) (x y : G) : MeasurableSet {ω | Microstates.ForestRoot.root s ω x = y}</pre>
+<h3>Proof source</h3><pre>theorem measurable (dm : ∀ x, Measurable (fun ω =&gt; d ω x)) (x y : G) :
+    MeasurableSet {ω | root s ω x = y} := by
+  have e : {ω | root s ω x = y} =
+      ⋃ n, {ω | d ω x = n} ∩ {ω | (s.next ω)^[n] x = y} := by
+    ext ω
+    simp [root]
+  rw [e]
+  exact MeasurableSet.iUnion fun n =&gt;
+    (measurableSet_eq_fun (dm x) measurable_const).inter (measurable_iterate s n x y)</pre></details><details class="code"><summary><code>ForestRoot.shift</code></summary>
+<div class="source">Microstates/ForestRoot.lean · line 61 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ForestRoot.shift {G Ω : Type} [Group G] [MeasurableSpace Ω] {a : Microstates.CutAction.Data G Ω}
+  {T : Ω → SimpleGraph G} {d : Ω → G → ℕ} (s : Microstates.Descent.Step a T d)
+  (dc : ∀ (ω : Ω) (x k : G), d (a.act k ω) x = d ω (x * k)) (ω : Ω) (x k : G) :
+  Microstates.ForestRoot.root s (a.act k ω) x * k = Microstates.ForestRoot.root s ω (x * k)</pre>
+<h3>Proof source</h3><pre>theorem shift (dc : ∀ ω x k, d (a.act k ω) x = d ω (x*k)) (ω : Ω) (x k : G) :
+    root s (a.act k ω) x * k = root s ω (x*k) := by
+  have he : Function.Semiconj (fun y =&gt; y*k) (s.next (a.act k ω)) (s.next ω) :=
+    fun y =&gt; s.shift ω y k
+  unfold root
+  rw [dc]
+  exact he.iterate_right _ _</pre></details><details class="code"><summary><code>RootCharge.oriented</code></summary>
+<div class="source">Microstates/RootCharge.lean · line 16 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RootCharge.oriented {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G]
+  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)
+  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) {d : Ω → G → ℕ}
+  (dm : ∀ (x : G), Measurable fun ω =&gt; d ω x) (dc : ∀ (ω : Ω) (x k : G), d (a.act k ω) x = d ω (x * k))
+  (s : Microstates.Descent.Step a T d) (h : Microstates.Examples.Vanishes G) (L : Ω → G → G → Prop)
+  (lm : ∀ (x y : G), MeasurableSet {ω | L ω x y}) (lc : ∀ (ω : Ω) (x y k : G), L (a.act k ω) x y ↔ L ω (x * k) (y * k))
+  (la : ∀ (ω : Ω) (x y : G), L ω x y → ¬L ω y x) (x y : G) :
+  a.μ {ω | (T ω).Adj x y ∧ Microstates.ForestRoot.root s ω x ≠ Microstates.ForestRoot.root s ω y ∧ L ω x y} ≤
+    a.μ {ω | d ω 1 = 0}</pre>
+<h3>Proof source</h3><pre>theorem oriented (h : Vanishes G) (L : Ω → G → G → Prop)
+    (lm : ∀ x y, MeasurableSet {ω | L ω x y})
+    (lc : ∀ ω x y k, L (a.act k ω) x y ↔ L ω (x*k) (y*k))
+    (la : ∀ ω x y, L ω x y → ¬ L ω y x) (x y : G) :
+    a.μ {ω | (T ω).Adj x y ∧ root s ω x ≠ root s ω y ∧ L ω x y} ≤
+      a.μ {ω | d ω 1 = 0} := by
+  let A := fun ω x y =&gt; d ω x ≠ 0 ∧ s.next ω x = y
+  let B := fun ω x y =&gt; (T ω).Adj x y ∧ root s ω x ≠ root s ω y ∧ L ω x y
+  have bm (u v) : MeasurableSet {ω | B ω u v} := by
+    have e : {ω | root s ω u = root s ω v} =
+        ⋃ z, {ω | root s ω u = z} ∩ {ω | root s ω v = z} := by
+      ext ω
+      simp [eq_comm]
+    have me : MeasurableSet {ω | root s ω u = root s ω v} := by
+      rw [e]
+      exact MeasurableSet.iUnion fun z =&gt;
+        (ForestRoot.measurable s dm u z).inter (ForestRoot.measurable s dm v z)
+    exact (hm u v).inter (me.compl.inter (lm u v))
+  have bc (ω u v k) : B (a.act k ω) u v ↔ B ω (u*k) (v*k) := by
+    simp only [B,hc,lc,← ForestRoot.shift s dc,ne_eq,mul_left_inj]
+  have keeps (ω u v) (e : A ω u v) : root s ω u = root s ω v :=
+    e.2 ▸ (same s ω u).symm
+  have hb := ForestCharge.extra a T ht hm hc A B
+    (fun u v =&gt; (measurableSet_eq_fun (dm u) (measurable_const (a := 0))).compl.inter
+      (s.measurable u v)) bm
+    (by intro ω u v k; simp only [A,dc,← s.shift,mul_left_inj]) bc
+    (by
+      rintro ω u v ⟨hd,rfl⟩
+      refine ⟨(s.lower ω u hd).1,fun e =&gt; ?_⟩
+      have hh := (s.lower ω _ e.1).2
+      rw [e.2] at hh
+      exact (lt_asymm hh (s.lower ω u hd).2))
+    (fun ω u v e =&gt; ⟨e.1,fun b =&gt; la ω u v e.2.2 b.2.2,
+      fun b =&gt; e.2.1 (keeps ω u v b),fun b =&gt; e.2.1 (keeps ω v u b).symm⟩)
+    (fun _ _ _ _ u v =&gt; u.2.symm.trans v.2) h
+  have he : a.act x ⁻¹&#x27; {ω | B ω 1 (y*x⁻¹)} = {ω | B ω x y} := by
+    ext ω
+    simp only [mem_preimage,mem_setOf_eq,bc,one_mul,inv_mul_cancel_right]
+  change a.μ {ω | B ω x y} ≤ _
+  rw [← he,(a.preserves x).measure_preimage (bm _ _).nullMeasurableSet]
+  exact (ENNReal.le_tsum (f := fun z =&gt; a.μ {ω | B ω 1 z}) (y*x⁻¹)).trans
+    (hb.trans (measure_mono fun ω e =&gt; by
+      by_contra hn
+      exact e ⟨_,hn,rfl⟩))</pre></details><details class="code"><summary><code>MarkedRoots.exists_roots</code></summary>
+<div class="source">Microstates/MarkedRoots.lean · line 16 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.MarkedRoots.exists_roots {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G]
+  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)
+  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) [Infinite G]
+  (h : Microstates.Examples.Vanishes G) (p : ↑unitInterval) (hp : 0 &lt; ↑p) :
+  ∃ r,
+    (∀ (x y : G), MeasurableSet {ω | r ω x = y}) ∧
+      (∀ (ω : Ω × (G → ↑unitInterval)) (x k : G), r ((Microstates.MarkedAction.extend a).act k ω) x * k = r ω (x * k)) ∧
+        ∀ (x y : G),
+          (Microstates.MarkedAction.extend a).μ {ω | (T ω.1).Adj x y ∧ r ω x ≠ r ω y} ≤
+            ENNReal.ofReal ↑p + ENNReal.ofReal ↑p</pre>
+<h3>Proof source</h3><pre>theorem exists_roots [Infinite G] (h : Vanishes G) (p : I) (hp : 0 &lt; (p : ℝ)) :
+    ∃ r : Ω × (G → I) → G → G,
+      (∀ x y, MeasurableSet {ω | r ω x = y}) ∧
+      (∀ ω x k, r ((MarkedAction.extend a).act k ω) x * k = r ω (x*k)) ∧
+      ∀ x y, (MarkedAction.extend a).μ {ω | (T ω.1).Adj x y ∧ r ω x ≠ r ω y} ≤
+        ENNReal.ofReal p + ENNReal.ofReal p := by
+  let b := MarkedAction.extend a
+  let U : Ω × (G → I) → SimpleGraph G := fun ω =&gt; T ω.1
+  let M : Ω × (G → I) → G → Prop := fun ω x =&gt; ω.2 x ≤ p
+  have em (x : G) : Measurable (fun ω : Ω × (G → I) =&gt; ω.2 x) :=
+    (measurable_pi_apply x).comp measurable_snd
+  have mm (x) : MeasurableSet {ω | M ω x} := measurableSet_le (em x) measurable_const
+  have mc (ω x k) : M (b.act k ω) x ↔ M ω (x*k) := Iff.rfl
+  have um (x y) : MeasurableSet {ω | (U ω).Adj x y} := measurable_fst (hm x y)
+  have uc (ω x y k) : (U (b.act k ω)).Adj x y ↔ (U ω).Adj (x*k) (y*k) := hc ω.1 x y k
+  have ut (ω) : (U ω).Connected := (ht ω.1).connected
+  let d := MarkHeight.level U M ut
+  have dm := MarkHeight.measurable_level U M um mm ut
+  have dc := MarkHeight.shift b U M uc mc ut
+  obtain ⟨s⟩ := Descent.choose b U d um uc dm dc (MarkHeight.lower U M ut)
+  refine ⟨root s,ForestRoot.measurable s dm,ForestRoot.shift s dc,?_⟩
+  have hd : b.μ {ω | d ω 1 = 0} ≤ ENNReal.ofReal p := by
+    rw [← MarkedAction.marked a (1 : G) p]
+    apply measure_mono_ae
+    filter_upwards [MarkedAction.exists_mark a p hp] with ω hw he
+    exact ((MarkHeight.zero U M ut ω 1).mp he).resolve_right (not_not.mpr hw)
+  intro x y
+  by_cases he : x = y
+  · simp [he]
+  have hb := RootCharge.oriented b U (fun ω =&gt; ht ω.1) um uc dm dc s h
+  have h1 := hb (fun ω u v =&gt; ω.2 u &lt; ω.2 v)
+    (fun u v =&gt; measurableSet_lt (em u) (em v)) (fun _ _ _ _ =&gt; Iff.rfl)
+    (fun _ _ _ =&gt; lt_asymm) x y
+  have h2 := hb (fun ω u v =&gt; ω.2 v &lt; ω.2 u)
+    (fun u v =&gt; measurableSet_lt (em v) (em u)) (fun _ _ _ _ =&gt; Iff.rfl)
+    (fun _ _ _ =&gt; lt_asymm) x y
+  refine le_trans ?_ (add_le_add (h1.trans hd) (h2.trans hd))
+  refine le_trans (measure_mono_ae ?_) (measure_union_le _ _)
+  filter_upwards [MarkedAction.distinct a he] with ω hn e
+  exact (lt_or_gt_of_ne hn).imp (fun hh =&gt; ⟨e.1,e.2,hh⟩) (fun hh =&gt; ⟨e.1,e.2,hh⟩)</pre></details><details class="code"><summary><code>RootAgreement.agree</code></summary>
+<div class="source">Microstates/RootAgreement.lean · line 12 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RootAgreement.agree {Ω G : Type} [MeasurableSpace Ω] [Countable G] (μ : MeasureTheory.Measure Ω)
+  (T : Ω → SimpleGraph G) (ht : ∀ (ω : Ω), (T ω).Connected) (r : ℕ → Ω → G → G)
+  (hb :
+    ∀ (n : ℕ) (x y : G),
+      μ {ω | (T ω).Adj x y ∧ r n ω x ≠ r n ω y} ≤ ENNReal.ofReal ((1 / 2) ^ n) + ENNReal.ofReal ((1 / 2) ^ n)) :
+  ∀ᵐ (ω : Ω) ∂μ, ∀ (x y : G), ∀ᶠ (n : ℕ) in Filter.atTop, r n ω x = r n ω y</pre>
+<h3>Proof source</h3><pre>theorem agree (μ : Measure Ω) (T : Ω → SimpleGraph G) (ht : ∀ ω, (T ω).Connected)
+    (r : ℕ → Ω → G → G)
+    (hb : ∀ n x y, μ {ω | (T ω).Adj x y ∧ r n ω x ≠ r n ω y} ≤
+      ENNReal.ofReal ((1/2 : ℝ)^n) + ENNReal.ofReal ((1/2 : ℝ)^n)) :
+    ∀ᵐ ω ∂μ, ∀ x y, ∀ᶠ n in atTop, r n ω x = r n ω y := by
+  have hs : (∑&#x27; n : ℕ, ENNReal.ofReal ((1/2 : ℝ)^n)) ≠ ⊤ := by
+    rw [← ENNReal.ofReal_tsum_of_nonneg (fun _ =&gt; by positivity)
+      (summable_geometric_of_lt_one (by norm_num) (by norm_num))]
+    exact ENNReal.ofReal_ne_top
+  have ha (x y) : ∀ᵐ ω ∂μ, ∀ᶠ n in atTop,
+      ω ∉ {ω | (T ω).Adj x y ∧ r n ω x ≠ r n ω y} := by
+    apply ae_eventually_notMem
+    refine ne_top_of_le_ne_top ?_ (ENNReal.tsum_le_tsum (fun n =&gt; hb n x y))
+    rw [ENNReal.tsum_add]
+    exact ENNReal.add_ne_top.mpr ⟨hs,hs⟩
+  filter_upwards [ae_all_iff.mpr fun x =&gt; ae_all_iff.mpr (ha x)] with ω hw
+  intro x y
+  obtain ⟨w⟩ := (ht ω).preconnected x y
+  induction w with
+  | nil =&gt; exact Eventually.of_forall fun _ =&gt; rfl
+  | @cons u v z adj w ih =&gt;
+    filter_upwards [hw u v,ih] with n hn hi
+    exact (show r n ω u = r n ω v by
+      by_contra ne
+      exact hn ⟨adj,ne⟩).trans hi</pre></details><details class="code"><summary><code>RootMean.test</code></summary>
+<div class="source">Microstates/RootMean.lean · line 13 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RootMean.test {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G] (r : ℕ → Ω → G → G)
+  (rm : ∀ (n : ℕ) (x y : G), MeasurableSet {ω | r n ω x = y}) (n : ℕ) (x : G) (f : G → ℝ) :
+  Measurable fun ω =&gt; f (r n ω x)⁻¹</pre>
+<h3>Proof source</h3><pre>theorem test (n : ℕ) (x : G) (f : G → ℝ) :
+    Measurable (fun ω =&gt; f (r n ω x)⁻¹) := by
+  intro s _
+  have e : (fun ω =&gt; f (r n ω x)⁻¹) ⁻¹&#x27; s =
+      ⋃ y, {ω | r n ω x = y} ∩ {ω : Ω | f y⁻¹ ∈ s} := by
+    ext ω
+    simp
+  rw [e]
+  exact MeasurableSet.iUnion fun y =&gt; (rm n x y).inter (MeasurableSet.const _)</pre></details><details class="code"><summary><code>RootMean.mean</code></summary>
+<div class="source">Microstates/RootMean.lean · line 24 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RootMean.mean {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G] (a : Microstates.CutAction.Data G Ω)
+  [MeasureTheory.IsProbabilityMeasure a.μ] (r : ℕ → Ω → G → G)
+  (rm : ∀ (n : ℕ) (x y : G), MeasurableSet {ω | r n ω x = y})
+  (rc : ∀ (n : ℕ) (ω : Ω) (x k : G), r n (a.act k ω) x * k = r n ω (x * k))
+  (ha : ∀ᵐ (ω : Ω) ∂a.μ, ∀ (x y : G), ∀ᶠ (n : ℕ) in Filter.atTop, r n ω x = r n ω y) :
+  Nonempty (Microstates.InvariantMean.Mean G)</pre>
+<h3>Proof source</h3><pre>theorem mean (rc : ∀ n ω x k, r n (a.act k ω) x * k = r n ω (x*k))
+    (ha : ∀ᵐ ω ∂a.μ, ∀ x y, ∀ᶠ n in atTop, r n ω x = r n ω y) :
+    Nonempty (Mean G) := by
+  let A := fun n (f : G → ℝ) =&gt; ∫ ω, f (r n ω 1)⁻¹ ∂a.μ
+  have hi (n x) (f : G → ℝ) (hf : Bounded f) :
+      Integrable (fun ω =&gt; f (r n ω x)⁻¹) a.μ := by
+    obtain ⟨C,hC⟩ := hf
+    exact Integrable.of_bound (test r rm n x f).aestronglyMeasurable C
+      (Eventually.of_forall fun ω =&gt; by simpa only [Real.norm_eq_abs] using hC (r n ω x)⁻¹)
+  refine MeanLimit.exists_mean A (by intros; simp [A])
+    (fun f g hf hg n =&gt; integral_add (hi n 1 f hf) (hi n 1 g hg))
+    (fun c f _ n =&gt; integral_const_mul c _) (fun _ _ hp _ =&gt; integral_nonneg fun _ =&gt; hp _)
+    ?_ ?_
+  · intro f C hC n
+    simpa [A] using (norm_integral_le_of_norm_le_const (μ := a.μ)
+      (f := fun ω =&gt; f (r n ω 1)⁻¹) (C := C) (Eventually.of_forall fun ω =&gt; by
+        rw [Real.norm_eq_abs]; exact hC _))
+  intro k f hf
+  let g := fun x =&gt; f (k*x)
+  have he (n) : A n f = ∫ ω, g (r n ω k)⁻¹ ∂a.μ := by
+    have eq := integral_map (a.preserves k).measurable.aemeasurable
+      ((test r rm n 1 f).aestronglyMeasurable (μ := a.μ.map (a.act k)))
+    rw [(a.preserves k).map_eq] at eq
+    refine eq.trans (integral_congr_ae (Eventually.of_forall fun ω =&gt; ?_))
+    have hr := rc n ω 1 k
+    rw [one_mul] at hr
+    simp [g,← hr]
+  obtain ⟨C,hC⟩ := hf
+  have hg : Bounded g := ⟨C,fun _ =&gt; hC _⟩
+  let F := fun n ω =&gt; g (r n ω 1)⁻¹ - g (r n ω k)⁻¹
+  have lim := tendsto_integral_of_dominated_convergence (μ := a.μ) (F := F)
+    (f := fun _ =&gt; (0 : ℝ)) (fun _ =&gt; C+C)
+    (fun n =&gt; ((test r rm n 1 g).sub (test r rm n k g)).aestronglyMeasurable)
+    (integrable_const _) (fun n =&gt; Eventually.of_forall fun ω =&gt; by
+      rw [Real.norm_eq_abs]
+      exact (abs_sub _ _).trans (add_le_add (hC _) (hC _)))
+    (ha.mono fun ω hw =&gt; tendsto_const_nhds.congr&#x27; ((hw 1 k).mono fun n hn =&gt; by simp [F,hn]))
+  rw [integral_zero] at lim
+  exact lim.congr fun n =&gt; by
+    unfold F
+    rw [integral_sub (hi n 1 g hg) (hi n k g hg),he]</pre></details><details class="code"><summary><code>TreeMean.infinite_mean</code></summary>
+<div class="source">Microstates/TreeMean.lean · line 16 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreeMean.infinite_mean {Ω G : Type} [MeasurableSpace Ω] [Countable G] [Group G]
+  (a : Microstates.CutAction.Data G Ω) [MeasureTheory.IsProbabilityMeasure a.μ] (T : Ω → SimpleGraph G)
+  (ht : ∀ (ω : Ω), (T ω).IsTree) (hm : ∀ (x y : G), MeasurableSet {ω | (T ω).Adj x y})
+  (hc : ∀ (ω : Ω) (x y k : G), (T (a.act k ω)).Adj x y ↔ (T ω).Adj (x * k) (y * k)) [Infinite G]
+  (h : Microstates.Examples.Vanishes G) : Nonempty (Microstates.InvariantMean.Mean G)</pre>
+<h3>Proof source</h3><pre>theorem infinite_mean [Infinite G] (h : Vanishes G) : Nonempty (Mean G) := by
+  let p : ℕ → I := fun n =&gt; ⟨(1/2 : ℝ)^n,by positivity,
+    pow_le_one₀ (by norm_num) (by norm_num)⟩
+  have hp (n : ℕ) : 0 &lt; (p n : ℝ) := pow_pos (by norm_num : (0:ℝ) &lt; 1/2) n
+  choose r rm rc hb using fun n =&gt; MarkedRoots.exists_roots a T ht hm hc h (p n) (hp n)
+  exact RootMean.mean (MarkedAction.extend a) r rm rc
+    (RootAgreement.agree _ (fun ω =&gt; T ω.1) (fun ω =&gt; (ht ω.1).connected) r hb)</pre></details><details class="code"><summary><code>TreeMean.finite_mean</code></summary>
+<div class="source">Microstates/TreeMean.lean · line 24 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TreeMean.finite_mean (H : Type) [Group H] [Finite H] : Nonempty (Microstates.InvariantMean.Mean H)</pre>
+<h3>Proof source</h3><pre>theorem finite_mean (H : Type) [Group H] [Finite H] : Nonempty (Mean H) := by
+  classical
+  letI := Fintype.ofFinite H
+  have hn : (Fintype.card H : ℝ) ≠ 0 := by positivity
+  refine ⟨⟨fun f =&gt; (∑ x, f x) / Fintype.card H,?_,?_,?_,?_,?_⟩⟩
+  · intro c
+    simp only [Finset.sum_const,Finset.card_univ,nsmul_eq_mul]
+    exact (div_eq_iff hn).mpr (mul_comm _ _)
+  · intros
+    dsimp only
+    rw [Finset.sum_add_distrib,add_div]
+  · intros
+    dsimp only
+    rw [← Finset.mul_sum,mul_div_assoc]
+  · intro f _ hf
+    exact div_nonneg (Finset.sum_nonneg fun x _ =&gt; hf x) (by positivity)
+  · intro k f _
+    dsimp only
+    rw [show (∑ x, f (k*x)) = ∑ x, f x from Equiv.sum_comp (Equiv.mulLeft k) f]</pre></details><details class="code"><summary><code>RandomTree.criterion</code> · endpoint</summary>
+<div class="source">Microstates/RandomTree.lean · line 18 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RandomTree.criterion : Microstates.Treeability.Criterion Microstates.RandomTree.Treeable</pre>
+<h3>Proof source</h3><pre>theorem criterion : Criterion Treeable := by
+  intro G inst cg h tr
+  cases finite_or_infinite G with
+  | inl hf =&gt; exact TreeMean.finite_mean G
+  | inr hi =&gt;
+    obtain ⟨Ω,m,μ,pr,act,T,one,mul,pres,ht,hm,hc⟩ := tr
+    let a : CutAction.Data G Ω :=
+      ⟨μ,act,one,mul,pres,fun _ =&gt; univ,fun _ =&gt; MeasurableSet.univ,
+        fun _ =&gt; measure_univ,fun _ _ =&gt; rfl⟩
+    letI : IsProbabilityMeasure a.μ := pr
+    exact TreeMean.infinite_mean a T ht hm hc h</pre></details><details class="code"><summary><code>RandomTree.examples</code> · endpoint</summary>
+<div class="source">Microstates/RandomTree.lean · line 31 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RandomTree.examples : Microstates.Treeability.TheoremB Microstates.RandomTree.Treeable</pre>
+<h3>Proof source</h3><pre>theorem examples : TheoremB Treeable :=
+  TreeablePair.conditional Treeable criterion</pre></details><details class="code"><summary><code>RandomTree.numerical</code> · endpoint</summary>
+<div class="source">Microstates/RandomTree.lean · line 34 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RandomTree.numerical :
+  ∃ Λ Γ x x_1,
+    Microstates.Examples.Pair Λ Γ ∧
+      Microstates.RestrictionBetti.beta Λ = 0 ∧
+        Microstates.RestrictionBetti.beta Γ = 0 ∧
+          ¬Microstates.RandomTree.Treeable Λ ∧ ¬Microstates.RandomTree.Treeable Γ</pre>
+<h3>Proof source</h3><pre>theorem numerical :
+    ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧
+      RestrictionBetti.beta Λ = 0 ∧ RestrictionBetti.beta Γ = 0 ∧
+      ¬ Treeable Λ ∧ ¬ Treeable Γ := by
+  obtain ⟨Λ,Γ,l,g,p,hl,hg⟩ := DirectPrime.numerical
+  have exclude (G : Type) [Group G] (c : Common G) : ¬ Treeable G := by
+    letI := c.countable
+    exact fun t =&gt; nonamenable G c (criterion G c.zero t)
+  exact ⟨Λ,Γ,l,g,p,hl,hg,exclude Λ p.1,exclude Γ p.2.1⟩</pre></details></div></details>
 <details class="entry" id="r5.2" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 5.2</span><span class="badge checked">Checked</span>
 <span class="page">pp. 16–18, 20–21</span></span><span class="title">Connecting maps</span>

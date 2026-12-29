@@ -1600,11 +1600,11 @@
       }
     },
     {
-      "id": "Bprime",
+      "id": "B",
       "section": "5",
-      "ref": "Theorem B′ · core of Theorem 5.1",
-      "title": "Two groups with the same factor and vanishing first Betti number",
-      "claim": "Countable ICC groups Λ and Γ are LEF and sofic. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.",
+      "ref": "Theorem B · Theorem 5.1",
+      "title": "Two groups with the same free group factor",
+      "claim": "Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.",
       "todo": "",
       "deps": [
         "5.2",
@@ -1622,42 +1622,7 @@
         "Presentation",
         "LimitLift",
         "UnboundedFinite",
-        "DirectPrime"
-      ],
-      "proved": "DirectPrime.pair proves B′ with no external hypothesis. Both limits are countable, ICC, LEF and sofic, have factor L(ℱ₂), and have vanishing first L²-Betti number. The quotient limit is finitely generated. If finitely presented, it would embed in a stage, impossible since its finite subgroups have unbounded order. The injection limit has a strict exhaustion by finitely generated virtually free groups. DirectPrime.numerical uses the finite-restriction definition of the Betti number.",
-      "endpoints": [
-        "DirectPrime.pair",
-        "DirectPrime.numerical"
-      ],
-      "formula": "",
-      "pages": "1, 16–17",
-      "source": [
-        [
-          112,
-          124
-        ],
-        [
-          1264,
-          1277
-        ],
-        [
-          1333,
-          1350
-        ]
-      ],
-      "anchors": {}
-    },
-    {
-      "id": "B",
-      "section": "5",
-      "ref": "Theorem B · Theorem 5.1",
-      "title": "Two groups with the same free group factor",
-      "claim": "Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.",
-      "todo": "Apply the outgoing bound to a forest directed toward sparse marks. Bound the probability of a discarded edge and obtain an invariant mean from root distributions.",
-      "deps": [
-        "Bprime"
-      ],
-      "modules": [
+        "DirectPrime",
         "Treeability",
         "FreeCones",
         "InvariantMean",
@@ -1687,10 +1652,29 @@
         "ShapeChoice",
         "TreeRoute",
         "RouteValue",
-        "TreeLabels"
+        "TreeLabels",
+        "TreeOrientation",
+        "VertexLabels",
+        "ForestCharge",
+        "MarkedAction",
+        "MarkHeight",
+        "Descent",
+        "ForestRoot",
+        "RootCharge",
+        "MarkedRoots",
+        "RootAgreement",
+        "RootMean",
+        "TreeMean",
+        "RandomTree"
       ],
-      "proved": "TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths. TreeLabels.bound proves the outgoing probability bound for finite equivariantly labeled edges of an invariant random tree. The potential and measurable walk constructions are proved directly.",
-      "endpoints": [],
+      "proved": "RandomTree.examples proves Theorem B, including non-treeability of both groups. RandomTree.numerical gives the numerical Betti statement. RandomTree.criterion proves amenability for countable treeable groups with vanishing first reduced regular cohomology. Treeability uses an invariant random spanning tree. Both limits are countable, ICC, LEF and sofic, have factor L(ℱ₂), and have vanishing first L²-Betti number. The quotient limit is finitely generated. If finitely presented, it would embed in a stage, impossible since its finite subgroups have unbounded order. The injection limit has a strict exhaustion by finitely generated virtually free groups. DirectPrime.numerical uses the finite-restriction definition of the Betti number. Lean derives nonamenability from the factor identification and the free group paradoxical decomposition. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates. Given measurable path shapes whose integrals are differences of a potential and recover active edges, TreeConstraints.outgoing bounds the sum of the activation probabilities by one. This holds without an integrability assumption on path lengths. TreeLabels.bound proves the outgoing probability bound for finite equivariantly labeled edges of an invariant random tree. The potential and measurable walk constructions are proved directly. TreeOrientation and ForestCharge bound the cost of additional directed edges. With independent uniform vertex labels and marking probability p, MarkedRoots bounds the probability that a fixed edge joins different roots by 2p. RootAgreement applies Borel–Cantelli at p = 2⁻ⁿ. RootMean and TreeMean obtain the invariant mean.",
+      "endpoints": [
+        "RandomTree.examples",
+        "RandomTree.numerical",
+        "RandomTree.criterion",
+        "DirectPrime.pair",
+        "DirectPrime.numerical"
+      ],
       "formula": "",
       "pages": "1, 16–17",
       "source": [
