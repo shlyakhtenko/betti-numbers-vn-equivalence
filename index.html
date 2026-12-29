@@ -85,19 +85,19 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere}
 <defs><g id="arm" stroke="currentColor" stroke-width="1.45"><path d="M0 0H53M53 0L84 -31M53 0H97M53 0L84 31M84 -31H106M84 -31V-54M84 -31L100 -47M97 0H122M97 0L113 -16M97 0L113 16M84 31V54M84 31H106M84 31L100 47"/>
 <g fill="currentColor"><circle cx="53" r="4"/><circle cx="84" cy="-31" r="3"/><circle cx="84" cy="31" r="3"/><circle cx="97" r="3"/><circle cx="122" r="2"/></g></g></defs>
 <g transform="translate(145 92) scale(.95 .70) rotate(45)"><use href="#arm" color="#80e4bb"/><use href="#arm" color="#6797a0" transform="rotate(90)"/><use href="#arm" color="#80e4bb" transform="rotate(180)"/><use href="#arm" color="#6797a0" transform="rotate(270)"/></g><circle cx="145" cy="92" r="4" fill="white"/></svg></div>
-<div class="counts"><span><b>4388</b> active proofs</span><span><b>1158</b> Lean files with active proofs</span><span><b>31 / 32</b> active targets checked</span><span><b>1</b> partial</span>
+<div class="counts"><span><b>4402</b> active proofs</span><span><b>1163</b> Lean files with active proofs</span><span><b>31 / 32</b> active targets checked</span><span><b>1</b> partial</span>
 <a href="#rC">Theorem C ↘</a></div></div></header>
 <div class="wrap"><div class="layout">
 <aside><h3>Contents</h3><nav aria-label="Sections"><a href="#s1"><span>1</span>Main results and notation</a><a href="#s2"><span>2</span>Cocycles and the universal inequality</a><a href="#s3"><span>3</span>Free stochastic integration</a><a href="#s4"><span>4</span>The microstates dimension estimate</a><a href="#s5"><span>5</span>Proof of Theorem B</a></nav>
 <div class="audit"><h3>Verification</h3>
-<p class="fine">Last verified<br>28 Dec 2026 · 17:14 UTC-0800</p>
-<p class="fine">Git checkpoint<br>29 Dec 2026 · 01:15:10 UTC</p>
+<p class="fine">Last verified<br>28 Dec 2026 · 17:25 UTC-0800</p>
+<p class="fine">Git checkpoint<br>29 Dec 2026 · 01:25:24 UTC</p>
 <p><b>Lean 4.30.0</b> · Build passed<br>Mathlib <code>c5ea00351c</code></p>
-<p>The axiom audit covers all 8075 public theorems in the active build, including 3687 reused theorems from 559 files. All 560 upstream source files are stored in Git and checked against their recorded hashes. The header counts proofs from Sections 1–5 and the distinct Lean files containing them. Open a row to inspect its assumptions, Lean source and dependencies.</p>
+<p>The axiom audit covers all 8089 public theorems in the active build, including 3687 reused theorems from 559 files. All 560 upstream source files are stored in Git and checked against their recorded hashes. The header counts proofs from Sections 1–5 and the distinct Lean files containing them. Open a row to inspect its assumptions, Lean source and dependencies.</p>
 <p><b>Reading the totals</b></p><p>The header counts public theorems and active manuscript targets separately. A partial target has checked steps and open obligations. Theorem C and Theorem 4.2 count once. See <a href="#r2.4">Lemma 2.4</a> for the vector form of the universal inequality.</p>
 <p><a href="#rB">Theorem B</a> is restated as Theorem 5.1. Its two examples use the same stages with different connecting maps.</p>
-<p><b>Next step</b></p><p><a href="#rB">Theorem B · Theorem 5.1</a> · Apply the trace bound to translated constraints with different activation events. Count one constraint per exceptional path to obtain a regular cocycle. Then use sparse vertex marks for amenability.</p>
-<p class="fine">Lean source fingerprint<br><code>7b97e862e1b93998</code></p></div>
+<p><b>Next step</b></p><p><a href="#rB">Theorem B · Theorem 5.1</a> · Encode support, divergence and exceptional path sums as translated constraints. Integrate the orthogonal vector along the tree to bound expected degree, then use sparse vertex marks for amenability.</p>
+<p class="fine">Lean source fingerprint<br><code>ad2fd254dfc92841</code></p></div>
 </aside>
 <main>
 <div class="tools"><input type="search" id="query" placeholder="Search by number, topic or Lean name" aria-label="Search statements">
@@ -53844,7 +53844,7 @@ def Invariance : Prop :=
 <details class="entry" id="rB" data-state="partial">
 <summary><span class="head"><span class="ref">Theorem B · Theorem 5.1</span><span class="badge partial">Partial</span>
 <span class="page">pp. 1, 16–17</span></span><span class="title">Two groups with the same free group factor</span>
-<span class="claim">Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rBprime">Theorem B′ · core of Theorem 5.1</a></div><h3>Proved in Lean</h3><p>TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages.</p><div class="next"><h3>Remaining work</h3>Apply the trace bound to translated constraints with different activation events. Count one constraint per exceptional path to obtain a regular cocycle. Then use sparse vertex marks for amenability.</div><details class="code"><summary>Manuscript · Microstates.tex, lines 112–124</summary><pre class="tex">\begin{mainresult}[Theorem~\ref{thm:examples}]
+<span class="claim">Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.</span></summary><div class="more"><div class="links">Uses <a class="dep" href="#rBprime">Theorem B′ · core of Theorem 5.1</a></div><h3>Proved in Lean</h3><p>TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates.</p><div class="next"><h3>Remaining work</h3>Encode support, divergence and exceptional path sums as translated constraints. Integrate the orthogonal vector along the tree to bound expected degree, then use sparse vertex marks for amenability.</div><details class="code"><summary>Manuscript · Microstates.tex, lines 112–124</summary><pre class="tex">\begin{mainresult}[Theorem~\ref{thm:examples}]
 \label{thm:counter} There exist countable ICC groups $\Lambda$
 and $\Gamma$ with the following properties.
 \begin{itemize}
@@ -53886,7 +53886,23 @@ into finite groups and hence sofic.
 As a quotient of $G_{0}$, $\Lambda$ is finitely generated. By Theorem~\ref{thm:invariance}
 it is not finitely presented. The group $\Gamma$ is the strictly
 increasing union of the images of the $G_{n}$.
-\end{proof}</pre></details><details class="code"><summary>Lean definitions used here</summary><pre>-- ColumnTrace.Covariant  · line 16
+\end{proof}</pre></details><details class="code"><summary>Lean definitions used here</summary><pre>-- ActiveColumns.active  · line 20
+def active (i : ι) (x : G) := a.act x ⁻¹&#x27; S i
+
+-- ActiveColumns.column  · line 21
+def column (i : ι) (ω : Ω) :=
+  (T i).comp (mask {x | ω ∈ active a S i x})
+
+-- ActiveColumns.synthesis  · line 23
+def synthesis (s : Finset ι) (ω : Ω) :
+    PiLp 2 (fun _ : ↥s =&gt; GroupHilbert G) →L[ℂ] HF :=
+  ∑ i : s, (column a T S i ω).comp (PiLp.proj 2 _ i)
+
+-- ColumnSpan.space  · line 20
+def space (ω : Ω) (s : Finset ι) :=
+  (synthesis a T S s ω).range.topologicalClosure
+
+-- ColumnTrace.Covariant  · line 16
 def Covariant : Prop :=
   ∀ g ω x, D (a.act g ω) (diagMap I (rightRegularOperator g) x) =
     diagMap F (rightRegularOperator g) (D ω x)
@@ -53916,6 +53932,18 @@ def coeff (x y : A) (g : G) : ℝ := (⟪L (x * (u g).val),L (y * (u g).val)⟫_
 -- MeanPair.pair  · line 15
 def pair (x y : A) := m.avg (coeff u L x y)
 
+-- RandomDimension.K  · line 21
+def K (ω : Ω) := (⨆ s, space a T S ω s).topologicalClosure
+
+-- RandomSpan.generators  · line 23
+def generators (ω : Ω) : Set HF :=
+  {u | ∃ i x, a.act x ω ∈ S i ∧ u = diagMap F (rightRegularOperator x⁻¹) (v i)}
+
+-- TranslateColumn.Represents  · line 17
+def Represents (v : HF) (T : GroupHilbert G →L[ℂ] HF) :=
+  T (groupDelta 1) = v ∧ ∀ g x, T (rightRegularOperator g x) =
+      diagMap F (rightRegularOperator g) (T x)
+
 -- TreeAverage.avg  · line 11
 def avg (n : ℕ) : (V → ℝ) →ₗ[ℝ] (V → ℝ) :=
   (n : ℝ)⁻¹ • ∑ i ∈ Finset.range n, P^i
@@ -53940,7 +53968,7 @@ def Criterion : Prop :=
 
 -- Treeability.TheoremB  · line 21
 def TheoremB : Prop :=
-  ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ</pre></details><h3 style="margin-top:18px">Lean declarations · 45</h3><details class="code"><summary><code>Treeability.nonamenable</code></summary>
+  ∃ (Λ Γ : Type) (_ : Group Λ) (_ : Group Γ), Pair Λ Γ ∧ ¬ Treeable Λ ∧ ¬ Treeable Γ</pre></details><h3 style="margin-top:18px">Lean declarations · 59</h3><details class="code"><summary><code>Treeability.nonamenable</code></summary>
 <div class="source">Microstates/Treeability.lean · line 11 · Axioms · Classical.choice, Quot.sound, propext</div>
 <h3>Elaborated statement</h3><pre class="tex">Microstates.Treeability.nonamenable (G : Type) [Group G] (h : Microstates.Examples.Common G) :
   ¬Microstates.Treeability.Amenable G</pre>
@@ -54640,7 +54668,278 @@ def TheoremB : Prop :=
     have ht := ((shift a f hf).mono_left (show (u : Filter ℕ) ≤ atTop from
       Ultrafilter.of_le _)).add (h f hf)
     simp only [sub_add_cancel, zero_add] at ht
-    exact ht.limUnder_eq</pre></details></div></details>
+    exact ht.limUnder_eq</pre></details><details class="code"><summary><code>ActiveColumns.single</code></summary>
+<div class="source">Microstates/ActiveColumns.lean · line 27 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ActiveColumns.single.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]
+  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  (s : Finset ι) (ω : Ω) (i : ↥s) (x : G) :
+  (Microstates.ActiveColumns.synthesis a T S s ω) (PiLp.single 2 i (Complementation.groupDelta x)) =
+    if ω ∈ Microstates.ActiveColumns.active a S (↑i) x then (T ↑i) (Complementation.groupDelta x) else 0</pre>
+<h3>Proof source</h3><pre>theorem single (s : Finset ι) (ω : Ω) (i : s) (x : G) :
+    synthesis a T S s ω (PiLp.single 2 i (groupDelta x)) =
+      if ω ∈ active a S i x then T i (groupDelta x) else 0 := by
+  rw [synthesis, ContinuousLinearMap.sum_apply, Fintype.sum_eq_single i]
+  · by_cases h : ω ∈ active a S i x &lt;;&gt; simp [column,mask_delta,h]
+  · intro j hj
+    simp [hj]</pre></details><details class="code"><summary><code>ActiveColumns.covariant</code></summary>
+<div class="source">Microstates/ActiveColumns.lean · line 35 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ActiveColumns.covariant.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G]
+  [Fintype F] [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  (ht :
+    ∀ (i : ι) (g : G) (x : ↥(Complementation.GroupHilbert G)),
+      (T i) ((Complementation.rightRegularOperator g) x) =
+        (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator g)) ((T i) x))
+  (s : Finset ι) : Microstates.ColumnTrace.Covariant a (Microstates.ActiveColumns.synthesis a T S s)</pre>
+<h3>Proof source</h3><pre>theorem covariant
+    (ht : ∀ i g x, T i (rightRegularOperator g x) = diagMap F (rightRegularOperator g) (T i x))
+    (s : Finset ι) : Covariant a (synthesis a T S s) := by
+  intro g ω x
+  have he (i : s) :
+      column a T S i (a.act g ω) (rightRegularOperator g (x i)) =
+      diagMap F (rightRegularOperator g) (column a T S i ω (x i)) := by
+    rw [column,column,comp_apply,comp_apply,← ht]
+    congr 1
+    apply lp.ext
+    funext k
+    change _ = rightRegular g _ k
+    rw [rightRegular_apply, mask_apply, mask_apply]
+    by_cases h : a.act (k*g) ω ∈ S i &lt;;&gt;
+      simp [active, ← a.act_mul, h, rightRegularOperator, rightRegular_apply]
+  rw [synthesis,synthesis,ContinuousLinearMap.sum_apply,ContinuousLinearMap.sum_apply,map_sum]
+  exact Finset.sum_congr rfl fun i _ =&gt; he i</pre></details><details class="code"><summary><code>ActiveColumns.orbits</code></summary>
+<div class="source">Microstates/ActiveColumns.lean · line 56 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ActiveColumns.orbits.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]
+  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  [Countable G] (hs : ∀ (i : ι), MeasurableSet (S i)) (s : Finset ι) :
+  Microstates.FieldLimit.Orbits (Microstates.ActiveColumns.synthesis a T S s)</pre>
+<h3>Proof source</h3><pre>theorem orbits (s : Finset ι) : Orbits (synthesis a T S s) := by
+  intro x
+  simp only [synthesis, ContinuousLinearMap.sum_apply, comp_apply]
+  exact Finset.stronglyMeasurable_fun_sum _ fun i _ =&gt;
+    (T i).continuous.comp_stronglyMeasurable (CutNorm.stronglyMeasurable_mask
+      (S := active a S i) (fun k =&gt; (a.preserves k).measurable (hs i)) (x i))</pre></details><details class="code"><summary><code>ActiveColumns.adjoints</code></summary>
+<div class="source">Microstates/ActiveColumns.lean · line 63 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ActiveColumns.adjoints.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G]
+  [Fintype F] [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  [Countable G] (hs : ∀ (i : ι), MeasurableSet (S i)) (s : Finset ι) :
+  Microstates.FieldLimit.Orbits fun ω =&gt; ContinuousLinearMap.adjoint (Microstates.ActiveColumns.synthesis a T S s ω)</pre>
+<h3>Proof source</h3><pre>theorem adjoints (s : Finset ι) : Orbits (fun ω =&gt; adjoint (synthesis a T S s ω)) := by
+  have he (A : Set G) : adjoint (mask A) = mask A := by
+    apply ContinuousLinearMap.ext
+    intro x
+    apply ext_inner_right ℂ
+    intro y
+    rw [adjoint_inner_left, mask_inner]
+  intro x
+  simp only [synthesis, column, map_sum, adjoint_comp, he, ContinuousLinearMap.sum_apply, comp_apply]
+  exact Finset.stronglyMeasurable_fun_sum _ fun i _ =&gt;
+    (adjoint (PiLp.proj 2 (𝕜 := ℂ) (fun _ : ↥s =&gt; GroupHilbert G) i)).continuous.comp_stronglyMeasurable
+      (CutNorm.stronglyMeasurable_mask (S := active a S i)
+        (fun k =&gt; (a.preserves k).measurable (hs i)) (adjoint (T i) x))</pre></details><details class="code"><summary><code>ColumnSpan.mem</code></summary>
+<div class="source">Microstates/ColumnSpan.lean · line 23 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ColumnSpan.mem.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]
+  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  (ω : Ω) (s : Finset ι) (i : ι) (hi : i ∈ s) (x : G) (hx : ω ∈ Microstates.ActiveColumns.active a S i x) :
+  (T i) (Complementation.groupDelta x) ∈ Microstates.ColumnSpan.space a T S ω s</pre>
+<h3>Proof source</h3><pre>theorem mem (ω : Ω) (s : Finset ι) (i : ι) (hi : i ∈ s) (x : G)
+    (hx : ω ∈ active a S i x) : T i (groupDelta x) ∈ space a T S ω s := by
+  apply Submodule.le_topologicalClosure
+  exact ⟨PiLp.single 2 (⟨i,hi⟩ : s) (groupDelta x), (single a T S s ω ⟨i,hi⟩ x).trans (if_pos hx)⟩</pre></details><details class="code"><summary><code>ColumnSpan.minimal</code></summary>
+<div class="source">Microstates/ColumnSpan.lean · line 28 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ColumnSpan.minimal.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]
+  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  (ω : Ω) (s : Finset ι) (K : Submodule ℂ (PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G))) (hk : IsClosed ↑K)
+  (h : ∀ i ∈ s, ∀ (x : G), ω ∈ Microstates.ActiveColumns.active a S i x → (T i) (Complementation.groupDelta x) ∈ K) :
+  Microstates.ColumnSpan.space a T S ω s ≤ K</pre>
+<h3>Proof source</h3><pre>theorem minimal (ω : Ω) (s : Finset ι) (K : Submodule ℂ HF) (hk : IsClosed (K : Set HF))
+    (h : ∀ i ∈ s, ∀ x, ω ∈ active a S i x → T i (groupDelta x) ∈ K) :
+    space a T S ω s ≤ K := by
+  refine Submodule.topologicalClosure_minimal _ ?_ hk
+  rintro _ ⟨y,rfl⟩
+  let D := synthesis a T S s ω
+  have inc : Submodule.span ℂ (basisSet (↥s) G) ≤ K.comap D.toLinearMap := by
+    apply Submodule.span_le.mpr
+    rintro _ ⟨i,g,rfl⟩
+    change synthesis a T S s ω (PiLp.single 2 i (groupDelta g)) ∈ K
+    rw [ActiveColumns.single]
+    split
+    · exact h i i.property g (by assumption)
+    · exact K.zero_mem
+  exact (dense_basis (↥s) G).induction (P := fun z =&gt; D z ∈ K)
+    (fun _ hz =&gt; inc hz) (hk.preimage D.continuous) y</pre></details><details class="code"><summary><code>ColumnSpan.mono</code></summary>
+<div class="source">Microstates/ColumnSpan.lean · line 45 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.ColumnSpan.mono.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]
+  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  (ω : Ω) : Monotone (Microstates.ColumnSpan.space a T S ω)</pre>
+<h3>Proof source</h3><pre>theorem mono (ω : Ω) : Monotone (space a T S ω) := by
+  intro s t h
+  exact minimal a T S ω s _ (Submodule.isClosed_topologicalClosure _)
+    (fun i hi =&gt; mem a T S ω t i (h hi))</pre></details><details class="code"><summary><code>RandomDimension.expected</code></summary>
+<div class="source">Microstates/RandomDimension.lean · line 36 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RandomDimension.expected.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G]
+  [Fintype F] [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  [Countable G] [Countable ι]
+  (ht :
+    ∀ (i : ι) (g : G) (x : ↥(Complementation.GroupHilbert G)),
+      (T i) ((Complementation.rightRegularOperator g) x) =
+        (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator g)) ((T i) x))
+  (hs : ∀ (i : ι), MeasurableSet (S i)) :
+  ∫⁻ (ω : Ω), ENNReal.ofReal (Microstates.MatrixTrace.tr (Microstates.RandomDimension.K a T S ω).starProjection) ∂a.μ ≤
+    ∑&#x27; (i : ι), a.μ (S i)</pre>
+<h3>Proof source</h3><pre>theorem expected :
+    (∫⁻ ω, ENNReal.ofReal (tr (K a T S ω).starProjection) ∂a.μ) ≤ ∑&#x27; i, a.μ (S i) := by
+  refine ColumnLimit.budget a.μ (space a T S) (mono a T S)
+    (fun s =&gt; CutLoss.measurable_tr ((orbits a T S hs s).closedRange (adjoints a T S hs s)))
+    (fun i =&gt; a.μ (S i)) ?_
+  intro s
+  have b := ColumnBudget.budget a (synthesis a T S s) (covariant a T S ht s)
+    (orbits a T S hs s) (adjoints a T S hs s) (fun i =&gt; S i) (fun i =&gt; hs i)
+    (by
+      intro ω i hi
+      have hz : ω ∉ active a S i 1 := by
+        simpa only [active, Set.mem_preimage, a.act_one] using hi
+      have e := (ActiveColumns.single a T S s ω i 1).trans (if_neg hz)
+      convert! e using 1
+      exact congrArg (synthesis a T S s ω) (by
+        apply PiLp.ext
+        intro j
+        by_cases hj : j = i &lt;;&gt; simp [hj]))
+  exact b.trans_eq (Finset.sum_attach s (fun i =&gt; a.μ (S i)))</pre></details><details class="code"><summary><code>RandomDimension.witness</code></summary>
+<div class="source">Microstates/RandomDimension.lean · line 56 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RandomDimension.witness.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G]
+  [Fintype F] [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  [Countable G] [Countable ι]
+  (ht :
+    ∀ (i : ι) (g : G) (x : ↥(Complementation.GroupHilbert G)),
+      (T i) ((Complementation.rightRegularOperator g) x) =
+        (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator g)) ((T i) x))
+  (hs : ∀ (i : ι), MeasurableSet (S i)) [MeasureTheory.IsProbabilityMeasure a.μ]
+  (h : ∑&#x27; (i : ι), a.μ (S i) &lt; ↑(Fintype.card F)) :
+  ∃ ω w, w ≠ 0 ∧ ∀ (i : ι) (x : G), a.act x ω ∈ S i → inner ℂ ((T i) (Complementation.groupDelta x)) w = 0</pre>
+<h3>Proof source</h3><pre>theorem witness [IsProbabilityMeasure a.μ] (h : (∑&#x27; i, a.μ (S i)) &lt; Fintype.card F) :
+    ∃ ω, ∃ w : HF, w ≠ 0 ∧ ∀ i x, a.act x ω ∈ S i → inner ℂ (T i (groupDelta x)) w = 0 := by
+  have hn : ∃ ω, K a T S ω ≠ ⊤ := by
+    by_contra! hall
+    have b := (expected a T S ht hs).trans_lt h
+    have he (ω : Ω) : (K a T S ω).starProjection = 1 := by
+      ext1 x
+      exact Submodule.starProjection_eq_self_iff.mpr (by rw [hall]; trivial)
+    simp [he] at b
+  obtain ⟨ω,hω⟩ := hn
+  have hk : (K a T S ω)ᗮ ≠ ⊥ := mt Submodule.orthogonal_eq_bot_iff.mp hω
+  obtain ⟨w,hw,hw0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot hk
+  refine ⟨ω,w,hw0,fun i x hx =&gt; hw _ ?_⟩
+  apply Submodule.le_topologicalClosure
+  exact (le_iSup (space a T S ω) {i}) (ColumnSpan.mem a T S ω {i} i (by simp) x hx)</pre></details><details class="code"><summary><code>TranslateColumn.realize</code></summary>
+<div class="source">Microstates/TranslateColumn.lean · line 21 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TranslateColumn.realize.{u_1, u_3} {G : Type u_1} {F : Type u_3} [Group G] [Fintype F]
+  {v : PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)}
+  (hv : v ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)) : ∃ T, Microstates.TranslateColumn.Represents v T</pre>
+<h3>Proof source</h3><pre>theorem realize {v : HF} (hv : v ∈ Submodule.span ℂ (basisSet F G)) :
+    ∃ T, Represents v T := by
+  induction hv using Submodule.span_induction with
+  | mem u hu =&gt;
+    obtain ⟨i,g,rfl⟩ := hu
+    refine ⟨(adjoint (PiLp.proj 2 (𝕜 := ℂ) (fun _ : F =&gt; GroupHilbert G) i)).comp
+      (leftRegularOperator g), ?_, ?_⟩
+    · rw [comp_apply,Blocks.adjoint_proj_apply]
+      change (PiLp.single 2 i (leftRegular g (groupDelta (1 : G))) : HF) = _
+      rw [leftRegular_delta,mul_one]
+    · intro h x
+      rw [comp_apply,comp_apply,Blocks.adjoint_proj_apply,Blocks.adjoint_proj_apply]
+      change _ = Reducing.diag (rightRegularOperator h) _
+      rw [Reducing.diag_single]
+      exact congrArg (fun z =&gt; (PiLp.single 2 i z : HF)) (regular_commute g h x)
+  | zero =&gt; exact ⟨0,rfl,fun _ _ =&gt; (map_zero _).symm⟩
+  | add x y _ _ hx hy =&gt;
+    obtain ⟨T,ht,ct⟩ := hx
+    obtain ⟨U,hu,cu⟩ := hy
+    exact ⟨T+U,by rw [add_apply,ht,hu],fun g z =&gt; by rw [add_apply,add_apply,map_add,ct,cu]⟩
+  | smul c x _ hx =&gt;
+    obtain ⟨T,ht,ct⟩ := hx
+    exact ⟨c • T,by rw [smul_apply,ht],fun g z =&gt; by rw [smul_apply,smul_apply,map_smul,ct]⟩</pre></details><details class="code"><summary><code>TranslateColumn.at_delta</code></summary>
+<div class="source">Microstates/TranslateColumn.lean · line 45 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.TranslateColumn.at_delta.{u_1, u_3} {G : Type u_1} {F : Type u_3} [Group G] [Fintype F]
+  {v : PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)}
+  {T : ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)}
+  (h : Microstates.TranslateColumn.Represents v T) (x : G) :
+  T (Complementation.groupDelta x) = (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator x⁻¹)) v</pre>
+<h3>Proof source</h3><pre>theorem at_delta {v : HF} {T : GroupHilbert G →L[ℂ] HF} (h : Represents v T) (x : G) :
+    T (groupDelta x) = diagMap F (rightRegularOperator x⁻¹) v := by
+  have e := h.2 x⁻¹ (groupDelta 1)
+  rw [h.1] at e
+  change T (rightRegular x⁻¹ (groupDelta (1 : G))) = _ at e
+  rwa [rightRegular_delta,one_mul,inv_inv] at e</pre></details><details class="code"><summary><code>RandomSpan.span_eq</code></summary>
+<div class="source">Microstates/RandomSpan.lean · line 26 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RandomSpan.span_eq.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]
+  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (v : ι → PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)
+  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G))
+  (ht : ∀ (i : ι), Microstates.TranslateColumn.Represents (v i) (T i)) (ω : Ω) :
+  Microstates.RandomDimension.K a T S ω =
+    (Submodule.span ℂ (Microstates.RandomSpan.generators a v S ω)).topologicalClosure</pre>
+<h3>Proof source</h3><pre>theorem span_eq (T : ι → GroupHilbert G →L[ℂ] HF) (ht : ∀ i, Represents (v i) (T i)) (ω : Ω) :
+    RandomDimension.K a T S ω = (Submodule.span ℂ (generators a v S ω)).topologicalClosure := by
+  apply le_antisymm
+  · apply Submodule.topologicalClosure_minimal _ _ (Submodule.isClosed_topologicalClosure _)
+    apply iSup_le
+    intro s
+    apply ColumnSpan.minimal _ _ _ _ _ _ (Submodule.isClosed_topologicalClosure _)
+    intro i _ x hx
+    exact Submodule.le_topologicalClosure _ (Submodule.subset_span ⟨i,x,hx,at_delta (ht i) x⟩)
+  · apply Submodule.topologicalClosure_mono
+    apply Submodule.span_le.mpr
+    rintro _ ⟨i,x,hx,rfl⟩
+    rw [← at_delta (ht i)]
+    exact (le_iSup (ColumnSpan.space a T S ω) {i}) (ColumnSpan.mem a T S ω {i} i (by simp) x hx)</pre></details><details class="code"><summary><code>RandomSpan.expected</code></summary>
+<div class="source">Microstates/RandomSpan.lean · line 46 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RandomSpan.expected.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]
+  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (v : ι → PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω) [Countable G] [Countable ι]
+  (hv : ∀ (i : ι), v i ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G))
+  (hs : ∀ (i : ι), MeasurableSet (S i)) :
+  ∫⁻ (ω : Ω),
+      ENNReal.ofReal
+        (Microstates.MatrixTrace.tr
+          (Submodule.span ℂ (Microstates.RandomSpan.generators a v S ω)).topologicalClosure.starProjection) ∂a.μ ≤
+    ∑&#x27; (i : ι), a.μ (S i)</pre>
+<h3>Proof source</h3><pre>theorem expected :
+    (∫⁻ ω, ENNReal.ofReal (tr (Submodule.span ℂ (generators a v S ω)).topologicalClosure.starProjection)
+      ∂a.μ) ≤ ∑&#x27; i, a.μ (S i) := by
+  choose T ht using fun i =&gt; realize (hv i)
+  refine (le_of_eq ?_).trans (RandomDimension.expected a T S (fun i =&gt; (ht i).2) hs)
+  apply lintegral_congr
+  intro ω
+  have h := span_eq a v S T ht ω
+  congr 2
+  exact le_antisymm (Submodule.starProjection_le_starProjection_iff.mpr h.ge)
+    (Submodule.starProjection_le_starProjection_iff.mpr h.le)</pre></details><details class="code"><summary><code>RandomSpan.witness</code></summary>
+<div class="source">Microstates/RandomSpan.lean · line 58 · Axioms · Classical.choice, Quot.sound, propext</div>
+<h3>Elaborated statement</h3><pre class="tex">Microstates.RandomSpan.witness.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]
+  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)
+  (v : ι → PiLp 2 fun x =&gt; ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω) [Countable G] [Countable ι]
+  (hv : ∀ (i : ι), v i ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)) (hs : ∀ (i : ι), MeasurableSet (S i))
+  [MeasureTheory.IsProbabilityMeasure a.μ] (h : ∑&#x27; (i : ι), a.μ (S i) &lt; ↑(Fintype.card F)) :
+  ∃ ω w,
+    w ≠ 0 ∧
+      ∀ (i : ι) (x : G),
+        a.act x ω ∈ S i →
+          inner ℂ ((Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator x⁻¹)) (v i)) w = 0</pre>
+<h3>Proof source</h3><pre>theorem witness [IsProbabilityMeasure a.μ] (h : (∑&#x27; i, a.μ (S i)) &lt; Fintype.card F) :
+    ∃ ω, ∃ w : HF, w ≠ 0 ∧ ∀ i x, a.act x ω ∈ S i →
+      inner ℂ (diagMap F (rightRegularOperator x⁻¹) (v i)) w = 0 := by
+  choose T ht using fun i =&gt; realize (hv i)
+  simp_rw [← fun i =&gt; at_delta (ht i)]
+  exact RandomDimension.witness a T S (fun i =&gt; (ht i).2) hs h</pre></details></div></details>
 <details class="entry" id="r5.2" data-state="checked">
 <summary><span class="head"><span class="ref">Lemma 5.2</span><span class="badge checked">Checked</span>
 <span class="page">pp. 16–18, 20–21</span></span><span class="title">Connecting maps</span>

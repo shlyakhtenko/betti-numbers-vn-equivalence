@@ -10,6 +10,7 @@ import Microstates.ActionCandidate
 import Microstates.ActionLaw
 import Microstates.ActionMultiplication
 import Microstates.ActionQuotient
+import Microstates.ActiveColumns
 import Microstates.AdaptedLimit
 import Microstates.Admissible
 import Microstates.Aggregate
@@ -177,6 +178,7 @@ import Microstates.ColumnLimit
 import Microstates.ColumnMap
 import Microstates.ColumnModels
 import Microstates.ColumnRepair
+import Microstates.ColumnSpan
 import Microstates.ColumnTrace
 import Microstates.Columns
 import Microstates.CombinedLaw
@@ -797,6 +799,8 @@ import Microstates.Quadratic
 import Microstates.QuadraticVariation
 import Microstates.QuotientDistance
 import Microstates.QuotientLift
+import Microstates.RandomDimension
+import Microstates.RandomSpan
 import Microstates.RangeCut
 import Microstates.RangeTrace
 import Microstates.Rank
@@ -1083,6 +1087,7 @@ import Microstates.TracialDiagram
 import Microstates.TracialLimit
 import Microstates.Transfer
 import Microstates.TransferRelators
+import Microstates.TranslateColumn
 import Microstates.Transvection
 import Microstates.TreeAverage
 import Microstates.TreeSlope

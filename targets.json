@@ -1652,7 +1652,7 @@
       "ref": "Theorem B · Theorem 5.1",
       "title": "Two groups with the same free group factor",
       "claim": "Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.",
-      "todo": "Apply the trace bound to translated constraints with different activation events. Count one constraint per exceptional path to obtain a regular cocycle. Then use sparse vertex marks for amenability.",
+      "todo": "Encode support, divergence and exceptional path sums as translated constraints. Integrate the orthogonal vector along the tree to bound expected degree, then use sparse vertex marks for amenability.",
       "deps": [
         "Bprime"
       ],
@@ -1671,9 +1671,14 @@
         "ColumnTrace",
         "ColumnBudget",
         "ColumnLimit",
-        "MeanLimit"
+        "MeanLimit",
+        "ActiveColumns",
+        "ColumnSpan",
+        "RandomDimension",
+        "TranslateColumn",
+        "RandomSpan"
       ],
-      "proved": "TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages.",
+      "proved": "TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages. RandomSpan.expected proves the dimension bound for countably many finitely supported vectors translated over arbitrary measurable activation events. RandomSpan.witness gives a nonzero orthogonal vector whenever the total activation probability is below the number of coordinates.",
       "endpoints": [],
       "formula": "",
       "pages": "1, 16–17",

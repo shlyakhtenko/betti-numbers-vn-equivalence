@@ -1,7 +1,7 @@
 {
   "toolchain": "leanprover/lean4:v4.30.0",
   "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
-  "sha256": "7b97e862e1b93998c1754c6dbfb68426ee248cb42382662a79db94a2105a6ee3",
+  "sha256": "ad2fd254dfc928417929f851d981a9b03f7b797c1071b469c5a5706255034122",
   "reuse": "e631363ef3f3aa9360db4d58a9c0daba19233dc4",
   "theorems": {
     "Microstates.AbelianApproximation.model": {
@@ -317,6 +317,50 @@
       "line": 11,
       "root": "Microstates",
       "signature": "Microstates.ActionQuotient.law {G A : Type} [Group G] [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A]\n  (τ : CStarAbsorption.FaithfulTracialState A) {W B : StarSubalgebra ℂ A} (α : G → ↥W ≃⋆ₐ[ℂ] ↥W) (V : G → ↥W)\n  (tr : ∀ (g : G) (x : ↥W), τ.positiveMap ↑((α g) x) = τ.positiveMap ↑x) (hin : B ≤ W)\n  (stable : ∀ (g : G) (x : ↥W), ↑((α g) x) ∈ B ↔ ↑x ∈ B) (hu : ∀ (g : G), V g ∈ unitary ↥W)\n  (hv : ∀ (g h : G), V (g * h) = V g * (α g) (V h)) :\n  Microstates.QuotientDistance.Law τ.positiveMap.toLinearMap B fun g => ↑(V g)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ActiveColumns.single": {
+      "file": "Microstates/ActiveColumns.lean",
+      "line": 27,
+      "root": "Microstates",
+      "signature": "Microstates.ActiveColumns.single.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]\n  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  (s : Finset ι) (ω : Ω) (i : ↥s) (x : G) :\n  (Microstates.ActiveColumns.synthesis a T S s ω) (PiLp.single 2 i (Complementation.groupDelta x)) =\n    if ω ∈ Microstates.ActiveColumns.active a S (↑i) x then (T ↑i) (Complementation.groupDelta x) else 0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ActiveColumns.covariant": {
+      "file": "Microstates/ActiveColumns.lean",
+      "line": 35,
+      "root": "Microstates",
+      "signature": "Microstates.ActiveColumns.covariant.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G]\n  [Fintype F] [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  (ht :\n    ∀ (i : ι) (g : G) (x : ↥(Complementation.GroupHilbert G)),\n      (T i) ((Complementation.rightRegularOperator g) x) =\n        (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator g)) ((T i) x))\n  (s : Finset ι) : Microstates.ColumnTrace.Covariant a (Microstates.ActiveColumns.synthesis a T S s)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ActiveColumns.orbits": {
+      "file": "Microstates/ActiveColumns.lean",
+      "line": 56,
+      "root": "Microstates",
+      "signature": "Microstates.ActiveColumns.orbits.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]\n  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  [Countable G] (hs : ∀ (i : ι), MeasurableSet (S i)) (s : Finset ι) :\n  Microstates.FieldLimit.Orbits (Microstates.ActiveColumns.synthesis a T S s)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ActiveColumns.adjoints": {
+      "file": "Microstates/ActiveColumns.lean",
+      "line": 63,
+      "root": "Microstates",
+      "signature": "Microstates.ActiveColumns.adjoints.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G]\n  [Fintype F] [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  [Countable G] (hs : ∀ (i : ι), MeasurableSet (S i)) (s : Finset ι) :\n  Microstates.FieldLimit.Orbits fun ω => ContinuousLinearMap.adjoint (Microstates.ActiveColumns.synthesis a T S s ω)",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -7419,6 +7463,39 @@
       "line": 29,
       "root": "Microstates",
       "signature": "Microstates.ColumnRepair.repair {M : ℕ} [NeZero M] {p : Microstates.MatrixTuple.Mat M} (hp : IsStarProjection p)\n  (z : Microstates.MatrixTuple.Mat M) (hz : z * p = z) :\n  ∃ u, Microstates.MatrixSize.size (z - ↑u * p) ≤ Microstates.MatrixSize.size (star z * z - p)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ColumnSpan.mem": {
+      "file": "Microstates/ColumnSpan.lean",
+      "line": 23,
+      "root": "Microstates",
+      "signature": "Microstates.ColumnSpan.mem.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]\n  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  (ω : Ω) (s : Finset ι) (i : ι) (hi : i ∈ s) (x : G) (hx : ω ∈ Microstates.ActiveColumns.active a S i x) :\n  (T i) (Complementation.groupDelta x) ∈ Microstates.ColumnSpan.space a T S ω s",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ColumnSpan.minimal": {
+      "file": "Microstates/ColumnSpan.lean",
+      "line": 28,
+      "root": "Microstates",
+      "signature": "Microstates.ColumnSpan.minimal.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]\n  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  (ω : Ω) (s : Finset ι) (K : Submodule ℂ (PiLp 2 fun x => ↥(Complementation.GroupHilbert G))) (hk : IsClosed ↑K)\n  (h : ∀ i ∈ s, ∀ (x : G), ω ∈ Microstates.ActiveColumns.active a S i x → (T i) (Complementation.groupDelta x) ∈ K) :\n  Microstates.ColumnSpan.space a T S ω s ≤ K",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.ColumnSpan.mono": {
+      "file": "Microstates/ColumnSpan.lean",
+      "line": 45,
+      "root": "Microstates",
+      "signature": "Microstates.ColumnSpan.mono.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]\n  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  (ω : Ω) : Monotone (Microstates.ColumnSpan.space a T S ω)",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -33183,6 +33260,61 @@
         "propext"
       ]
     },
+    "Microstates.RandomDimension.expected": {
+      "file": "Microstates/RandomDimension.lean",
+      "line": 36,
+      "root": "Microstates",
+      "signature": "Microstates.RandomDimension.expected.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G]\n  [Fintype F] [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  [Countable G] [Countable ι]\n  (ht :\n    ∀ (i : ι) (g : G) (x : ↥(Complementation.GroupHilbert G)),\n      (T i) ((Complementation.rightRegularOperator g) x) =\n        (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator g)) ((T i) x))\n  (hs : ∀ (i : ι), MeasurableSet (S i)) :\n  ∫⁻ (ω : Ω), ENNReal.ofReal (Microstates.MatrixTrace.tr (Microstates.RandomDimension.K a T S ω).starProjection) ∂a.μ ≤\n    ∑' (i : ι), a.μ (S i)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RandomDimension.witness": {
+      "file": "Microstates/RandomDimension.lean",
+      "line": 56,
+      "root": "Microstates",
+      "signature": "Microstates.RandomDimension.witness.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G]\n  [Fintype F] [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  [Countable G] [Countable ι]\n  (ht :\n    ∀ (i : ι) (g : G) (x : ↥(Complementation.GroupHilbert G)),\n      (T i) ((Complementation.rightRegularOperator g) x) =\n        (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator g)) ((T i) x))\n  (hs : ∀ (i : ι), MeasurableSet (S i)) [MeasureTheory.IsProbabilityMeasure a.μ]\n  (h : ∑' (i : ι), a.μ (S i) < ↑(Fintype.card F)) :\n  ∃ ω w, w ≠ 0 ∧ ∀ (i : ι) (x : G), a.act x ω ∈ S i → inner ℂ ((T i) (Complementation.groupDelta x)) w = 0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RandomSpan.span_eq": {
+      "file": "Microstates/RandomSpan.lean",
+      "line": 26,
+      "root": "Microstates",
+      "signature": "Microstates.RandomSpan.span_eq.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]\n  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (v : ι → PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω)\n  (T : ι → ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G))\n  (ht : ∀ (i : ι), Microstates.TranslateColumn.Represents (v i) (T i)) (ω : Ω) :\n  Microstates.RandomDimension.K a T S ω =\n    (Submodule.span ℂ (Microstates.RandomSpan.generators a v S ω)).topologicalClosure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RandomSpan.expected": {
+      "file": "Microstates/RandomSpan.lean",
+      "line": 46,
+      "root": "Microstates",
+      "signature": "Microstates.RandomSpan.expected.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]\n  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (v : ι → PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω) [Countable G] [Countable ι]\n  (hv : ∀ (i : ι), v i ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G))\n  (hs : ∀ (i : ι), MeasurableSet (S i)) :\n  ∫⁻ (ω : Ω),\n      ENNReal.ofReal\n        (Microstates.MatrixTrace.tr\n          (Submodule.span ℂ (Microstates.RandomSpan.generators a v S ω)).topologicalClosure.starProjection) ∂a.μ ≤\n    ∑' (i : ι), a.μ (S i)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.RandomSpan.witness": {
+      "file": "Microstates/RandomSpan.lean",
+      "line": 58,
+      "root": "Microstates",
+      "signature": "Microstates.RandomSpan.witness.{u_1, u_3, u_4, u_5} {G : Type u_1} {F : Type u_3} {Ω : Type u_4} [Group G] [Fintype F]\n  [MeasurableSpace Ω] {ι : Type u_5} (a : Microstates.CutAction.Data G Ω)\n  (v : ι → PiLp 2 fun x => ↥(Complementation.GroupHilbert G)) (S : ι → Set Ω) [Countable G] [Countable ι]\n  (hv : ∀ (i : ι), v i ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)) (hs : ∀ (i : ι), MeasurableSet (S i))\n  [MeasureTheory.IsProbabilityMeasure a.μ] (h : ∑' (i : ι), a.μ (S i) < ↑(Fintype.card F)) :\n  ∃ ω w,\n    w ≠ 0 ∧\n      ∀ (i : ι) (x : G),\n        a.act x ω ∈ S i →\n          inner ℂ ((Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator x⁻¹)) (v i)) w = 0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
     "Microstates.RangeCut.R_isStar": {
       "file": "Microstates/RangeCut.lean",
       "line": 32,
@@ -45425,6 +45557,28 @@
       "line": 16,
       "root": "Microstates",
       "signature": "Microstates.TransferRelators.finite {G : Type} [Group G] {m : ℕ} [Group.IsFinitelyPresented G]\n  (q : FreeGroup (Fin m) →* G) (hq : Function.Surjective ⇑q) : ∃ s, q.ker = Subgroup.normalClosure ↑s",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TranslateColumn.realize": {
+      "file": "Microstates/TranslateColumn.lean",
+      "line": 21,
+      "root": "Microstates",
+      "signature": "Microstates.TranslateColumn.realize.{u_1, u_3} {G : Type u_1} {F : Type u_3} [Group G] [Fintype F]\n  {v : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)}\n  (hv : v ∈ Submodule.span ℂ (Microstates.MatrixLimit.basisSet F G)) : ∃ T, Microstates.TranslateColumn.Represents v T",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Microstates.TranslateColumn.at_delta": {
+      "file": "Microstates/TranslateColumn.lean",
+      "line": 45,
+      "root": "Microstates",
+      "signature": "Microstates.TranslateColumn.at_delta.{u_1, u_3} {G : Type u_1} {F : Type u_3} [Group G] [Fintype F]\n  {v : PiLp 2 fun x => ↥(Complementation.GroupHilbert G)}\n  {T : ↥(Complementation.GroupHilbert G) →L[ℂ] PiLp 2 fun x => ↥(Complementation.GroupHilbert G)}\n  (h : Microstates.TranslateColumn.Represents v T) (x : G) :\n  T (Complementation.groupDelta x) = (Microstates.RangeTrace.diagMap F (Complementation.rightRegularOperator x⁻¹)) v",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -88515,5 +88669,5 @@
       ]
     }
   },
-  "checked_at": "2026-12-28T17:14:58-08:00"
+  "checked_at": "2026-12-28T17:25:17-08:00"
 }
