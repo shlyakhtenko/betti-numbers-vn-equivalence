@@ -1,0 +1,11002 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass amsart
+\begin_preamble
+\geometry{marginparwidth=0.75in}
+\usepackage[expansion=false]{microtype}
+\setlength{\emergencystretch}{1em}
+\allowdisplaybreaks[1]
+\raggedbottom
+\end_preamble
+\use_default_options false
+\begin_modules
+theorems-ams
+eqs-within-sections
+figs-within-sections
+theorems-sec
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 104
+Counter mainresult
+    GuiName "Main theorem"
+    LaTeXName mainresult
+    RefFormat thm "Theorem \Alph{mainresult}"
+End
+Style Main_Theorem
+    CopyStyle Theorem
+    LatexName mainresult
+    LabelCounter mainresult
+    LabelString "Theorem \Alph{mainresult}."
+    Preamble
+        \newtheoremstyle{mainresultstyle}{}{}{\itshape}{}{\bfseries}{.}{.5em}
+          {\thmname{#1}\thmnumber{ #2}\thmnote{ {\normalfont[#3]}}}
+        \theoremstyle{mainresultstyle}
+        \newtheorem{mainresult}{Theorem}
+        \renewcommand{\themainresult}{\Alph{mainresult}}
+    EndPreamble
+End
+Style Subsection
+    LabelCounter theorem
+    DependsOn Theorem
+    Preamble
+        \let\c@subsection\c@thm
+    EndPreamble
+End
+\end_local_layout
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding T1
+\font_roman "lmodern" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf2
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref true
+\pdf_title "Vanishing of the first L2-Betti number and W*-equivalence"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle false
+\pdf_quoted_options "hidelinks"
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 0
+\use_package esint 0
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 1.1in
+\topmargin 1.06in
+\rightmargin 1.1in
+\bottommargin 1.02in
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side right
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 2
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Title
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+The first 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti number and 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence
+\end_layout
+
+\end_inset
+
+Vanishing of the first 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti number and 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence
+\end_layout
+
+\begin_layout Date
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+today
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Author
+Dima Shlyakhtenko
+\end_layout
+
+\begin_layout Address
+Department of Mathematics,
+ UCLA,
+ Los Angeles,
+ CA 90095
+\end_layout
+
+\begin_layout Email
+shlyakht@math.ucla.edu
+\end_layout
+
+\begin_layout Abstract
+We use free stochastic calculus to show that the free entropy dimension formula 
+\begin_inset Formula $\delta_{0}(\mathbb{C}G)=1+\beta_{1}^{(2)}(G)$
+\end_inset
+
+ holds for every infinite finitely presented group 
+\begin_inset Formula $G$
+\end_inset
+
+ for which 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ embeds into 
+\begin_inset Formula $R^{\omega}$
+\end_inset
+
+.
+ We deduce that for finitely presented sofic groups,
+ vanishing of the first 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti number is invariant under (stable) 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence.
+ In fact,
+ for an infinite group 
+\begin_inset Formula $G$
+\end_inset
+
+ in this class,
+ 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+\end_inset
+
+ if and only if 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ is strongly 
+\begin_inset Formula $1$
+\end_inset
+
+-bounded.
+ Finite generation alone does not suffice for this invariance.
+ We construct a non-treeable finitely generated sofic ICC group 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $\beta_{1}^{(2)}(\Lambda)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $L(\Lambda)\cong L(\mathbb{F}_{2})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Introduction
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $G,G'$
+\end_inset
+
+ be discrete groups.
+ Recall that 
+\begin_inset Formula $G$
+\end_inset
+
+ and 
+\begin_inset Formula $G'$
+\end_inset
+
+ are called 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalent if there is a trace-preserving isomorphism 
+\begin_inset Formula $L(G)\cong L(G')$
+\end_inset
+
+ (see 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Section~4"
+key "Pet"
+literal "false"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Section~4.1"
+key "PS"
+literal "false"
+
+\end_inset
+
+).
+ OpenAI's proof of the isomorphism of free group factors 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Iso"
+literal "false"
+
+\end_inset
+
+ ruled out the possibility (see e.g.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "CS"
+literal "false"
+
+\end_inset
+
+) that even the first 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti number can be an invariant of 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence.
+ Indeed,
+ the free groups 
+\begin_inset Formula $\mathbb{F}_{n}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $2\leq n\leq\infty$
+\end_inset
+
+,
+ are all 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalent,
+ and 
+\begin_inset Formula $\beta_{1}^{(2)}(\mathbb{F}_{n})=n-1$
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Example~1.6"
+key "Gab"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Nonetheless,
+ this left open the question,
+ raised in 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "p.~2"
+key "Semicirc"
+literal "false"
+
+\end_inset
+
+,
+ whether the first 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti numbers of 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalent groups must vanish simultaneously.
+ Our first result,
+ Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ gives an affirmative answer for finitely presented sofic groups.
+\end_layout
+
+\begin_layout Main Theorem
+\begin_inset CommandInset label
+LatexCommand label
+name "thm:invariance"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $G$
+\end_inset
+
+ and 
+\begin_inset Formula $G'$
+\end_inset
+
+ be (stably) 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalent finitely presented sofic groups.
+ Then 
+\begin_inset Formula 
+\[
+\beta_{1}^{(2)}(G)=0\quad\Longleftrightarrow\quad\beta_{1}^{(2)}(G')=0.
+\]
+
+\end_inset
+
+In fact,
+ for every infinite finitely presented sofic group 
+\begin_inset Formula $G$
+\end_inset
+
+,
+ 
+\begin_inset Formula 
+\[
+\beta_{1}^{(2)}(G)=0\quad\Longleftrightarrow\quad L(G)\text{ is strongly \ensuremath{1}-bounded}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Here 
+\begin_inset Formula $G$
+\end_inset
+
+ and 
+\begin_inset Formula $G'$
+\end_inset
+
+ are stably 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalent if the semifinite von Neumann algebras 
+\begin_inset Formula $L(G)\mathbin{\overline{\otimes}}B(\ell^{2}(\mathbb{N}))$
+\end_inset
+
+ and 
+\begin_inset Formula $L(G')\mathbin{\overline{\otimes}}B(\ell^{2}(\mathbb{N}))$
+\end_inset
+
+ are isomorphic.
+\end_layout
+
+\begin_layout Standard
+Our second result,
+ Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:counter"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ gives a negative answer if we do not require finite presentation,
+ even for finitely generated sofic ICC groups.
+\end_layout
+
+\begin_layout Main Theorem
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:examples"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "thm:counter"
+
+\end_inset
+
+ There exist countable ICC groups 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ with the following properties.
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+\begin_inset Formula $L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2})$
+\end_inset
+
+,
+ yet 
+\begin_inset Formula $\beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Both 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ are locally embeddable into finite groups and hence sofic.
+\end_layout
+
+\begin_layout Itemize
+Neither 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ nor 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is treeable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ is finitely generated but not finitely presented.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is a strictly increasing union of finitely generated virtually free groups.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+It follows that there can be no cohomology theory for tracial von Neumann algebras which,
+ when applied to 
+\begin_inset Formula $L(G)$
+\end_inset
+
+,
+ detects even the vanishing of 
+\begin_inset Formula $\beta_{1}^{(2)}(G)$
+\end_inset
+
+ for all finitely generated sofic groups 
+\begin_inset Formula $G$
+\end_inset
+
+.
+ Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ leaves this possibility open for finitely presented sofic groups.
+\end_layout
+
+\begin_layout Standard
+Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:counter"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ also answers a question raised in 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Sections~4.4--4.6"
+key "PS"
+literal "false"
+
+\end_inset
+
+.
+ Both 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ and 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ are 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-free,
+ yet neither is treeable.
+ Indeed,
+ a treeable group with vanishing first 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti number cannot be non-amenable 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Proposition~6.10"
+key "Gab"
+literal "false"
+
+\end_inset
+
+.
+ The group 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is thus non-treeable even though every finitely generated subgroup of 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is strongly treeable 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~B.3(10)"
+key "CGMTD"
+literal "false"
+
+\end_inset
+
+.
+ Indeed,
+ any such subgroup lies in a single stage of the increasing union and is therefore virtually free.
+ (See also 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~1.3"
+key "PP"
+literal "false"
+
+\end_inset
+
+.)
+\end_layout
+
+\begin_layout Standard
+A natural question left open by the present paper is whether,
+ for a large class of groups (e.g.,
+ sofic groups admitting a finite classifying space),
+ the vanishing of the 
+\begin_inset Formula $n$
+\end_inset
+
+-th 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti number is a 
+\begin_inset Formula $W^{*}$
+\end_inset
+
+-equivalence invariant for every 
+\begin_inset Formula $n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+We prove Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:counter"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ in Section
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:examples"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Following the strategy outlined in 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Remark~3.7"
+key "Sh"
+literal "false"
+
+\end_inset
+
+,
+ we deduce Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ from Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ below,
+ which proves 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Conjecture~3.6"
+key "Sh"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $F$
+\end_inset
+
+ be a finite symmetric generating set of 
+\begin_inset Formula $G$
+\end_inset
+
+.
+ We identify 
+\begin_inset Formula $G$
+\end_inset
+
+ with the canonical basis of its group algebra 
+\begin_inset Formula $\mathbb{C}G$
+\end_inset
+
+.
+ We write 
+\begin_inset Formula $g$
+\end_inset
+
+ both for an element of 
+\begin_inset Formula $G$
+\end_inset
+
+ and for the corresponding unitary.
+ Put 
+\begin_inset Formula 
+\[
+U=(g)_{g\in F},\qquad X=(\operatorname{Re}U,\operatorname{Im}U).
+\]
+
+\end_inset
+
+Recall that 
+\begin_inset Formula $\delta_{0}(X)$
+\end_inset
+
+ depends only on the unital 
+\begin_inset Formula $*$
+\end_inset
+
+-algebra generated by 
+\begin_inset Formula $X$
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Voi"
+literal "false"
+
+\end_inset
+
+,
+ which in our case is 
+\begin_inset Formula $\mathbb{C}G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Main Theorem
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:dimension"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "thm:main"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an infinite finitely presented group.
+ Assume that 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ embeds,
+ trace preservingly,
+ into an ultrapower of the hyperfinite 
+\begin_inset Formula $\mathrm{II}_{1}$
+\end_inset
+
+ factor.
+ Then 
+\begin_inset Formula 
+\[
+\delta_{0}(X)=\delta_{0}(\mathbb{C}G)=1+\beta_{1}^{(2)}(G).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Proof of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an infinite finitely presented sofic group.
+ If 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+\end_inset
+
+,
+ then 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ is strongly 
+\begin_inset Formula $1$
+\end_inset
+
+-bounded by 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~3.2"
+key "Sh"
+literal "false"
+
+\end_inset
+
+ (see also 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "HJK"
+literal "false"
+
+\end_inset
+
+).
+ Conversely,
+ if 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ is strongly 
+\begin_inset Formula $1$
+\end_inset
+
+-bounded,
+ then 
+\begin_inset Formula $\delta_{0}(X)\leq1$
+\end_inset
+
+ by 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "J2"
+literal "false"
+
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $G$
+\end_inset
+
+ is sofic,
+ 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ embeds into 
+\begin_inset Formula $R^{\omega}$
+\end_inset
+
+ by 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ES"
+literal "false"
+
+\end_inset
+
+,
+ so Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ gives 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+For the first assertion we may assume that both groups are infinite,
+ since stable isomorphism preserves the existence of minimal projections.
+ If 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+\end_inset
+
+,
+ each factor summand of 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ is strongly 
+\begin_inset Formula $1$
+\end_inset
+
+-bounded by 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Lemma~4.2"
+key "HJKT"
+literal "false"
+
+\end_inset
+
+.
+ The factor summands of 
+\begin_inset Formula $L(G')$
+\end_inset
+
+ are amplifications of these and hence strongly 
+\begin_inset Formula $1$
+\end_inset
+
+-bounded by 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Proposition~1.3"
+key "HJKT"
+literal "false"
+
+\end_inset
+
+.
+ The remaining summand,
+ if any,
+ has diffuse center and is also strongly 
+\begin_inset Formula $1$
+\end_inset
+
+-bounded 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Section~2.3"
+key "HJKT"
+literal "false"
+
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $\delta_{0}(\mathbb{C}G')\leq1$
+\end_inset
+
+ by 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Corollary~4.9"
+key "HJKT"
+literal "false"
+
+\end_inset
+
+,
+ and Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ gives 
+\begin_inset Formula $\beta_{1}^{(2)}(G')=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For the group 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:counter"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ we have 
+\begin_inset Formula 
+\[
+1\leq\delta_{0}(\mathbb{C}\Lambda)\leq\delta^{*}(\mathbb{C}\Lambda)=1+\beta_{1}^{(2)}(\Lambda)=1
+\]
+
+\end_inset
+
+by 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BCG,Jdiff,MS"
+literal "false"
+
+\end_inset
+
+,
+ whereas 
+\begin_inset Formula $\delta_{0}(\mathbb{C}\mathbb{F}_{2})=2$
+\end_inset
+
+ by Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Thus it is the implication from vanishing to strong 
+\begin_inset Formula $1$
+\end_inset
+
+-boundedness in Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ that fails for 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection*
+Notation
+\end_layout
+
+\begin_layout Standard
+Write 
+\begin_inset Formula $|g|_{F}$
+\end_inset
+
+ for word length.
+ We identify 
+\begin_inset Formula $\mathbb{C}G$
+\end_inset
+
+ with its canonical images in 
+\begin_inset Formula $C_{\max}^{*}(G)$
+\end_inset
+
+,
+ 
+\begin_inset Formula $C_{r}^{*}(G)$
+\end_inset
+
+ and 
+\begin_inset Formula $L(G)$
+\end_inset
+
+.
+ In the left regular representation 
+\begin_inset Formula $g$
+\end_inset
+
+ acts by 
+\begin_inset Formula $\lambda_{g}$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $(\lambda_{g}\xi)(h)=\xi(g^{-1}h)$
+\end_inset
+
+.
+ The canonical trace on 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ is given by 
+\begin_inset Formula $\tau(a)=\langle a\delta_{e},\delta_{e}\rangle$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $(\delta_{g})_{g\in G}$
+\end_inset
+
+ is the standard orthonormal basis of 
+\begin_inset Formula $\ell^{2}(G)$
+\end_inset
+
+.
+ We identify 
+\begin_inset Formula $L^{2}(L(G),\tau)$
+\end_inset
+
+ with 
+\begin_inset Formula $\ell^{2}(G)$
+\end_inset
+
+ by 
+\begin_inset Formula $a\mapsto a\delta_{e}$
+\end_inset
+
+.
+ For 
+\begin_inset Formula $a\in L^{2}(L(G),\tau)$
+\end_inset
+
+ the expansion 
+\begin_inset Formula $a=\sum_{g}a(g)g$
+\end_inset
+
+ converges in 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For a finite set 
+\begin_inset Formula $J$
+\end_inset
+
+ we identify 
+\begin_inset Formula $\ell^{2}(G\times J,\mathbb{R})$
+\end_inset
+
+ with 
+\begin_inset Formula $\ell^{2}(G,\mathbb{R}^{J})$
+\end_inset
+
+ and write 
+\begin_inset Formula $|\cdot|$
+\end_inset
+
+ for the Euclidean norm on 
+\begin_inset Formula $\mathbb{R}^{J}$
+\end_inset
+
+.
+ Thus for 
+\begin_inset Formula $c=(c_{j})_{j\in J}:G\to\ell^{2}(G,\mathbb{R}^{J})$
+\end_inset
+
+ we have 
+\begin_inset Formula 
+\[
+|c(g)(h)|^{2}=\sum_{j\in J}|c_{j}(g)(h)|^{2},\qquad\|c(g)\|^{2}=\sum_{h\in G}|c(g)(h)|^{2}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For a finite set 
+\begin_inset Formula $I$
+\end_inset
+
+ we write 
+\begin_inset Formula $M_{I}(L(G))$
+\end_inset
+
+ for the algebra of 
+\begin_inset Formula $|I|\times|I|$
+\end_inset
+
+ matrices over 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ indexed by 
+\begin_inset Formula $I$
+\end_inset
+
+.
+ We use the trace 
+\begin_inset Formula $\operatorname{Tr}_{G}=\operatorname{Tr}_{M_{I}}\otimes\tau$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $\operatorname{Tr}_{M_{I}}$
+\end_inset
+
+ is the unnormalized trace on 
+\begin_inset Formula $M_{I}(\mathbb{C})$
+\end_inset
+
+.
+ We omit the subscript 
+\begin_inset Formula $M_{I}$
+\end_inset
+
+ when the index set is clear.
+ Thus 
+\begin_inset Formula $\operatorname{Tr}_{G}(A)=\sum_{i\in I}\tau(A_{i,i})$
+\end_inset
+
+ for 
+\begin_inset Formula $A=(A_{i,j})\in M_{I}(L(G))$
+\end_inset
+
+,
+ and in particular 
+\begin_inset Formula $\operatorname{Tr}_{G}(1)=|I|$
+\end_inset
+
+.
+ We write 
+\begin_inset Formula 
+\[
+A_{i,j}(g)=\tau(A_{i,j}g^{*}),\qquad\|A\|_{2}^{2}=\operatorname{Tr}_{G}(A^{*}A)=\sum_{i,j,g}|A_{i,j}(g)|^{2}.
+\]
+
+\end_inset
+
+We call 
+\begin_inset Formula $A$
+\end_inset
+
+ real if 
+\begin_inset Formula $A_{i,j}(g)\in\mathbb{R}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i,j\in I$
+\end_inset
+
+ and 
+\begin_inset Formula $g\in G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For a tracial von Neumann algebra 
+\begin_inset Formula $M$
+\end_inset
+
+ we write 
+\begin_inset Formula $b^{\mathrm{op}}=J_{M}bJ_{M}$
+\end_inset
+
+ for right multiplication by 
+\begin_inset Formula $b^{*}$
+\end_inset
+
+ on 
+\begin_inset Formula $L^{2}(M)$
+\end_inset
+
+.
+ With this convention 
+\begin_inset Formula $b\mapsto b^{\mathrm{op}}$
+\end_inset
+
+ is conjugate linear and 
+\begin_inset Formula 
+\[
+(a\otimes b^{\mathrm{op}})\#Y=aYb^{*}.
+\]
+
+\end_inset
+
+The unitaries 
+\begin_inset Formula $g\otimes g^{\mathrm{op}}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $g\in G$
+\end_inset
+
+,
+ form a representation of 
+\begin_inset Formula $G$
+\end_inset
+
+ with the canonical trace.
+ We denote the resulting trace preserving embedding by 
+\begin_inset Formula 
+\[
+\Delta:L(G)\longrightarrow L(G)\mathbin{\overline{\otimes}}L(G)^{\mathrm{op}},\qquad\Delta(g)=g\otimes g^{\mathrm{op}}\quad(g\in G).
+\]
+
+\end_inset
+
+We also write 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ for its isometric extension to 
+\begin_inset Formula $\ell^{2}(G)$
+\end_inset
+
+.
+ In 
+\begin_inset Formula $L(G)*L(\mathbb{F}_{\infty})$
+\end_inset
+
+ let 
+\begin_inset Formula $S=(S_{j})_{j\in J}$
+\end_inset
+
+ be a finite subfamily of the standard free semicircular generators of the second factor.
+ For 
+\begin_inset Formula $c,c_{j}\in\ell^{2}(G)$
+\end_inset
+
+ we have 
+\begin_inset Formula 
+\[
+\Delta(c)\#S_{j}=\sum_{g\in G}c(g)gS_{j}g^{*},\qquad\left\Vert \sum_{j}\Delta(c_{j})\#S_{j}\right\Vert _{2}^{2}=\sum_{j}\|c_{j}\|_{2}^{2}.
+\]
+
+\end_inset
+
+Indeed,
+ the 
+\begin_inset Formula $gS_{j}g^{*}$
+\end_inset
+
+ form an orthonormal family by freeness,
+ so the sums converge in 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection*
+Outline of the proof of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For infinite 
+\begin_inset Formula $G$
+\end_inset
+
+,
+ the computation of the nonmicrostates free entropy dimension in 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~4.1"
+key "MS"
+literal "false"
+
+\end_inset
+
+ and the inequality of 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BCG"
+literal "false"
+
+\end_inset
+
+ give 
+\begin_inset Formula 
+\[
+\delta_{0}(X)\leq\delta^{*}(X)=1+\beta_{1}^{(2)}(G).
+\]
+
+\end_inset
+
+We need to prove the reverse inequality.
+\end_layout
+
+\begin_layout Standard
+Suppose that one can find a one-parameter family 
+\begin_inset Formula $(U_{g}(t))_{g\in F}$
+\end_inset
+
+ of unitaries in the free product 
+\begin_inset Formula $L(G)*L(\mathbb{F}_{\infty})$
+\end_inset
+
+ such that 
+\begin_inset Formula 
+\begin{align}
+(U_{g}(t))_{g\in F} & \ \text{has the same \ensuremath{*}-distribution as }(g)_{g\in F},\nonumber \\
+U_{g}(t) & =g+\mathrm{i}\sqrt{t}\,\sum_{j}(\Delta(c_{j}(g))\#S_{j})g+O(t)\quad\text{in }L^{2},\quad g\in F.\label{eq:intro}
+\end{align}
+
+\end_inset
+
+Here 
+\begin_inset Formula $c_{j}(g)\in\ell^{2}(G,\mathbb{R})$
+\end_inset
+
+.
+ The idea is to obtain 
+\begin_inset Formula $(U_{g}(t))_{g\in F}$
+\end_inset
+
+ by integrating an 
+\begin_inset Formula $\ell^{2}$
+\end_inset
+
+ group cocycle.
+ We first explain how to integrate the cocycle and then how to choose it so that the microstates estimate of Proposition
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "prop:packing"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ gives the required lower bound for 
+\begin_inset Formula $\delta_{0}(X)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+In Guichardet's construction 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Guichardet"
+literal "false"
+
+\end_inset
+
+,
+ the normalized exponential vectors corresponding to 
+\begin_inset Formula $\xi$
+\end_inset
+
+ and 
+\begin_inset Formula $\eta$
+\end_inset
+
+ in a real Hilbert space have inner product 
+\begin_inset Formula $e^{-\|\xi-\eta\|^{2}/2}$
+\end_inset
+
+.
+ Parthasarathy and Schmidt showed how to integrate an additive cocycle to a circle-valued cocycle for the Gaussian action (see 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Section~4"
+key "PetSin"
+literal "false"
+
+\end_inset
+
+).
+ To see this in our case,
+ let 
+\begin_inset Formula $c=(c_{j})_{j\in J}$
+\end_inset
+
+ be a cocycle for the action of 
+\begin_inset Formula $G$
+\end_inset
+
+ by left translation on the first coordinate of 
+\begin_inset Formula $\ell^{2}(G\times J,\mathbb{R})$
+\end_inset
+
+.
+ Let 
+\begin_inset Formula $B_{t}(\xi)$
+\end_inset
+
+ be a standard cylindrical Brownian motion on this space and let 
+\begin_inset Formula $\alpha_{g}(B_{t}(\xi))=B_{t}(\lambda_{g}\xi)$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $c(gh)=c(g)+\lambda_{g}c(h)$
+\end_inset
+
+,
+ 
+\begin_inset Formula 
+\[
+Z_{g}(t)=\exp(\mathrm{i}B_{t}(c(g)))\qquad\text{satisfies}\qquad Z_{gh}(t)=Z_{g}(t)\alpha_{g}(Z_{h}(t)).
+\]
+
+\end_inset
+
+The 
+\begin_inset Formula $Z_{g}(t)$
+\end_inset
+
+ realize the normalized exponential vectors corresponding to 
+\begin_inset Formula $\sqrt{t}\,c(g)$
+\end_inset
+
+.
+ Indeed,
+ 
+\begin_inset Formula 
+\[
+\mathbb{E}(\overline{Z_{g}(t)}Z_{h}(t))=e^{-t\|c(g)-c(h)\|^{2}/2}.
+\]
+
+\end_inset
+
+By the cocycle identity,
+ 
+\begin_inset Formula $g\mapsto Z_{g}(t)g$
+\end_inset
+
+ gives a trace preserving embedding of 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ into the crossed product of the Gaussian algebra by 
+\begin_inset Formula $G$
+\end_inset
+
+ (see 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Section~3"
+key "Arh"
+literal "false"
+
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+In Section
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:sde"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ we give a free analogue of the Parthasarathy–Schmidt construction.
+ For each 
+\begin_inset Formula $g$
+\end_inset
+
+,
+ 
+\begin_inset Formula $Z_{g}(t)$
+\end_inset
+
+ is Brownian motion on the circle run at speed 
+\begin_inset Formula $\|c(g)\|^{2}$
+\end_inset
+
+.
+ We replace it by free unitary Brownian motion at the same speed.
+ Using a single family of freely independent free Brownian motions 
+\begin_inset Formula $(\widetilde{S}_{h,j})_{h\in G,j\in J}$
+\end_inset
+
+ for all 
+\begin_inset Formula $g$
+\end_inset
+
+,
+ we put 
+\begin_inset Formula 
+\[
+dV_{g}=\mathrm{i}\sum_{h,j}c_{j}(g)(h)\,d\widetilde{S}_{h,j}\,V_{g}-\tfrac{1}{2}\|c(g)\|^{2}V_{g}\,dt,\qquad V_{g}(0)=1.
+\]
+
+\end_inset
+
+For 
+\begin_inset Formula $t>0$
+\end_inset
+
+ the 
+\begin_inset Formula $V_{g}(t)$
+\end_inset
+
+ are unitaries in the free group factor 
+\begin_inset Formula $\mathcal{W}_{t}\cong L(\mathbb{F}_{\infty})$
+\end_inset
+
+ generated by these Brownian motions up to time 
+\begin_inset Formula $t$
+\end_inset
+
+.
+ They have the same Gram matrix as the 
+\begin_inset Formula $Z_{g}(t)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The free Itô formula gives an action 
+\begin_inset Formula $\alpha$
+\end_inset
+
+ of 
+\begin_inset Formula $G$
+\end_inset
+
+ satisfying 
+\begin_inset Formula 
+\[
+V_{gh}=V_{g}\alpha_{g}(V_{h}),\qquad\alpha_{g}(d\widetilde{S}_{h,j})=V_{g}^{*}\,d\widetilde{S}_{gh,j}\,V_{g}.
+\]
+
+\end_inset
+
+To remove the conjugation we rotate the increments,
+ setting 
+\begin_inset Formula 
+\[
+dS_{h,j}(t)=V_{h}(t)^{*}\,d\widetilde{S}_{h,j}(t)\,V_{h}(t),\qquad S_{h,j}(0)=0.
+\]
+
+\end_inset
+
+The 
+\begin_inset Formula $S_{h,j}$
+\end_inset
+
+ are freely independent free Brownian motions and 
+\begin_inset Formula $\alpha_{g}(S_{h,j})=S_{gh,j}$
+\end_inset
+
+.
+ Thus if 
+\begin_inset Formula $\mathcal{B}_{t}$
+\end_inset
+
+ is the algebra generated by the 
+\begin_inset Formula $S_{h,j}$
+\end_inset
+
+ up to time 
+\begin_inset Formula $t$
+\end_inset
+
+,
+ we have 
+\begin_inset Formula 
+\[
+\mathcal{B}_{t}\rtimes_{\alpha}G=L(G)*W^{*}(S_{e,j}(s):s\leq t,\ j\in J).
+\]
+
+\end_inset
+
+Suppose that we can recover the 
+\begin_inset Formula $V_{g}(t)$
+\end_inset
+
+ from the rotated free Brownian motion alone,
+ i.e.,
+ that 
+\begin_inset Formula 
+\begin{equation}
+V_{g}(t)\in\mathcal{B}_{t},\qquad g\in G,\quad t>0.\label{eq:recover}
+\end{equation}
+
+\end_inset
+
+The map 
+\begin_inset Formula $g\mapsto V_{g}(t)g$
+\end_inset
+
+ then extends to a trace preserving embedding of 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ into this free product.
+\end_layout
+
+\begin_layout Standard
+Identifying 
+\begin_inset Formula $t^{-1/2}S_{e,j}(t)$
+\end_inset
+
+ with 
+\begin_inset Formula $S_{j}$
+\end_inset
+
+,
+ we have 
+\begin_inset Formula $S_{h,j}(t)=\sqrt{t}\,hS_{j}h^{*}$
+\end_inset
+
+.
+ To obtain 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:intro"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ for 
+\begin_inset Formula $U_{g}(t)=V_{g}(t)g$
+\end_inset
+
+,
+ it suffices to control the error in replacing 
+\begin_inset Formula $\widetilde{S}_{h,j}$
+\end_inset
+
+ by 
+\begin_inset Formula $S_{h,j}$
+\end_inset
+
+ in the term of order 
+\begin_inset Formula $\sqrt{t}$
+\end_inset
+
+.
+ We need 
+\begin_inset Formula 
+\begin{equation}
+\varepsilon_{g}(t)=\left\Vert \sum_{h,j}c_{j}(g)(h)\big(\widetilde{S}_{h,j}(t)-S_{h,j}(t)\big)\right\Vert _{2}=O(t),\qquad g\in F,\quad t\downarrow0.\label{eq:rotation}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Both 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:recover"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:rotation"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ are implied by the following operator inequality.
+ Let 
+\begin_inset Formula $\mathcal{L}_{\nu}=\sum_{g}\nu(g)(1-g)^{*}(1-g)$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{L}_{F}=\mathcal{L}_{\mathbf{1}_{F}}$
+\end_inset
+
+.
+ We shall choose the cocycles so that for some 
+\begin_inset Formula $K<\infty$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{equation}
+\mathcal{L}_{\mu}\leq K\mathcal{L}_{F}\quad\text{in }C_{\max}^{*}(G),\qquad\mu(h)=\sum_{g\in F}|c(g)(h)|^{2}.\label{eq:estimate}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We apply 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ to the Jones projections for two inclusions (Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:jones"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+).
+ For 
+\begin_inset Formula $\mathcal{B}_{t}\subset\mathcal{W}_{t}$
+\end_inset
+
+,
+ Gronwall's inequality gives 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:recover"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ on 
+\begin_inset Formula $F$
+\end_inset
+
+ and hence on 
+\begin_inset Formula $G$
+\end_inset
+
+ by induction on word length.
+ For 
+\begin_inset Formula $\mathbb{C}1\subset\mathcal{W}_{t}$
+\end_inset
+
+,
+ the free Itô isometry gives 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:rotation"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+It remains to choose the cocycles.
+ Finite presentation allows us to write the space of cocycles as the kernel of a finite matrix 
+\begin_inset Formula $\mathcal{J}$
+\end_inset
+
+ over 
+\begin_inset Formula $\mathbb{R}G$
+\end_inset
+
+ (compare 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Sh"
+literal "false"
+
+\end_inset
+
+).
+ Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be the kernel projection.
+ Take 
+\begin_inset Formula $J=F$
+\end_inset
+
+.
+ In Proposition
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "prop:kernel"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ we construct a real matrix 
+\begin_inset Formula $A=(A_{g,j})\in M_{F}(L(G))$
+\end_inset
+
+ with 
+\begin_inset Formula $0\leq A\leq P$
+\end_inset
+
+ and with support projection 
+\begin_inset Formula $P$
+\end_inset
+
+,
+ for which 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds with 
+\begin_inset Formula $\mu(h)=\mu_{A}(h)=\sum_{g,j\in F}|A_{g,j}(h)|^{2}$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+By Hahn–Banach separation we may test 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ one vector at a time,
+ allowing the matrix 
+\begin_inset Formula $0\leq A'\leq P$
+\end_inset
+
+ to depend on the vector,
+ provided 
+\begin_inset Formula $\operatorname{Tr}_{G}(P-A')=O(1/K)$
+\end_inset
+
+ uniformly.
+ We obtain 
+\begin_inset Formula $A'$
+\end_inset
+
+ by applying an operator-valued weight to the intersection of 
+\begin_inset Formula $P$
+\end_inset
+
+ with 
+\begin_inset Formula $1_{F}\otimes p$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $p$
+\end_inset
+
+ is the indicator of the subgraph of a squared Gaussian exponential vector.
+ 
+\end_layout
+
+\begin_layout Standard
+Since 
+\begin_inset Formula $PA=A$
+\end_inset
+
+,
+ the columns of 
+\begin_inset Formula $A$
+\end_inset
+
+ give cocycles 
+\begin_inset Formula $c_{j}(g)=A_{g,j}$
+\end_inset
+
+.
+ Applying Proposition
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "prop:packing"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ to 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:intro"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ gives 
+\begin_inset Formula $\delta_{0}(X)\geq\operatorname{rank}_{L(G)}A=\operatorname{Tr}_{G}P=1+\beta_{1}^{(2)}(G)$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Subsection*
+Outline of the proof of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:counter"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Generalizing a construction of Hjorth 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Hjo"
+literal "false"
+
+\end_inset
+
+,
+ Popa and the author 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Sections~2--3"
+key "PS"
+literal "false"
+
+\end_inset
+
+ obtained strongly treeable groups generating interpolated free group factors.
+ We use groups of the same form at the finite stages.
+ The main difference lies in the choice of the homomorphisms connecting successive stages.
+\end_layout
+
+\begin_layout Standard
+We shall construct 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ as inductive limits of the same sequence of finitely generated virtually free groups 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+.
+ The connecting maps 
+\begin_inset Formula $G_{n}\to G_{n+1}$
+\end_inset
+
+ are surjective for 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and injective with proper image for 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+.
+ In particular 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ is a quotient of 
+\begin_inset Formula $G_{0}$
+\end_inset
+
+ and hence finitely generated.
+\end_layout
+
+\begin_layout Standard
+The group 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+ is generated by a finite subgroup 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ and six additional letters.
+ In either case 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ embeds in the limit,
+ which we denote here by 
+\begin_inset Formula $G$
+\end_inset
+
+.
+ Given a cocycle 
+\begin_inset Formula $b$
+\end_inset
+
+ on 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+ with coefficients in 
+\begin_inset Formula $\ell^{2}(G)$
+\end_inset
+
+,
+ we may subtract an inner cocycle to make 
+\begin_inset Formula $b$
+\end_inset
+
+ vanish on 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+.
+ Each additional letter 
+\begin_inset Formula $g$
+\end_inset
+
+ commutes with a subgroup 
+\begin_inset Formula $D\subset A_{n}$
+\end_inset
+
+ of order at least 
+\begin_inset Formula $2^{n}$
+\end_inset
+
+.
+ Hence 
+\begin_inset Formula $b(g)$
+\end_inset
+
+ lies in the space of 
+\begin_inset Formula $D$
+\end_inset
+
+-fixed vectors,
+ of von Neumann dimension at most 
+\begin_inset Formula $2^{-n}$
+\end_inset
+
+.
+ Restricting cocycles on 
+\begin_inset Formula $G$
+\end_inset
+
+
+ to the images of the 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+
+ and letting 
+\begin_inset Formula $n\to\infty$
+\end_inset
+
+
+ gives 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+By 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Dy,Iso"
+literal "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula $L(G_{n})\cong L(\mathbb{F}_{2})$
+\end_inset
+
+ for every 
+\begin_inset Formula $n$
+\end_inset
+
+.
+ The key point is to retain this isomorphism in the limit.
+ Given a finite set 
+\begin_inset Formula $E\subset\mathbb{C}G_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $\varepsilon>0$
+\end_inset
+
+,
+ we choose 
+\begin_inset Formula $\rho_{n}:G_{n}\to G_{n+1}$
+\end_inset
+
+ and an isomorphism 
+\begin_inset Formula $\sigma_{n}:L(G_{n})\to L(G_{n+1})$
+\end_inset
+
+ so that 
+\begin_inset Formula 
+\[
+\max_{x\in E}\|\rho_{n}(x)-\sigma_{n}(x)\|_{2}<\varepsilon,
+\]
+
+\end_inset
+
+where we extend 
+\begin_inset Formula $\rho_{n}$
+\end_inset
+
+ by linearity.
+ In Subsection
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:words"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ we prove a form of the relative automorphism approximation property (AAP) of 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Semicirc"
+literal "false"
+
+\end_inset
+
+ in which the new free generators can be approximated by images of group words.
+ The two formulas for 
+\begin_inset Formula $\rho_{n}$
+\end_inset
+
+ differ only by a final permutation in the images of three generators.
+ We choose the finite sets inductively and take the errors to be summable.
+ Approximate intertwining then gives 
+\begin_inset Formula $L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection*
+AI Use.
+\end_layout
+
+\begin_layout Standard
+We used OpenAI's ChatGPT Astra 6.3 to investigate whether one can always find a family of 
+\begin_inset Formula $\ell^{2}$
+\end_inset
+
+-cocycles of maximal rank for which Dąbrowski's continuous-time Markov chain is nonexplosive.
+ Our initial idea was to use the work of Gaboriau and Lyons 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "GL"
+literal "false"
+
+\end_inset
+
+ on the measurable version of von Neumann's problem to induce cocycles from the free group,
+ exploiting the tree structure of its Cayley graph.
+ This led to a proof,
+ using Gaussian processes,
+ of an equivalent formulation of 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ in terms of conditionally negative definite functions.
+ After recognizing the connection with Guichardet's work 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Guichardet"
+literal "false"
+
+\end_inset
+
+ and the Parthasarathy–Schmidt cocycles,
+ we recast the argument in the form given in Section
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:coc"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ The counterexamples in Section
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:examples"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ were found by ChatGPT.
+\end_layout
+
+\begin_layout Subsection*
+Acknowledgements
+\end_layout
+
+\begin_layout Standard
+This research was sponsored in part by the Army Research Office and was accomplished under Grant Number W911NF-25-1-0075.
+ The views and conclusions contained in this document are those of the authors and should not be interpreted as representing the official policies,
+ either expressed or implied,
+ of the Army Research Office or the U.S.
+ Government.
+ The U.S.
+ Government is authorized to reproduce and distribute reprints for Government purposes notwithstanding any copyright notation herein.
+ Research was also supported in part by NSF grant DMS-2348633.
+\end_layout
+
+\begin_layout Section
+Cocycles with values in the regular representation
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:coc"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+The cocycle space
+\end_layout
+
+\begin_layout Standard
+Recall that a 
+\begin_inset Formula $1$
+\end_inset
+
+-cocycle 
+\begin_inset Formula $b:G\to\ell^{2}(G)$
+\end_inset
+
+ satisfies 
+\begin_inset Formula 
+\[
+b(gh)=b(g)+\lambda_{g}b(h)
+\]
+
+\end_inset
+
+and is therefore determined by its values 
+\begin_inset Formula $(b(g))_{g\in F}$
+\end_inset
+
+ on the generators.
+ We thus identify the space 
+\begin_inset Formula $Z^{1}(G,\lambda)$
+\end_inset
+
+ of 
+\begin_inset Formula $1$
+\end_inset
+
+-cocycles with a subspace of 
+\begin_inset Formula $(\ell^{2}(G))^{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For a word 
+\begin_inset Formula $w=g_{1}\cdots g_{m}$
+\end_inset
+
+ put 
+\begin_inset Formula 
+\begin{equation}
+\mathcal{J}_{w}\xi=\sum_{i=1}^{m}\lambda_{g_{1}\cdots g_{i-1}}\xi_{g_{i}},\qquad\xi=(\xi_{g})_{g\in F}.\label{eq:fox}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Suppose that 
+\begin_inset Formula $G$
+\end_inset
+
+ is infinite and finitely presented,
+ and let 
+\begin_inset Formula $\mathcal{R}$
+\end_inset
+
+ be a finite set of words in 
+\begin_inset Formula $F$
+\end_inset
+
+ giving a presentation of 
+\begin_inset Formula $G$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula 
+\begin{equation}
+Z^{1}(G,\lambda)=\ker\mathcal{J},\qquad\mathcal{J}=(\mathcal{J}_{w})_{w\in\mathcal{R}}.\label{eq:finite}
+\end{equation}
+
+\end_inset
+
+Indeed,
+ 
+\begin_inset Formula $g\mapsto\xi_{g}$
+\end_inset
+
+ extends uniquely to a cocycle 
+\begin_inset Formula $b_{\xi}$
+\end_inset
+
+ for the representation 
+\begin_inset Formula $g\mapsto\lambda_{g}$
+\end_inset
+
+ of the free group on 
+\begin_inset Formula $F$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $b_{\xi}(w)=\mathcal{J}_{w}\xi$
+\end_inset
+
+,
+ this cocycle descends to 
+\begin_inset Formula $G$
+\end_inset
+
+ if and only if 
+\begin_inset Formula $\mathcal{J}\xi=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be the orthogonal projection onto 
+\begin_inset Formula $Z^{1}(G,\lambda)$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula $P$
+\end_inset
+
+ is a real element of 
+\begin_inset Formula $M_{F}(L(G))$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $G$
+\end_inset
+
+ is infinite,
+ the map 
+\begin_inset Formula 
+\[
+\partial:\ell^{2}(G)\longrightarrow(\ell^{2}(G))^{F},\qquad\partial\xi=((\lambda_{g}-1)\xi)_{g\in F}
+\]
+
+\end_inset
+
+is injective.
+ The definition of reduced 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-cohomology gives 
+\begin_inset Formula 
+\begin{equation}
+\operatorname{Tr}_{G}P=\dim_{L(G)}\overline{\operatorname{ran}\partial}+\dim_{L(G)}(\ker\mathcal{J}\cap\ker\partial^{*})=1+\beta_{1}^{(2)}(G).\label{eq:dimension}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Suppose that 
+\begin_inset Formula $A\in M_{F}(L(G))$
+\end_inset
+
+ is real.
+ Then 
+\begin_inset Formula $PA=A$
+\end_inset
+
+ if and only if each column of 
+\begin_inset Formula $A$
+\end_inset
+
+ belongs to 
+\begin_inset Formula $Z^{1}(G,\lambda)$
+\end_inset
+
+.
+ If 
+\begin_inset Formula $0\leq A\leq P$
+\end_inset
+
+,
+ then 
+\begin_inset Formula $PA=A$
+\end_inset
+
+,
+ so there are real cocycles 
+\begin_inset Formula $(c_{j})_{j\in F}$
+\end_inset
+
+ with 
+\begin_inset Formula 
+\begin{equation}
+c_{j}(g)=A_{g,j},\qquad g,j\in F.\label{eq:columns}
+\end{equation}
+
+\end_inset
+
+If in addition 
+\begin_inset Formula $\operatorname{supp}A=P$
+\end_inset
+
+,
+ then 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:dimension"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ gives 
+\begin_inset Formula $\operatorname{rank}_{L(G)}A=1+\beta_{1}^{(2)}(G)$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $\operatorname{rank}_{L(G)}A=\operatorname{Tr}_{G}(\operatorname{supp}|A|)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+A universal operator inequality
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $0\leq\mu\in\ell^{1}(G)$
+\end_inset
+
+ define 
+\begin_inset Formula $\mathcal{L}_{\mu},\mathcal{L}_{F}\in C_{\max}^{*}(G)$
+\end_inset
+
+ by 
+\begin_inset Formula 
+\[
+\mathcal{L}_{\mu}=\sum_{g\in G}\mu(g)(1-g)^{*}(1-g),\qquad\mathcal{L}_{F}=\sum_{h\in F}(1-h)^{*}(1-h).
+\]
+
+\end_inset
+
+The sum defining 
+\begin_inset Formula $\mathcal{L}_{\mu}$
+\end_inset
+
+ converges in norm since 
+\begin_inset Formula $\|1-g\|\leq2$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $X\in L^{2}(M_{F}(L(G)))$
+\end_inset
+
+ write 
+\begin_inset Formula 
+\[
+X=\sum_{h\in G}X(h)h,\qquad\mu_{X}(h)=\operatorname{Tr}(X(h)^{*}X(h))=\sum_{g,j\in F}|X_{g,j}(h)|^{2},
+\]
+
+\end_inset
+
+where 
+\begin_inset Formula $X(h)=(X_{g,j}(h))_{g,j\in F}$
+\end_inset
+
+ is an 
+\begin_inset Formula $|F|\times|F|$
+\end_inset
+
+ complex matrix.
+ Thus 
+\begin_inset Formula $\|\mu_{X}\|_{1}=\sum_{g\in G}\Vert X(g)\Vert_{2}^{2}=\|X\|_{2}^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proposition
+\begin_inset CommandInset label
+LatexCommand label
+name "prop:kernel"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a finite set,
+ let 
+\begin_inset Formula $\mathcal{J}\in M_{I\times F}(\mathbb{R}G)$
+\end_inset
+
+ and let 
+\begin_inset Formula $P\in M_{F}(L(G))$
+\end_inset
+
+ be the projection onto 
+\begin_inset Formula $\ker\mathcal{J}$
+\end_inset
+
+.
+ There is a constant 
+\begin_inset Formula $C_{\mathcal{J}}<\infty$
+\end_inset
+
+ such that for each 
+\begin_inset Formula $K>0$
+\end_inset
+
+ there is a real 
+\begin_inset Formula $A\in M_{F}(L(G))$
+\end_inset
+
+ of support 
+\begin_inset Formula $P$
+\end_inset
+
+ with 
+\begin_inset Formula 
+\begin{equation}
+0\leq A\leq P,\qquad\mathcal{L}_{\mu_{A}}\leq K\mathcal{L}_{F},\qquad\operatorname{Tr}_{G}(P-A)\leq C_{\mathcal{J}}/K.\label{eq:kernelbound}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We divide the proof of Proposition
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "prop:kernel"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ into four lemmas.
+ The first lemma shows that it suffices to test the operator inequality in 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:kernelbound"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ one vector at a time.
+ 
+\end_layout
+
+\begin_layout Standard
+Put 
+\begin_inset Formula $M=M_{F}(L(G))$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:separate"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $K>0$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{C}\subset\{X:0\leq X\leq P\}$
+\end_inset
+
+ be a nonempty convex set,
+ weakly compact in 
+\begin_inset Formula $L^{2}(M)$
+\end_inset
+
+.
+ Suppose that for every orthogonal representation 
+\begin_inset Formula $\pi$
+\end_inset
+
+ of 
+\begin_inset Formula $G$
+\end_inset
+
+ and every vector 
+\begin_inset Formula $\xi$
+\end_inset
+
+ there is an 
+\begin_inset Formula $X\in\mathcal{C}$
+\end_inset
+
+ such that 
+\begin_inset Formula 
+\[
+\sum_{g\in G}\psi(g)\mu_{X}(g)\leq K\sum_{h\in F}\psi(h),\qquad\psi(g)=\|\pi(g)\xi-\xi\|^{2}.
+\]
+
+\end_inset
+
+Then there is an 
+\begin_inset Formula $X\in\mathcal{C}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\mathcal{L}_{\mu_{X}}\leq K\mathcal{L}_{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+For every state 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ on 
+\begin_inset Formula $C_{\max}^{*}(G)$
+\end_inset
+
+,
+ the function 
+\begin_inset Formula $X\mapsto\varphi(\mathcal{L}_{\mu_{X}})$
+\end_inset
+
+ is a sum of nonnegative multiples of squared absolute values of coefficients of 
+\begin_inset Formula $X$
+\end_inset
+
+,
+ hence convex and weakly lower semicontinuous.
+ Since states detect positivity,
+ the set 
+\begin_inset Formula 
+\[
+\{(X,b)\in\mathcal{C}\times C_{\max}^{*}(G)_{\mathrm{sa}}:\mathcal{L}_{\mu_{X}}\leq b\}
+\]
+
+\end_inset
+
+is convex and weakly closed.
+ Its projection onto the second factor,
+ 
+\begin_inset Formula 
+\[
+\mathcal{U}=\{\mathcal{L}_{\mu_{X}}:X\in\mathcal{C}\}+C_{\max}^{*}(G)_{+},
+\]
+
+\end_inset
+
+is convex and,
+ by weak compactness of 
+\begin_inset Formula $\mathcal{C}$
+\end_inset
+
+,
+ weakly closed.
+\end_layout
+
+\begin_layout Proof
+Suppose that 
+\begin_inset Formula $K\mathcal{L}_{F}\notin\mathcal{U}$
+\end_inset
+
+.
+ By the Hahn–Banach theorem there is a continuous real linear functional 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ on 
+\begin_inset Formula $C_{\max}^{*}(G)_{\mathrm{sa}}$
+\end_inset
+
+ such that 
+\begin_inset Formula 
+\[
+K\varphi(\mathcal{L}_{F})<\inf_{b\in\mathcal{U}}\varphi(b).
+\]
+
+\end_inset
+
+Since 
+\begin_inset Formula $\mathcal{U}+C_{\max}^{*}(G)_{+}=\mathcal{U}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is positive.
+ Applying the GNS construction to its complex linear extension and passing to the underlying real Hilbert space gives an orthogonal representation 
+\begin_inset Formula $\pi$
+\end_inset
+
+ of 
+\begin_inset Formula $G$
+\end_inset
+
+ and a vector 
+\begin_inset Formula $\xi$
+\end_inset
+
+ with 
+\begin_inset Formula 
+\[
+\varphi((1-g)^{*}(1-g))=\|\pi(g)\xi-\xi\|^{2}.
+\]
+
+\end_inset
+
+By hypothesis there is an 
+\begin_inset Formula $X\in\mathcal{C}$
+\end_inset
+
+ such that 
+\begin_inset Formula 
+\[
+\varphi(\mathcal{L}_{\mu_{X}})=\sum_{g\in G}\psi(g)\mu_{X}(g)\leq K\sum_{h\in F}\psi(h)=K\varphi(\mathcal{L}_{F}).
+\]
+
+\end_inset
+
+Since 
+\begin_inset Formula $\mathcal{L}_{\mu_{X}}\in\mathcal{U}$
+\end_inset
+
+,
+ this contradicts the strict separation above.
+\end_layout
+
+\begin_layout Standard
+For a given 
+\begin_inset Formula $\psi$
+\end_inset
+
+ in Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:separate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ we construct 
+\begin_inset Formula $X$
+\end_inset
+
+ from a projection whose overlaps with its translates are controlled by 
+\begin_inset Formula $\psi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $L(G)\subset\mathcal{N}$
+\end_inset
+
+ be a unital inclusion into a von Neumann algebra with a faithful normal semifinite trace 
+\begin_inset Formula $\operatorname{Tr}_{\mathcal{N}}$
+\end_inset
+
+.
+ Let 
+\begin_inset Formula $p\in\mathcal{N}$
+\end_inset
+
+ be a projection with 
+\begin_inset Formula $\operatorname{Tr}_{\mathcal{N}}(p)=1$
+\end_inset
+
+ and put 
+\begin_inset Formula $q_{g}=\operatorname{Tr}_{\mathcal{N}}(p\ gpg^{*})$
+\end_inset
+
+.
+ We shall require that 
+\begin_inset Formula 
+\begin{equation}
+\operatorname{Tr}_{\mathcal{N}}(a\,pgpg^{*})=q_{g}\tau(a),\qquad a\in L(G),\quad g\in G.\label{eq:overlap}
+\end{equation}
+
+\end_inset
+
+Taking 
+\begin_inset Formula $g=e$
+\end_inset
+
+ gives 
+\begin_inset Formula $\operatorname{Tr}_{\mathcal{N}}(ap)=\tau(a)$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $\operatorname{Tr}_{\mathcal{N}}(a\ gpg^{*})=\tau(g^{*}ag)=\tau(a)$
+\end_inset
+
+ as well.
+ In particular,
+ 
+\begin_inset Formula $(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})(1_{F}\otimes p)=|F|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Put 
+\begin_inset Formula $Q=P\wedge(1_{F}\otimes p)$
+\end_inset
+
+ and define 
+\begin_inset Formula $X\in M_{F}(L(G))$
+\end_inset
+
+ by 
+\begin_inset Formula 
+\[
+\operatorname{Tr}_{G}(Xa)=(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})(Qa),\qquad\forall a\in M_{F}(L(G)).
+\]
+
+\end_inset
+
+Since 
+\begin_inset Formula $Q\leq1_{F}\otimes p$
+\end_inset
+
+,
+ the functional on the right is positive and dominated by 
+\begin_inset Formula $\operatorname{Tr}_{G}$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $0\leq X\leq1$
+\end_inset
+
+.
+ Moreover,
+ 
+\begin_inset Formula $Q\leq P$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $\operatorname{Tr}_{G}(X(1-P))=0$
+\end_inset
+
+.
+ Hence 
+\begin_inset Formula $0\leq X\leq P$
+\end_inset
+
+ and thus 
+\begin_inset Formula $PX=X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The following Lemma gives an estimate for the term 
+\begin_inset Formula $\sum_{g\in G}\psi(g)\mu_{X}(g)\leq\sum_{g\in G}(e^{\psi(g)}-1)\mu_{X}(g)$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:cutenergy"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $\psi:G\to[0,\infty)$
+\end_inset
+
+ be given.
+ Suppose that 
+\begin_inset Formula $p$
+\end_inset
+
+ is chosen so that 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:overlap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds and 
+\begin_inset Formula $q_{g}\leq e^{-\psi(g)}$
+\end_inset
+
+ for all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula 
+\[
+\sum_{g\in G}(e^{\psi(g)}-1)\mu_{X}(g)\leq\operatorname{Tr}_{G}(X-X^{2})\leq\operatorname{Tr}_{G}(P-X).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+For 
+\begin_inset Formula $g,j\in F$
+\end_inset
+
+ and 
+\begin_inset Formula $h\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula 
+\[
+X_{g,j}(h)=\operatorname{Tr}_{\mathcal{N}}(Q_{g,j}h^{*})=\langle Q_{g,j},php\rangle_{\operatorname{Tr}_{\mathcal{N}}}.
+\]
+
+\end_inset
+
+Since 
+\begin_inset Formula 
+\[
+\langle php,ph'p\rangle_{\operatorname{Tr}_{\mathcal{N}}}=\operatorname{Tr}_{\mathcal{N}}(h(h')^{*}phph^{*})=\mathbf{1}_{\{h=h'\}}q_{h},
+\]
+
+\end_inset
+
+the hypothesis implies that the vectors 
+\begin_inset Formula $\eta_{h}=e^{\psi(h)/2}php$
+\end_inset
+
+ are orthogonal and of norm at most 
+\begin_inset Formula $1$
+\end_inset
+
+.
+ Recall that 
+\begin_inset Formula $\mu_{X}(h)=\sum_{g,j\in F}|X_{g,j}(h)|^{2}$
+\end_inset
+
+.
+ Thus Bessel's inequality gives 
+\begin_inset Formula 
+\begin{align*}
+\sum_{h\in G}e^{\psi(h)}\mu_{X}(h) & =\sum_{g,j\in F}\sum_{h\in G}\left|\left\langle Q_{g,j},\eta_{h}\right\rangle _{\operatorname{Tr}_{\mathcal{N}}}\right|^{2}\\
+ & \leq(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})(Q)=\operatorname{Tr}_{G}X.
+\end{align*}
+
+\end_inset
+
+Subtracting 
+\begin_inset Formula $\sum_{h}\mu_{X}(h)=\operatorname{Tr}_{G}(X^{2})$
+\end_inset
+
+ from both sides and using 
+\begin_inset Formula $X-X^{2}\leq P-X$
+\end_inset
+
+ completes the proof.
+\end_layout
+
+\begin_layout Standard
+Since 
+\begin_inset Formula $p$
+\end_inset
+
+ has trace one,
+ 
+\begin_inset Formula $1-q_{g}=\tfrac{1}{2}\|p-gpg^{*}\|_{2,\operatorname{Tr}_{\mathcal{N}}}^{2}$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $g\mapsto1-q_{g}$
+\end_inset
+
+ is conditionally negative definite.
+ To control 
+\begin_inset Formula $\operatorname{Tr}_{G}(P-X)$
+\end_inset
+
+ we need upper bounds on these squared displacements,
+ but only for 
+\begin_inset Formula $g$
+\end_inset
+
+ in the finite support of 
+\begin_inset Formula $\mathcal{J}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:cuttrace"
+
+\end_inset
+
+ Suppose that 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:overlap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds and that the translates 
+\begin_inset Formula $gpg^{*}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $g\in G$
+\end_inset
+
+,
+ commute.
+ Write 
+\begin_inset Formula $\mathcal{J}=\sum_{g\in Y}\mathcal{J}(g)g$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $Y$
+\end_inset
+
+ is a nonempty finite subset of 
+\begin_inset Formula $G$
+\end_inset
+
+,
+ and put 
+\begin_inset Formula $r=\operatorname{Tr}_{G}(1-P)$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula 
+\[
+\operatorname{Tr}_{G}(P-X)\leq r\sum_{g\in Y}(1-q_{g}).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Let 
+\begin_inset Formula $R$
+\end_inset
+
+ and 
+\begin_inset Formula $R_{p}$
+\end_inset
+
+ be the range projections of 
+\begin_inset Formula $\mathcal{J}$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{J}(1_{F}\otimes p)$
+\end_inset
+
+,
+ respectively.
+ The corresponding initial projections are 
+\begin_inset Formula $1-P$
+\end_inset
+
+ and 
+\begin_inset Formula $1_{F}\otimes p-Q$
+\end_inset
+
+.
+ By 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:overlap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and polar decomposition,
+ 
+\begin_inset Formula 
+\[
+(\operatorname{Tr}_{M_{I}}\otimes\operatorname{Tr}_{\mathcal{N}})\big(R(1_{I}\otimes p)R\big)=\operatorname{Tr}_{G}R=\operatorname{Tr}_{G}(1-P)=r.
+\]
+
+\end_inset
+
+Consequently,
+ 
+\begin_inset Formula 
+\begin{align*}
+\operatorname{Tr}_{G}(P-X) & =(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})\big((1_{F}\otimes p)P(1_{F}\otimes p)-Q\big)\\
+ & =(\operatorname{Tr}_{M_{I}}\otimes\operatorname{Tr}_{\mathcal{N}})\big(R_{p}-R(1_{I}\otimes p)R\big).
+\end{align*}
+
+\end_inset
+
+Since 
+\begin_inset Formula $R_{p}=RR_{p}R$
+\end_inset
+
+ and 
+\begin_inset Formula $R_{p}\leq1_{I}\otimes\bigvee_{g\in Y}gpg^{*}$
+\end_inset
+
+,
+ commutativity of the translates gives 
+\begin_inset Formula 
+\begin{align*}
+R_{p}-R(1_{I}\otimes p)R & \leq R\Big(1_{I}\otimes\Big(\bigvee_{g\in Y}gpg^{*}-p\Big)\Big)R\\
+ & \leq\sum_{g\in Y}R\big(1_{I}\otimes((1-p)gpg^{*})\big)R.
+\end{align*}
+
+\end_inset
+
+By traciality and 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:overlap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula 
+\[
+(\operatorname{Tr}_{M_{I}}\otimes\operatorname{Tr}_{\mathcal{N}})\Big(R\big(1_{I}\otimes((1-p)gpg^{*})\big)R\Big)=\operatorname{Tr}_{G}(R)(1-q_{g})=r(1-q_{g}),
+\]
+
+\end_inset
+
+giving the desired inequality.
+\end_layout
+
+\begin_layout Standard
+We now produce the projections required by the previous two lemmas.
+ We realize 
+\begin_inset Formula $e^{-\psi(g)}$
+\end_inset
+
+ as the inner product of two positive exponential vectors.
+ 
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:exponential"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $\pi:G\to O(H)$
+\end_inset
+
+ be an orthogonal representation,
+ 
+\begin_inset Formula $\xi\in H$
+\end_inset
+
+ and 
+\begin_inset Formula $\psi(g)=\|\pi(g)\xi-\xi\|^{2}$
+\end_inset
+
+.
+ One can choose 
+\begin_inset Formula $\mathcal{N}$
+\end_inset
+
+ and 
+\begin_inset Formula $p$
+\end_inset
+
+ as above so that 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:overlap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds,
+ the translates 
+\begin_inset Formula $gpg^{*}$
+\end_inset
+
+ commute and 
+\begin_inset Formula 
+\[
+1-e^{-\psi(g)}\leq\tfrac{1}{2}\|p-gpg^{*}\|_{2,\operatorname{Tr}_{\mathcal{N}}}^{2}\leq\sqrt{2\psi(g)}\qquad(g\in G).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Let 
+\begin_inset Formula $W$
+\end_inset
+
+ be a standard real Gaussian process on 
+\begin_inset Formula $H$
+\end_inset
+
+,
+ realized on a probability space 
+\begin_inset Formula $(\Omega,\mathbb{P})$
+\end_inset
+
+ with the Gaussian action 
+\begin_inset Formula $\alpha$
+\end_inset
+
+ given by 
+\begin_inset Formula $\alpha_{g}(W(\eta))=W(\pi(g)\eta)$
+\end_inset
+
+.
+ We use the positive realization of Guichardet's normalized exponential vectors 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Guichardet"
+literal "false"
+
+\end_inset
+
+.
+ For 
+\begin_inset Formula $\eta\in H$
+\end_inset
+
+ put 
+\begin_inset Formula 
+\[
+v_{\eta}=\exp\big(W(\eta)-\|\eta\|^{2}\big).
+\]
+
+\end_inset
+
+The Gaussian moment formula gives 
+\begin_inset Formula 
+\[
+\langle v_{\eta},v_{\eta'}\rangle=e^{\|\eta+\eta'\|^{2}/2-\|\eta\|^{2}-\|\eta'\|^{2}}=e^{-\|\eta-\eta'\|^{2}/2}.
+\]
+
+\end_inset
+
+Thus 
+\begin_inset Formula $\|v_{\eta}\|_{2}=1$
+\end_inset
+
+.
+ Also,
+ 
+\begin_inset Formula $\alpha_{g}(v_{\eta})=v_{\pi(g)\eta}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Extend the action trivially on 
+\begin_inset Formula $\mathbb{R}_{+}$
+\end_inset
+
+ and put 
+\begin_inset Formula 
+\[
+\mathcal{N}=L^{\infty}(\Omega\times\mathbb{R}_{+})\rtimes_{\alpha}G,\qquad p(\omega,x)=\mathbf{1}_{\{0\leq x\leq v_{\sqrt{2}\,\xi}(\omega)^{2}\}}.
+\]
+
+\end_inset
+
+With the canonical semifinite trace induced by 
+\begin_inset Formula $\mathbb{P}$
+\end_inset
+
+ and Lebesgue measure we have 
+\begin_inset Formula $\operatorname{Tr}_{\mathcal{N}}(p)=\mathbb{E}v_{\sqrt{2}\,\xi}^{2}=1$
+\end_inset
+
+.
+ The translates 
+\begin_inset Formula $gpg^{*}$
+\end_inset
+
+ belong to 
+\begin_inset Formula $L^{\infty}(\Omega\times\mathbb{R}_{+})$
+\end_inset
+
+ and hence commute.
+ The canonical conditional expectation onto this algebra sends 
+\begin_inset Formula $a\in L(G)$
+\end_inset
+
+ to 
+\begin_inset Formula $\tau(a)1$
+\end_inset
+
+,
+ which gives 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:overlap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Since 
+\begin_inset Formula $gpg^{*}$
+\end_inset
+
+ is the indicator of the subgraph of 
+\begin_inset Formula $v_{\sqrt{2}\,\pi(g)\xi}^{2}$
+\end_inset
+
+,
+ 
+\begin_inset Formula 
+\[
+q_{g}=\mathbb{E}\min\{v_{\sqrt{2}\,\xi}^{2},v_{\sqrt{2}\,\pi(g)\xi}^{2}\}\leq\langle v_{\sqrt{2}\,\xi},v_{\sqrt{2}\,\pi(g)\xi}\rangle=e^{-\psi(g)}.
+\]
+
+\end_inset
+
+On the other hand,
+ by Cauchy–Schwarz,
+ 
+\begin_inset Formula 
+\begin{align*}
+1-q_{g} & =\tfrac{1}{2}\|v_{\sqrt{2}\,\xi}^{2}-v_{\sqrt{2}\,\pi(g)\xi}^{2}\|_{1}\\
+ & \leq\tfrac{1}{2}\|v_{\sqrt{2}\,\xi}-v_{\sqrt{2}\,\pi(g)\xi}\|_{2}\,\|v_{\sqrt{2}\,\xi}+v_{\sqrt{2}\,\pi(g)\xi}\|_{2}\\
+ & =\sqrt{1-e^{-2\psi(g)}}\leq\sqrt{2\psi(g)}.
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Proof of Proposition
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "prop:kernel"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+With 
+\begin_inset Formula $Y$
+\end_inset
+
+ and 
+\begin_inset Formula $r$
+\end_inset
+
+ as in Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:cuttrace"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ put 
+\begin_inset Formula $C=1+\sqrt{2}\,r\sum_{g\in Y}|g|_{F}$
+\end_inset
+
+.
+ Fix 
+\begin_inset Formula $K>0$
+\end_inset
+
+ and consider the weakly compact convex subset of 
+\begin_inset Formula $L^{2}(M)$
+\end_inset
+
+ given by 
+\begin_inset Formula 
+\[
+\mathcal{C}_{K}=\{X\in M:X\text{ is real},\ 0\leq X\leq P,\ \operatorname{Tr}_{G}(P-X)\leq C^{2}/K\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+We verify the hypothesis of Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:separate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ for 
+\begin_inset Formula $\mathcal{C}_{K}$
+\end_inset
+
+.
+ Given an orthogonal representation 
+\begin_inset Formula $\pi:G\to O(H)$
+\end_inset
+
+ and a vector 
+\begin_inset Formula $\xi\in H$
+\end_inset
+
+,
+ put 
+\begin_inset Formula $\psi(g)=\|\pi(g)\xi-\xi\|^{2}$
+\end_inset
+
+.
+ If 
+\begin_inset Formula $\sum_{g\in F}\psi(g)=0$
+\end_inset
+
+,
+ then 
+\begin_inset Formula $\xi$
+\end_inset
+
+ is 
+\begin_inset Formula $G$
+\end_inset
+
+-invariant and we can take 
+\begin_inset Formula $X=P$
+\end_inset
+
+.
+ Otherwise,
+ by homogeneity we may normalize 
+\begin_inset Formula $\xi$
+\end_inset
+
+ so that 
+\begin_inset Formula 
+\[
+\sum_{g\in F}\psi(g)=\frac{C^{2}}{K^{2}}.
+\]
+
+\end_inset
+
+Let 
+\begin_inset Formula $\mathcal{N}$
+\end_inset
+
+ and 
+\begin_inset Formula $p$
+\end_inset
+
+ be as in the proof of Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:exponential"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Then 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:overlap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds,
+ the translates of 
+\begin_inset Formula $p$
+\end_inset
+
+ commute and 
+\begin_inset Formula 
+\[
+q_{g}\leq e^{-\psi(g)},\qquad1-q_{g}\leq\sqrt{2\psi(g)}\leq\frac{\sqrt{2}\,C}{K}|g|_{F},
+\]
+
+\end_inset
+
+where the last inequality follows from the triangle inequality.
+\end_layout
+
+\begin_layout Proof
+Recall that 
+\begin_inset Formula $X\in M_{F}(L(G))$
+\end_inset
+
+ is determined by 
+\begin_inset Formula 
+\[
+\operatorname{Tr}_{G}(Xa)=(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})\big((P\wedge(1_{F}\otimes p))a\big),\qquad\forall a\in M_{F}(L(G)).
+\]
+
+\end_inset
+
+Coefficientwise complex conjugation on the Gaussian crossed product fixes 
+\begin_inset Formula $p$
+\end_inset
+
+ and,
+ since 
+\begin_inset Formula $\mathcal{J}$
+\end_inset
+
+ is real,
+ also 
+\begin_inset Formula $P$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $X$
+\end_inset
+
+ is real.
+ Since 
+\begin_inset Formula $\psi(g)\leq e^{\psi(g)}-1$
+\end_inset
+
+,
+ Lemmas
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:cutenergy"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:cuttrace"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ give 
+\begin_inset Formula 
+\[
+\sum_{g\in G}\psi(g)\mu_{X}(g)\leq\operatorname{Tr}_{G}(P-X)\leq\frac{\sqrt{2}\,Cr}{K}\sum_{g\in Y}|g|_{F}\leq\frac{C^{2}}{K}=K\sum_{h\in F}\psi(h).
+\]
+
+\end_inset
+
+Thus 
+\begin_inset Formula $X\in\mathcal{C}_{K}$
+\end_inset
+
+ and the required inequality holds.
+\end_layout
+
+\begin_layout Proof
+Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:separate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ now gives an 
+\begin_inset Formula $X_{K}\in\mathcal{C}_{K}$
+\end_inset
+
+ with 
+\begin_inset Formula $\mathcal{L}_{\mu_{X_{K}}}\leq K\mathcal{L}_{F}$
+\end_inset
+
+.
+ It remains to arrange that 
+\begin_inset Formula $A$
+\end_inset
+
+ has support 
+\begin_inset Formula $P$
+\end_inset
+
+.
+ Put 
+\begin_inset Formula $A=\sum_{n\geq1}2^{-n}X_{nK/2}$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula $A$
+\end_inset
+
+ is real,
+ 
+\begin_inset Formula $0\leq A\leq P$
+\end_inset
+
+ and by convexity 
+\begin_inset Formula 
+\[
+\mathcal{L}_{\mu_{A}}\leq\sum_{n\geq1}2^{-n}\mathcal{L}_{\mu_{X_{nK/2}}}\leq\sum_{n\geq1}2^{-n}(nK/2)\mathcal{L}_{F}=K\mathcal{L}_{F}.
+\]
+
+\end_inset
+
+The bound 
+\begin_inset Formula $\operatorname{Tr}_{G}(P-X_{nK/2})\leq2C^{2}/(nK)$
+\end_inset
+
+ gives 
+\begin_inset Formula $\operatorname{Tr}_{G}(P-A)\leq2C^{2}/K$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $\operatorname{supp}A\geq\operatorname{supp}X_{nK/2}\geq X_{nK/2}$
+\end_inset
+
+ for every 
+\begin_inset Formula $n$
+\end_inset
+
+,
+ the same bound gives 
+\begin_inset Formula $\operatorname{supp}A=P$
+\end_inset
+
+ on letting 
+\begin_inset Formula $n\to\infty$
+\end_inset
+
+.
+ This proves 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:kernelbound"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ with 
+\begin_inset Formula $C_{\mathcal{J}}=2C^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+We now apply Proposition
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "prop:kernel"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ to 
+\begin_inset Formula $\mathcal{J}$
+\end_inset
+
+ in 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:finite"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ with 
+\begin_inset Formula $K=1$
+\end_inset
+
+.
+ By 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:columns"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula $\mu_{A}(h)=\sum_{g\in F}|c(g)(h)|^{2}$
+\end_inset
+
+.
+ Thus 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:kernelbound"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:dimension"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ give the following.
+\end_layout
+
+\begin_layout Corollary
+\begin_inset CommandInset label
+LatexCommand label
+name "cor:cocycles"
+
+\end_inset
+
+ If 
+\begin_inset Formula $G$
+\end_inset
+
+ is infinite and finitely presented,
+ there exist real cocycles 
+\begin_inset Formula $(c_{j})_{j\in F}$
+\end_inset
+
+ satisfying 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ for which 
+\begin_inset Formula $A=(c_{j}(g))_{g,j\in F}\in M_{F}(L(G))$
+\end_inset
+
+ is positive and has rank 
+\begin_inset Formula $1+\beta_{1}^{(2)}(G)$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Section
+Integration of cocycles and the basic construction
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:sde"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In this section 
+\begin_inset Formula $G$
+\end_inset
+
+ is any group generated by a finite symmetric set 
+\begin_inset Formula $F$
+\end_inset
+
+ and 
+\begin_inset Formula 
+\[
+c=(c_{j})_{j\in J}:G\longrightarrow\ell^{2}(G,\mathbb{R}^{J})
+\]
+
+\end_inset
+
+is a cocycle for a finite multiple of 
+\begin_inset Formula $\lambda$
+\end_inset
+
+,
+ 
+\begin_inset Formula $1\leq|J|<\infty$
+\end_inset
+
+.
+ We shall use the identities 
+\begin_inset Formula 
+\begin{equation}
+c(g^{-1})(g^{-1}h)=-c(g)(h),\qquad\|c(g^{-1}h)\|^{2}=\|c(h)-c(g)\|^{2}.\label{eq:iden}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Theorem
+\begin_inset CommandInset label
+LatexCommand label
+name "thm:flow"
+
+\end_inset
+
+ Assume that 
+\begin_inset Formula $c$
+\end_inset
+
+ satisfies 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Let 
+\begin_inset Formula $(S_{j})_{j\in J}$
+\end_inset
+
+ be part of a countably infinite standard free semicircular family generating 
+\begin_inset Formula $L(\mathbb{F}_{\infty})$
+\end_inset
+
+.
+ There are trace preserving embeddings 
+\begin_inset Formula 
+\[
+\Phi_{t}:L(G)\longrightarrow L(G)*L(\mathbb{F}_{\infty}),\qquad t>0,
+\]
+
+\end_inset
+
+such that,
+ as 
+\begin_inset Formula $t\downarrow0$
+\end_inset
+
+,
+ 
+\begin_inset Formula 
+\begin{equation}
+\left\Vert \Phi_{t}(g)-g-\mathrm{i}\sqrt{t}\sum_{j}(\Delta(c_{j}(g))\#S_{j})g\right\Vert _{2}=O(t),\qquad g\in F.\label{eq:flow}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We divide the proof of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:flow"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ into three lemmas.
+ We first construct the unitaries 
+\begin_inset Formula $V_{g}(t)$
+\end_inset
+
+ without assuming 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $(\widetilde{S}_{h,j})_{h\in G,j\in J}$
+\end_inset
+
+ be freely independent free Brownian motions generating 
+\begin_inset Formula $\mathcal{W}_{t}$
+\end_inset
+
+ up to time 
+\begin_inset Formula $t$
+\end_inset
+
+.
+ For each 
+\begin_inset Formula $g$
+\end_inset
+
+ take the free unitary Brownian motion of speed 
+\begin_inset Formula $\|c(g)\|^{2}$
+\end_inset
+
+ given by 
+\begin_inset Formula 
+\[
+dV_{g}=\mathrm{i}\sum_{h,j}c_{j}(g)(h)\,d\widetilde{S}_{h,j}\,V_{g}-\tfrac{1}{2}\|c(g)\|^{2}V_{g}\,dt,\qquad V_{g}(0)=1.
+\]
+
+\end_inset
+
+Put 
+\begin_inset Formula 
+\[
+S_{h,j}(t)=\int_{0}^{t}V_{h}(s)^{*}\,d\widetilde{S}_{h,j}(s)\,V_{h}(s),\qquad\mathcal{B}_{t}=W^{*}(S_{h,j}(s):s\leq t,\ h\in G,\ j\in J).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:unitary"
+
+\end_inset
+
+ The 
+\begin_inset Formula $S_{h,j}$
+\end_inset
+
+ are freely independent free Brownian motions for the filtration 
+\begin_inset Formula $(\mathcal{W}_{t})_{t}$
+\end_inset
+
+.
+ There is a trace preserving action 
+\begin_inset Formula $\alpha$
+\end_inset
+
+ of 
+\begin_inset Formula $G$
+\end_inset
+
+ on 
+\begin_inset Formula $\bigvee_{t\geq0}\mathcal{W}_{t}$
+\end_inset
+
+ leaving each 
+\begin_inset Formula $\mathcal{W}_{t}$
+\end_inset
+
+ invariant such that 
+\begin_inset Formula 
+\[
+\alpha_{g}(S_{h,j})=S_{gh,j},\qquad V_{gh}(t)=V_{g}(t)\alpha_{g}(V_{h}(t)).
+\]
+
+\end_inset
+
+For each 
+\begin_inset Formula $t>0$
+\end_inset
+
+ the map 
+\begin_inset Formula $g\mapsto V_{g}(t)g$
+\end_inset
+
+ gives a trace preserving embedding of 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ into 
+\begin_inset Formula $\mathcal{W}_{t}\rtimes_{\alpha}G$
+\end_inset
+
+.
+ Moreover,
+ 
+\begin_inset Formula 
+\[
+\mathcal{B}_{t}\rtimes_{\alpha}G=L(G)*W^{*}(S_{e,j}(s):s\leq t,\ j\in J),
+\]
+
+\end_inset
+
+where the identification fixes 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ pointwise.
+\end_layout
+
+\begin_layout Proof
+The first assertion follows from freeness,
+ since conjugating each increment by a unitary in the past preserves the joint law of the increments and the past.
+\end_layout
+
+\begin_layout Proof
+For each 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ the same argument gives compatible trace preserving endomorphisms 
+\begin_inset Formula $\alpha_{g}$
+\end_inset
+
+ of the algebras 
+\begin_inset Formula $\mathcal{W}_{t}$
+\end_inset
+
+,
+ determined by 
+\begin_inset Formula 
+\[
+\alpha_{g}(d\widetilde{S}_{h,j})=V_{g}^{*}\,d\widetilde{S}_{gh,j}\,V_{g}.
+\]
+
+\end_inset
+
+By the free Itô formula 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BS"
+literal "false"
+
+\end_inset
+
+ and 
+\begin_inset Formula $c(gh)-c(g)=\lambda_{g}c(h)$
+\end_inset
+
+,
+ the process 
+\begin_inset Formula $V_{g}^{*}V_{gh}$
+\end_inset
+
+ satisfies the equation for 
+\begin_inset Formula $V_{h}$
+\end_inset
+
+ with 
+\begin_inset Formula $d\widetilde{S}_{h',j}$
+\end_inset
+
+ replaced by 
+\begin_inset Formula $\alpha_{g}(d\widetilde{S}_{h',j})$
+\end_inset
+
+.
+ Uniqueness for this linear equation gives 
+\begin_inset Formula $\alpha_{g}(V_{h})=V_{g}^{*}V_{gh}$
+\end_inset
+
+.
+ Substituting in the defining formulas gives 
+\begin_inset Formula $\alpha_{g}\alpha_{h}=\alpha_{gh}$
+\end_inset
+
+ and 
+\begin_inset Formula $\alpha_{g}(S_{h,j})=S_{gh,j}$
+\end_inset
+
+.
+ In particular,
+\begin_inset Formula 
+\[
+\tau(V_{g}(t)^{*}V_{h}(t))=\tau(V_{g^{-1}h}(t))=e^{-t\|c(g^{-1}h)\|^{2}/2}.
+\]
+
+\end_inset
+
+It follows that the map 
+\begin_inset Formula $g\mapsto V_{g}(t)g\in\mathcal{W}_{t}\rtimes_{\alpha}G$
+\end_inset
+
+ is a unitary representation of 
+\begin_inset Formula $G$
+\end_inset
+
+,
+ and 
+\begin_inset Formula $\tau(V_{g}(t)g)=0$
+\end_inset
+
+ for 
+\begin_inset Formula $g\ne e$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $S_{h,j}=hS_{e,j}h^{*}$
+\end_inset
+
+,
+ the 
+\begin_inset Formula $G$
+\end_inset
+
+-translates of 
+\begin_inset Formula $W^{*}(S_{e,j}(s):s\leq t,\ j\in J)$
+\end_inset
+
+ are freely independent and generate 
+\begin_inset Formula $\mathcal{B}_{t}$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ and 
+\begin_inset Formula $W^{*}(S_{e,j}(s):s\leq t,\ j\in J)$
+\end_inset
+
+ are free and generate 
+\begin_inset Formula $\mathcal{B}_{t}\rtimes_{\alpha}G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+To prove Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:flow"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ we would like to take 
+\begin_inset Formula $\Phi_{t}(g)=V_{g}(t)g$
+\end_inset
+
+.
+ The 
+\begin_inset Formula $S_{h,j}$
+\end_inset
+
+ are freely independent free Brownian motions,
+ but a priori 
+\begin_inset Formula $\mathcal{B}_{t}$
+\end_inset
+
+ could be a proper subalgebra of 
+\begin_inset Formula $\mathcal{W}_{t}$
+\end_inset
+
+.
+ If 
+\begin_inset Formula $V_{g}(t)\notin\mathcal{B}_{t}$
+\end_inset
+
+,
+ then 
+\begin_inset Formula $V_{g}(t)g$
+\end_inset
+
+ lies outside the free product in Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:unitary"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ since 
+\begin_inset Formula $(\mathcal{B}_{t}\rtimes_{\alpha}G)\cap\mathcal{W}_{t}=\mathcal{B}_{t}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Recall that 
+\begin_inset Formula $\mu(h)=\sum_{g\in F}|c(g)(h)|^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+We shall use the following estimate twice,
+ first with 
+\begin_inset Formula $\mathcal{D}=\mathcal{B}_{t}$
+\end_inset
+
+ to identify the two filtrations and then with 
+\begin_inset Formula $\mathcal{D}=\mathbb{C}1$
+\end_inset
+
+ to prove 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:rotation"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:jones"
+
+\end_inset
+
+ Assume that 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds.
+ Let 
+\begin_inset Formula $t\geq0$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{D}\subset\mathcal{W}_{t}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\alpha$
+\end_inset
+
+-invariant von Neumann subalgebra.
+ Then the function 
+\begin_inset Formula $g\mapsto\operatorname{dist}_{2}(V_{g}(t),\mathcal{D})^{2}$
+\end_inset
+
+ is symmetric and satisfies 
+\begin_inset Formula 
+\begin{equation}
+\sum_{g\in G}\mu(g)\operatorname{dist}_{2}(V_{g}(t),\mathcal{D})^{2}\leq K\sum_{h\in F}\operatorname{dist}_{2}(V_{h}(t),\mathcal{D})^{2}.\label{eq:jones}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+The action 
+\begin_inset Formula $\alpha$
+\end_inset
+
+ extends to the basic construction 
+\begin_inset Formula $\langle\mathcal{W}_{t},e_{\mathcal{D}}\rangle$
+\end_inset
+
+ for 
+\begin_inset Formula $\mathcal{D}\subset\mathcal{W}_{t}$
+\end_inset
+
+,
+ fixing the Jones projection 
+\begin_inset Formula $e_{\mathcal{D}}$
+\end_inset
+
+ and preserving the canonical trace 
+\begin_inset Formula $\operatorname{Tr}$
+\end_inset
+
+.
+ By the identity for 
+\begin_inset Formula $V_{gh}$
+\end_inset
+
+ in Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:unitary"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula 
+\[
+\rho_{t,\mathcal{D}}(g)T=V_{g}(t)\alpha_{g}(T)V_{g}(t)^{*}
+\]
+
+\end_inset
+
+defines a unitary representation on 
+\begin_inset Formula $L^{2}(\langle\mathcal{W}_{t},e_{\mathcal{D}}\rangle,\operatorname{Tr})$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $e_{\mathcal{D}}V_{g}(t)e_{\mathcal{D}}=E_{\mathcal{D}}(V_{g}(t))e_{\mathcal{D}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\operatorname{Tr}(xe_{\mathcal{D}})=\tau(x)$
+\end_inset
+
+ for 
+\begin_inset Formula $x\in\mathcal{W}_{t}$
+\end_inset
+
+,
+ 
+\begin_inset Formula 
+\begin{align*}
+\tfrac{1}{2}\|\rho_{t,\mathcal{D}}(g)e_{\mathcal{D}}-e_{\mathcal{D}}\|_{2,\operatorname{Tr}}^{2} & =1-\langle\rho_{t,\mathcal{D}}(g)e_{\mathcal{D}},e_{\mathcal{D}}\rangle_{\operatorname{Tr}}\\
+ & =1-\|E_{\mathcal{D}}(V_{g}(t))\|_{2}^{2}=\operatorname{dist}_{2}(V_{g}(t),\mathcal{D})^{2}.
+\end{align*}
+
+\end_inset
+
+This proves symmetry.
+ Applying 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ to 
+\begin_inset Formula $e_{\mathcal{D}}$
+\end_inset
+
+ in this representation gives 
+\begin_inset Formula 
+\[
+\tfrac{1}{2}\sum_{g\in G}\mu(g)\|\rho_{t,\mathcal{D}}(g)e_{\mathcal{D}}-e_{\mathcal{D}}\|_{2,\operatorname{Tr}}^{2}\leq\tfrac{K}{2}\sum_{h\in F}\|\rho_{t,\mathcal{D}}(h)e_{\mathcal{D}}-e_{\mathcal{D}}\|_{2,\operatorname{Tr}}^{2},
+\]
+
+\end_inset
+
+which is precisely 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:jones"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:ident"
+
+\end_inset
+
+ Equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ implies that 
+\begin_inset Formula $\mathcal{B}_{t}=\mathcal{W}_{t}$
+\end_inset
+
+ for every 
+\begin_inset Formula $t\geq0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Put 
+\begin_inset Formula 
+\[
+X_{g}(t)=E_{\mathcal{B}_{t}}V_{g}(t),\qquad q_{t}(g)=\|V_{g}(t)-X_{g}(t)\|_{2}^{2}=1-\|X_{g}(t)\|_{2}^{2}.
+\]
+
+\end_inset
+
+We shall show that 
+\begin_inset Formula $q_{t}(g)=0$
+\end_inset
+
+ for every 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ and 
+\begin_inset Formula $t\geq0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Since 
+\begin_inset Formula $d\widetilde{S}_{h,j}=V_{h}\,dS_{h,j}\,V_{h}^{*}$
+\end_inset
+
+ and 
+\begin_inset Formula $V_{h}^{*}V_{g}=\alpha_{h}(V_{h^{-1}g})$
+\end_inset
+
+,
+ projecting the integral equation for 
+\begin_inset Formula $V_{g}$
+\end_inset
+
+ onto 
+\begin_inset Formula $\mathcal{B}_{t}$
+\end_inset
+
+ gives 
+\begin_inset Formula 
+\begin{equation}
+X_{g}(t)=e^{-t\|c(g)\|^{2}/2}1+\mathrm{i}\sum_{h,j}c_{j}(g)(h)\int_{0}^{t}e^{-(t-s)\|c(g)\|^{2}/2}X_{h}(s)\,dS_{h,j}(s)\,\alpha_{h}(X_{h^{-1}g}(s)).\label{eq:projected}
+\end{equation}
+
+\end_inset
+
+Indeed,
+ for 
+\begin_inset Formula $D,D'\in\mathcal{W}_{s}$
+\end_inset
+
+ and an increment 
+\begin_inset Formula $\delta S_{h,j}$
+\end_inset
+
+ in 
+\begin_inset Formula $(s,t]$
+\end_inset
+
+,
+ freeness implies
+\begin_inset Formula 
+\[
+E_{\mathcal{B}_{t}}(D)=E_{\mathcal{B}_{s}}(D),\qquad E_{\mathcal{B}_{t}}(D\,\delta S_{h,j}\,D')=E_{\mathcal{B}_{s}}(D)\,\delta S_{h,j}\,E_{\mathcal{B}_{s}}(D').
+\]
+
+\end_inset
+
+Applying these identities to step-function approximations and using the equivariance of 
+\begin_inset Formula $E_{\mathcal{B}_{s}}$
+\end_inset
+
+ and the free Itô isometry,
+ we obtain 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:projected"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Applying the free Itô isometry to the difference between the integral equation for 
+\begin_inset Formula $V_{g}$
+\end_inset
+
+ and its projection 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:projected"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ gives 
+\begin_inset Formula 
+\begin{align}
+q_{t}(g) & =\int_{0}^{t}e^{-(t-s)\|c(g)\|^{2}}\sum_{h}|c(g)(h)|^{2}\big[1-(1-q_{s}(h))(1-q_{s}(h^{-1}g))\big]\,ds\nonumber \\
+ & \leq\int_{0}^{t}\sum_{h}|c(g)(h)|^{2}\big(q_{s}(h)+q_{s}(h^{-1}g)\big)\,ds.\label{eq:split}
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+By Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:jones"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ with 
+\begin_inset Formula $\mathcal{D}=\mathcal{B}_{t}$
+\end_inset
+
+,
+ the function 
+\begin_inset Formula $q_{t}(g)=\operatorname{dist}_{2}(V_{g}(t),\mathcal{B}_{t})^{2}$
+\end_inset
+
+ is symmetric.
+ Put 
+\begin_inset Formula $D(t)=\sum_{g\in F}q_{t}(g)$
+\end_inset
+
+.
+ Summing 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:split"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ over 
+\begin_inset Formula $g\in F$
+\end_inset
+
+ gives 
+\begin_inset Formula 
+\begin{align*}
+D(t) & \leq\int_{0}^{t}\sum_{g\in F,h\in G}|c(g)(h)|^{2}\big(q_{s}(h)+q_{s}(h^{-1}g)\big)\,ds\\
+ & =2\int_{0}^{t}\sum_{h}\mu(h)q_{s}(h)\,ds\leq2K\int_{0}^{t}D(s)\,ds.
+\end{align*}
+
+\end_inset
+
+The first equality follows from 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:iden"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and the symmetry of 
+\begin_inset Formula $F$
+\end_inset
+
+ and 
+\begin_inset Formula $q_{s}$
+\end_inset
+
+,
+ and the last inequality from 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:jones"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ The integral form of Gronwall's inequality now gives 
+\begin_inset Formula $D(t)=0$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $V_{h}(t)\in\mathcal{B}_{t}$
+\end_inset
+
+ for every 
+\begin_inset Formula $h\in F$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $\mathcal{B}_{t}$
+\end_inset
+
+ is 
+\begin_inset Formula $\alpha$
+\end_inset
+
+-invariant,
+ the identity 
+\begin_inset Formula $V_{gh}(t)=V_{g}(t)\alpha_{g}(V_{h}(t))$
+\end_inset
+
+ gives 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:recover"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ by induction on word length.
+ Finally,
+ 
+\begin_inset Formula $d\widetilde{S}_{h,j}=V_{h}\,dS_{h,j}\,V_{h}^{*}$
+\end_inset
+
+ gives 
+\begin_inset Formula $\mathcal{W}_{t}=\mathcal{B}_{t}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Proof of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:flow"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Fix 
+\begin_inset Formula $t>0$
+\end_inset
+
+.
+ By Lemmas
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:unitary"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:ident"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ we may identify 
+\begin_inset Formula $\mathcal{W}_{t}\rtimes_{\alpha}G$
+\end_inset
+
+ with 
+\begin_inset Formula $L(G)*L(\mathbb{F}_{\infty})$
+\end_inset
+
+,
+ fixing 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ pointwise and sending 
+\begin_inset Formula $t^{-1/2}S_{e,j}(t)$
+\end_inset
+
+ to 
+\begin_inset Formula $S_{j}$
+\end_inset
+
+.
+ Indeed,
+ extend the orthonormal family 
+\begin_inset Formula $(t^{-1/2}\mathbf{1}_{[0,t]}\otimes e_{j})_{j\in J}$
+\end_inset
+
+ to an orthonormal basis of 
+\begin_inset Formula $L^{2}([0,t];\mathbb{R}^{J})$
+\end_inset
+
+.
+ Under this identification put 
+\begin_inset Formula $\Phi_{t}(g)=V_{g}(t)g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Since 
+\begin_inset Formula $\|V_{g}(s)-1\|_{2}^{2}=2(1-e^{-s\|c(g)\|^{2}/2})\leq s\|c(g)\|^{2}$
+\end_inset
+
+,
+ the equation for 
+\begin_inset Formula $V_{g}$
+\end_inset
+
+ and the free Itô isometry give 
+\begin_inset Formula 
+\[
+\Phi_{t}(g)=g+\mathrm{i}\sum_{h,j}c_{j}(g)(h)\widetilde{S}_{h,j}(t)g+O(t)\quad\text{in }L^{2},\qquad g\in F.
+\]
+
+\end_inset
+
+Indeed,
+ the drift has norm at most 
+\begin_inset Formula $t\|c(g)\|^{2}/2$
+\end_inset
+
+ and the squared 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-norm of the stochastic remainder is 
+\begin_inset Formula $\|c(g)\|^{2}\int_{0}^{t}\|V_{g}(s)-1\|_{2}^{2}\,ds$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Since 
+\begin_inset Formula $S_{h,j}(t)=\sqrt{t}\,hS_{j}h^{*}$
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:flow"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ is equivalent to the same estimate with 
+\begin_inset Formula $S_{h,j}(t)$
+\end_inset
+
+ in place of 
+\begin_inset Formula $\widetilde{S}_{h,j}(t)$
+\end_inset
+
+.
+ It is therefore sufficient to show that
+\begin_inset Formula 
+\[
+\varepsilon_{g}(t)=\left\Vert \sum_{h,j}c_{j}(g)(h)\big(\widetilde{S}_{h,j}(t)-S_{h,j}(t)\big)\right\Vert _{2}=O(t),\qquad g\in F.
+\]
+
+\end_inset
+
+Since 
+\begin_inset Formula $\tau(d\widetilde{S}_{h,j}\,dS_{h,j})=|\tau(V_{h})|^{2}\,dt$
+\end_inset
+
+ and 
+\begin_inset Formula $\operatorname{dist}_{2}(V_{h}(s),\mathbb{C}1)^{2}=1-|\tau(V_{h}(s))|^{2}=1-e^{-s\|c(h)\|^{2}}$
+\end_inset
+
+,
+ the free Itô isometry and Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:jones"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ with 
+\begin_inset Formula $\mathcal{D}=\mathbb{C}1$
+\end_inset
+
+ give 
+\begin_inset Formula 
+\begin{align*}
+\sum_{g\in F}\varepsilon_{g}(t)^{2} & =2\int_{0}^{t}\sum_{h}\mu(h)\operatorname{dist}_{2}(V_{h}(s),\mathbb{C}1)^{2}\,ds\\
+ & \leq2K\int_{0}^{t}\sum_{g\in F}(1-e^{-s\|c(g)\|^{2}})\,ds\leq Kt^{2}\sum_{g\in F}\|c(g)\|^{2},
+\end{align*}
+
+\end_inset
+
+as claimed.
+\end_layout
+
+\begin_layout Remark
+Consider the continuous-time Markov process on finite sequences in 
+\begin_inset Formula $G$
+\end_inset
+
+ in which each entry 
+\begin_inset Formula $g$
+\end_inset
+
+ splits into 
+\begin_inset Formula $(h,h^{-1}g)$
+\end_inset
+
+ at rate 
+\begin_inset Formula $|c(g)(h)|^{2}$
+\end_inset
+
+,
+ with independent Poisson clocks.
+ Each split preserves the ordered product.
+ Deleting identity entries and suppressing splits that insert them gives Dąbrowski's chain 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Notation~40 and Corollary~41"
+key "D"
+literal "false"
+
+\end_inset
+
+.
+ Under 
+\begin_inset Formula $\mathbb{P}_{g}$
+\end_inset
+
+ the process starts at 
+\begin_inset Formula $(g)$
+\end_inset
+
+.
+ Let 
+\begin_inset Formula $J_{t}$
+\end_inset
+
+ count the splits by time 
+\begin_inset Formula $t$
+\end_inset
+
+,
+ with 
+\begin_inset Formula $J_{t}=\infty$
+\end_inset
+
+ in case of explosion.
+\end_layout
+
+\begin_layout Remark
+For 
+\begin_inset Formula $n\geq0$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\mathbb{P}_{g}(J_{t}=n)$
+\end_inset
+
+ is the squared 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-norm of the component of 
+\begin_inset Formula $X_{g}(t)$
+\end_inset
+
+ in the 
+\begin_inset Formula $n$
+\end_inset
+
+-th Wigner chaos of 
+\begin_inset Formula $(S_{h,j})_{h,j}$
+\end_inset
+
+ (see 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BS"
+literal "false"
+
+\end_inset
+
+).
+ Indeed,
+ in 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:projected"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ the constant term has squared norm 
+\begin_inset Formula $e^{-t\|c(g)\|^{2}}$
+\end_inset
+
+,
+ the probability of no split.
+ If 
+\begin_inset Formula $A,B\in L^{2}(\mathcal{B}_{s})$
+\end_inset
+
+ belong to the Wigner chaoses of degrees 
+\begin_inset Formula $a$
+\end_inset
+
+ and 
+\begin_inset Formula $b$
+\end_inset
+
+,
+ respectively,
+ the increment 
+\begin_inset Formula $A\,dS_{h,j}(s)\,B$
+\end_inset
+
+ gives a component of degree 
+\begin_inset Formula $a+1+b$
+\end_inset
+
+ with the latest time 
+\begin_inset Formula $s$
+\end_inset
+
+ in position 
+\begin_inset Formula $a+1$
+\end_inset
+
+.
+ Different positions give orthogonal contributions.
+ Since 
+\begin_inset Formula $\alpha_{h}$
+\end_inset
+
+ preserves each chaos,
+ the Itô isometry gives the same recursion for the squared norms of the chaos components as conditioning on the first split at time 
+\begin_inset Formula $t-s$
+\end_inset
+
+ gives for 
+\begin_inset Formula $\mathbb{P}_{g}(J_{t}=n)$
+\end_inset
+
+.
+ Summing over 
+\begin_inset Formula $n$
+\end_inset
+
+,
+ we obtain 
+\begin_inset Formula 
+\[
+\|E_{\mathcal{B}_{t}}(V_{g}(t))\|_{2}^{2}=\mathbb{P}_{g}(J_{t}<\infty).
+\]
+
+\end_inset
+
+Thus,
+ (without relying on 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:estimate"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+),
+ 
+\begin_inset Formula 
+\begin{equation}
+\mathbb{P}_{g}(J_{t}=\infty)=q_{t}(g)=\operatorname{dist}_{2}(V_{g}(t),\mathcal{B}_{t})^{2}.\label{eq:survive}
+\end{equation}
+
+\end_inset
+
+In particular,
+ 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:recover"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ is equivalent to nonexplosion for every initial 
+\begin_inset Formula $g\in G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Proof of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:pack"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Given the results of 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+S
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:sde"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:main"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ can be deduced from 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~16"
+key "Lower"
+literal "false"
+
+\end_inset
+
+.
+ For completeness,
+ we give a self-contained proof using the following packing estimate.
+\end_layout
+
+\begin_layout Proposition
+\begin_inset CommandInset label
+LatexCommand label
+name "prop:packing"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $X=(X_{i})_{i=1}^{n}$
+\end_inset
+
+ be a self-adjoint tuple such that 
+\begin_inset Formula $M=W^{*}(X)$
+\end_inset
+
+ embeds trace preservingly into 
+\begin_inset Formula $R^{\omega}$
+\end_inset
+
+.
+ Put 
+\begin_inset Formula $B=M\mathbin{\overline{\otimes}}M^{\mathrm{op}}$
+\end_inset
+
+ with its product trace 
+\begin_inset Formula $\tau_{B}$
+\end_inset
+
+.
+ Let 
+\begin_inset Formula $S=(S_{j})_{j\geq1}$
+\end_inset
+
+ be a standard free semicircular family free from 
+\begin_inset Formula $M$
+\end_inset
+
+.
+ For 
+\begin_inset Formula $T\in M_{n\times\ell}(B)$
+\end_inset
+
+ put 
+\begin_inset Formula $V_{i}=\sum_{j=1}^{\ell}T_{i,j}\#S_{j}$
+\end_inset
+
+.
+ Suppose that for some 
+\begin_inset Formula $C<\infty$
+\end_inset
+
+ and every sufficiently small 
+\begin_inset Formula $\varepsilon>0$
+\end_inset
+
+ there is a self-adjoint tuple 
+\begin_inset Formula $Y_{\varepsilon}\in W^{*}(X,S)^{n}$
+\end_inset
+
+ with the same joint law as 
+\begin_inset Formula $X$
+\end_inset
+
+ and
+\begin_inset Formula 
+\[
+\|Y_{\varepsilon}-X-\varepsilon V\|_{2}\leq C\varepsilon^{2}.
+\]
+
+\end_inset
+
+Then
+\begin_inset Formula 
+\[
+\delta_{0}(X)\geq\dim_{B}\overline{\sum_{i=1}^{n}MV_{i}M}^{\,L^{2}}=\operatorname{rank}_{B}T.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+By freeness the map 
+\begin_inset Formula $(b_{j})_{j=1}^{\ell}\mapsto\sum_{j=1}^{\ell}b_{j}\#S_{j}$
+\end_inset
+
+ is an isometry from 
+\begin_inset Formula $L^{2}(B)^{\ell}$
+\end_inset
+
+ onto the closed 
+\begin_inset Formula $M$
+\end_inset
+
+-bimodule generated by 
+\begin_inset Formula $S_{1},\ldots,S_{\ell}$
+\end_inset
+
+.
+ It identifies the closed bimodule generated by the 
+\begin_inset Formula $V_{i}$
+\end_inset
+
+ with the closed left 
+\begin_inset Formula $B$
+\end_inset
+
+-span of the rows of 
+\begin_inset Formula $T$
+\end_inset
+
+,
+ of dimension 
+\begin_inset Formula $(\operatorname{Tr}\otimes\tau_{B})(\operatorname{supp}|T|)=\operatorname{rank}_{B}T$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Fix 
+\begin_inset Formula $R_{0}>\max\{2,\|X_{1}\|,\ldots,\|X_{n}\|\}$
+\end_inset
+
+.
+ Denote by 
+\begin_inset Formula $\operatorname{tr}_{N}$
+\end_inset
+
+ the normalized trace on 
+\begin_inset Formula $N\times N$
+\end_inset
+
+ matrices.
+ For 
+\begin_inset Formula $m\in\mathbb{N}$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma>0$
+\end_inset
+
+ let 
+\begin_inset Formula 
+\[
+\Gamma_{R_{0}}(X;m,N,\gamma)=\bigcap_{k=1}^{m}\ \bigcap_{\substack{p\ \mathrm{monomial}\\
+\deg p=k
+}
+}\left\{ x\in(M_{N}(\mathbb{C})_{\mathrm{sa}})_{\|\cdot\|\leq R_{0}}^{n}:\left|\operatorname{tr}_{N}(p(x))-\tau(p(X))\right|<\gamma\right\} 
+\]
+
+\end_inset
+
+be Voiculescu's microstate space.
+ Following 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Definition~2.1"
+key "Jung"
+literal "false"
+
+\end_inset
+
+,
+ write 
+\begin_inset Formula $P_{a}(E)$
+\end_inset
+
+ for the maximum number of pairwise disjoint open balls of radius 
+\begin_inset Formula $a$
+\end_inset
+
+ with centers in 
+\begin_inset Formula $E$
+\end_inset
+
+,
+ using the norm 
+\begin_inset Formula $\|x\|_{2}=(\sum_{i}\operatorname{tr}_{N}(x_{i}^{2}))^{1/2}$
+\end_inset
+
+.
+ Put
+\begin_inset Formula 
+\[
+\mathbb{P}_{a,R_{0}}(X)=\inf_{m\in\mathbb{N},\,\gamma>0}\limsup_{N\to\infty}N^{-2}\log P_{a}(\Gamma_{R_{0}}(X;m,N,\gamma)).
+\]
+
+\end_inset
+
+By Jung's packing formula 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Remark~2.3 and Corollary~2.4"
+key "Jung"
+literal "false"
+
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+\delta_{0}(X)=\limsup_{a\downarrow0}\frac{\mathbb{P}_{a,R_{0}}(X)}{|\log a|}.
+\]
+
+\end_inset
+
+By embeddability,
+ 
+\begin_inset Formula $0\leq\delta_{0}(X)\leq n$
+\end_inset
+
+.
+ It suffices to show that for each 
+\begin_inset Formula $0<d<\operatorname{rank}_{B}T$
+\end_inset
+
+ there are 
+\begin_inset Formula $b,c>0$
+\end_inset
+
+ such that for all sufficiently small 
+\begin_inset Formula $\varepsilon$
+\end_inset
+
+,
+\begin_inset Formula 
+\begin{equation}
+\mathbb{P}_{\varepsilon^{2},R_{0}}(X)\geq\mathbb{P}_{b\varepsilon,R_{0}}(X)+d\log(c/\varepsilon).\label{eq:packing}
+\end{equation}
+
+\end_inset
+
+Indeed,
+ since 
+\begin_inset Formula $|\log(b\varepsilon)|\sim\log(c/\varepsilon)\sim|\log\varepsilon|$
+\end_inset
+
+ as 
+\begin_inset Formula $\varepsilon\downarrow0$
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+2\delta_{0}(X)=\limsup_{\varepsilon\downarrow0}\frac{\mathbb{P}_{\varepsilon^{2},R_{0}}(X)}{|\log\varepsilon|}\geq\limsup_{\varepsilon\downarrow0}\frac{\mathbb{P}_{b\varepsilon,R_{0}}(X)}{|\log\varepsilon|}+d=\delta_{0}(X)+d,
+\]
+
+\end_inset
+
+whence 
+\begin_inset Formula $\delta_{0}(X)\geq d$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Choose 
+\begin_inset Formula $\lambda>0$
+\end_inset
+
+ so that 
+\begin_inset Formula $e_{T}=\mathbf{1}_{(2\lambda,\infty)}(|T|)$
+\end_inset
+
+ satisfies 
+\begin_inset Formula $(\operatorname{Tr}\otimes\tau_{B})(e_{T})>d$
+\end_inset
+
+.
+ Choose a matrix 
+\begin_inset Formula $Q=Q_{\varepsilon}$
+\end_inset
+
+ of polynomial tensors in 
+\begin_inset Formula $X$
+\end_inset
+
+ with 
+\begin_inset Formula $\|Q(X)-T\|_{2}<\varepsilon$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $V$
+\end_inset
+
+ is the 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-limit of 
+\begin_inset Formula $(Y_{\varepsilon}-X)/\varepsilon$
+\end_inset
+
+,
+ it is self-adjoint.
+ Thus each entry of 
+\begin_inset Formula $T$
+\end_inset
+
+ is fixed by the conjugate linear involution 
+\begin_inset Formula $a\otimes b^{\mathrm{op}}\mapsto b\otimes a^{\mathrm{op}}$
+\end_inset
+
+.
+ Symmetrizing 
+\begin_inset Formula $Q$
+\end_inset
+
+ entrywise,
+ we may therefore assume that 
+\begin_inset Formula $Q(x)\#H$
+\end_inset
+
+ is self-adjoint for all self-adjoint 
+\begin_inset Formula $x,H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Put 
+\begin_inset Formula $e_{Q}=\mathbf{1}_{(\lambda,\infty)}(|Q(X)|)$
+\end_inset
+
+ and 
+\begin_inset Formula $e_{0}=e_{T}\wedge(1-e_{Q})$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $\lambda\|e_{0}\|_{2}\leq\|(T-Q(X))e_{0}\|_{2}<\varepsilon$
+\end_inset
+
+,
+ we have for small 
+\begin_inset Formula $\varepsilon$
+\end_inset
+
+
+\begin_inset Formula 
+\[
+(\operatorname{Tr}\otimes\tau_{B})(e_{Q})\geq(\operatorname{Tr}\otimes\tau_{B})(e_{T})-\|e_{0}\|_{2}^{2}\geq(\operatorname{Tr}\otimes\tau_{B})(e_{T})-\varepsilon^{2}/\lambda^{2}>d.
+\]
+
+\end_inset
+
+It follows that for sufficiently accurate microstates 
+\begin_inset Formula $x$
+\end_inset
+
+ of 
+\begin_inset Formula $X$
+\end_inset
+
+,
+ the real linear map
+\begin_inset Formula 
+\[
+Q_{x}:(M_{N}(\mathbb{C})_{\mathrm{sa}})^{\ell}\longrightarrow(M_{N}(\mathbb{C})_{\mathrm{sa}})^{n},\qquad H\longmapsto Q(x)\#H
+\]
+
+\end_inset
+
+has at least 
+\begin_inset Formula $dN^{2}$
+\end_inset
+
+ singular values greater than 
+\begin_inset Formula $\lambda$
+\end_inset
+
+.
+ Indeed,
+ for fixed 
+\begin_inset Formula $Q$
+\end_inset
+
+ the moments of 
+\begin_inset Formula $Q_{x}^{*}Q_{x}$
+\end_inset
+
+ with respect to 
+\begin_inset Formula $N^{-2}\operatorname{Tr}$
+\end_inset
+
+ converge to those of 
+\begin_inset Formula $Q(X)^{*}Q(X)$
+\end_inset
+
+ as 
+\begin_inset Formula $x$
+\end_inset
+
+ tends to 
+\begin_inset Formula $X$
+\end_inset
+
+ in moments.
+ To see this,
+ complexify 
+\begin_inset Formula $Q_{x}$
+\end_inset
+
+ and use the fact that the normalized trace of 
+\begin_inset Formula $y\mapsto ayb^{*}$
+\end_inset
+
+ on 
+\begin_inset Formula $M_{N}(\mathbb{C})$
+\end_inset
+
+ is 
+\begin_inset Formula $\operatorname{tr}_{N}(a)\operatorname{tr}_{N}(b^{*})$
+\end_inset
+
+.
+ Since the cutoff bounds 
+\begin_inset Formula $\|Q_{x}\|$
+\end_inset
+
+ for fixed 
+\begin_inset Formula $Q$
+\end_inset
+
+,
+ the spectral measures of 
+\begin_inset Formula $|Q_{x}|$
+\end_inset
+
+ converge weakly to that of 
+\begin_inset Formula $|Q(X)|$
+\end_inset
+
+.
+ The assertion follows by considering the open interval 
+\begin_inset Formula $(\lambda,\infty)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+For each 
+\begin_inset Formula $N$
+\end_inset
+
+ let 
+\begin_inset Formula $(H_{j})_{j\geq1}$
+\end_inset
+
+ be independent 
+\begin_inset Formula $N\times N$
+\end_inset
+
+ GUE matrices normalized by 
+\begin_inset Formula $\mathbb{E}\operatorname{tr}_{N}(H_{j}^{2})=1$
+\end_inset
+
+.
+ The tuple 
+\begin_inset Formula $H=(H_{1},\ldots,H_{\ell})$
+\end_inset
+
+ has covariance 
+\begin_inset Formula $N^{-2}I$
+\end_inset
+
+ in the above norm.
+ Projecting onto 
+\begin_inset Formula $p=\lceil dN^{2}\rceil$
+\end_inset
+
+ of the corresponding left singular directions and bounding the Gaussian density by its maximum gives,
+ for every center 
+\begin_inset Formula $z$
+\end_inset
+
+ and radius 
+\begin_inset Formula $r>0$
+\end_inset
+
+,
+\begin_inset Formula 
+\[
+\Pr(\|Q_{x}H-z\|_{2}\leq r)\leq\left(\frac{N}{\lambda\sqrt{2\pi}}\right)^{p}\frac{\pi^{p/2}r^{p}}{\Gamma(1+p/2)}\leq\left(\frac{\sqrt{e}\,r}{\lambda\sqrt{d}}\right)^{p}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Fix 
+\begin_inset Formula $m\in\mathbb{N}$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma>0$
+\end_inset
+
+.
+ We claim that for some 
+\begin_inset Formula $r\geq\ell$
+\end_inset
+
+ and all 
+\begin_inset Formula $N\geq r$
+\end_inset
+
+,
+ each 
+\begin_inset Formula $(x,H_{1},\ldots,H_{r})\in\Gamma_{R_{0}}(X,S_{1},\ldots,S_{r};r,N,1/r)$
+\end_inset
+
+ admits 
+\begin_inset Formula $y\in\Gamma_{R_{0}}(X;m,N,\gamma)$
+\end_inset
+
+ such that
+\begin_inset Formula 
+\[
+\|y-x-\varepsilon Q_{x}H\|_{2}\leq(C+2)\varepsilon^{2},\qquad\|y-x\|_{2}\leq L\varepsilon,\qquad L=\|V\|_{2}+2.
+\]
+
+\end_inset
+
+Otherwise,
+ for each 
+\begin_inset Formula $r\geq\ell$
+\end_inset
+
+ choose a counterexample 
+\begin_inset Formula $(x^{(r)},H_{1}^{(r)},\ldots,H_{r}^{(r)})$
+\end_inset
+
+ of size 
+\begin_inset Formula $N_{r}\geq r$
+\end_inset
+
+,
+ setting 
+\begin_inset Formula $H_{j}^{(r)}=0$
+\end_inset
+
+ for 
+\begin_inset Formula $j>r$
+\end_inset
+
+.
+ Fix a free ultrafilter 
+\begin_inset Formula $\omega$
+\end_inset
+
+.
+ The map 
+\begin_inset Formula $X\mapsto(x^{(r)})_{\omega},\quad S_{j}\mapsto(H_{j}^{(r)})_{\omega}$
+\end_inset
+
+ then gives a trace-preserving embedding 
+\begin_inset Formula $W^{*}(X,S)\hookrightarrow\prod_{\omega}M_{N_{r}}(\mathbb{C})$
+\end_inset
+
+ into the tracial ultraproduct of matrices.
+ Since 
+\begin_inset Formula $Y_{\varepsilon}$
+\end_inset
+
+ has the same law as 
+\begin_inset Formula $X$
+\end_inset
+
+,
+ we may represent its image by self-adjoint tuples 
+\begin_inset Formula $y^{(r)}$
+\end_inset
+
+ with 
+\begin_inset Formula $\|y_{i}^{(r)}\|\leq R_{0}$
+\end_inset
+
+.
+ Now
+\begin_inset Formula 
+\[
+\|Y_{\varepsilon}-X-\varepsilon Q(X)\#(S_{j})_{j=1}^{\ell}\|_{2}\leq(C+1)\varepsilon^{2},\qquad\|Y_{\varepsilon}-X\|_{2}\leq\varepsilon\|V\|_{2}+C\varepsilon^{2}<L\varepsilon.
+\]
+
+\end_inset
+
+Thus for 
+\begin_inset Formula $\omega$
+\end_inset
+
+-almost all 
+\begin_inset Formula $r$
+\end_inset
+
+ we have 
+\begin_inset Formula $y^{(r)}\in\Gamma_{R_{0}}(X;m,N_{r},\gamma)$
+\end_inset
+
+ satisfying both estimates,
+ a contradiction.
+ With 
+\begin_inset Formula $r$
+\end_inset
+
+ now fixed,
+ asymptotic freeness 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Section~4.2"
+key "MingoSp"
+literal "false"
+
+\end_inset
+
+ and the Bai–Yin theorem 
+\begin_inset Formula $(\|H_{j}\|\to2<R_{0})$
+\end_inset
+
+ imply that for 
+\begin_inset Formula $m'$
+\end_inset
+
+ sufficiently large,
+ 
+\begin_inset Formula $\gamma'>0$
+\end_inset
+
+ sufficiently small and all large 
+\begin_inset Formula $N$
+\end_inset
+
+,
+ the joint microstate condition holds with probability at least 
+\begin_inset Formula $1/2$
+\end_inset
+
+ for every 
+\begin_inset Formula $x\in\Gamma_{R_{0}}(X;m',N,\gamma')$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+We now prove 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:packing"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Fix 
+\begin_inset Formula $N$
+\end_inset
+
+ sufficiently large and 
+\begin_inset Formula $x\in\Gamma_{R_{0}}(X;m',N,\gamma')$
+\end_inset
+
+.
+ Take a maximal family of disjoint open balls of radius 
+\begin_inset Formula $\varepsilon^{2}$
+\end_inset
+
+ in 
+\begin_inset Formula $\Gamma_{R_{0}}(X;m,N,\gamma)$
+\end_inset
+
+ with centers within 
+\begin_inset Formula $L\varepsilon$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+.
+ Write 
+\begin_inset Formula $\mathcal{Y}_{x}$
+\end_inset
+
+ for the set of centers.
+ By maximality,
+ every 
+\begin_inset Formula $y\in\Gamma_{R_{0}}(X;m,N,\gamma)$
+\end_inset
+
+ within 
+\begin_inset Formula $L\varepsilon$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ lies within 
+\begin_inset Formula $2\varepsilon^{2}$
+\end_inset
+
+ of some 
+\begin_inset Formula $y_{0}\in\mathcal{Y}_{x}$
+\end_inset
+
+.
+ The union bound and the Gaussian estimate for each fixed 
+\begin_inset Formula $y_{0}$
+\end_inset
+
+ give
+\begin_inset Formula 
+\[
+\frac{1}{2}\leq\sum_{y_{0}\in\mathcal{Y}_{x}}\Pr\left(\left\Vert Q_{x}H-\frac{y_{0}-x}{\varepsilon}\right\Vert _{2}\leq(C+4)\varepsilon\right)\leq|\mathcal{Y}_{x}|\left(\frac{\varepsilon}{c}\right)^{dN^{2}},
+\]
+
+\end_inset
+
+where 
+\begin_inset Formula $c=\lambda\sqrt{d/e}/(C+4)$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $|\mathcal{Y}_{x}|\geq\tfrac{1}{2}(c/\varepsilon)^{dN^{2}}$
+\end_inset
+
+.
+ Take 
+\begin_inset Formula $b=2L+2$
+\end_inset
+
+ and let 
+\begin_inset Formula $x$
+\end_inset
+
+ run over the centers of a largest family of disjoint open balls of radius 
+\begin_inset Formula $b\varepsilon$
+\end_inset
+
+ in 
+\begin_inset Formula $\Gamma_{R_{0}}(X;m',N,\gamma')$
+\end_inset
+
+.
+ These centers are at least 
+\begin_inset Formula $b\varepsilon$
+\end_inset
+
+ apart,
+ so all the resulting 
+\begin_inset Formula $\varepsilon^{2}$
+\end_inset
+
+-balls are pairwise disjoint.
+ Thus
+\begin_inset Formula 
+\[
+P_{\varepsilon^{2}}(\Gamma_{R_{0}}(X;m,N,\gamma))\geq\tfrac{1}{2}(c/\varepsilon)^{dN^{2}}P_{b\varepsilon}(\Gamma_{R_{0}}(X;m',N,\gamma')).
+\]
+
+\end_inset
+
+Hence
+\begin_inset Formula 
+\begin{align*}
+ & \limsup_{N\to\infty}N^{-2}\log P_{\varepsilon^{2}}(\Gamma_{R_{0}}(X;m,N,\gamma))\\
+ & \quad\geq\limsup_{N\to\infty}N^{-2}\log P_{b\varepsilon}(\Gamma_{R_{0}}(X;m',N,\gamma'))+d\log(c/\varepsilon)\\
+ & \quad\geq\mathbb{P}_{b\varepsilon,R_{0}}(X)+d\log(c/\varepsilon).
+\end{align*}
+
+\end_inset
+
+Taking the infimum over 
+\begin_inset Formula $m$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ gives 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:packing"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Theorem
+\begin_inset CommandInset label
+LatexCommand label
+name "thm:dimension"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an infinite finitely presented group.
+ Assume that 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ embeds,
+ trace preservingly,
+ into an ultrapower of the hyperfinite 
+\begin_inset Formula $\mathrm{II}_{1}$
+\end_inset
+
+ factor.
+ For a finite symmetric generating set 
+\begin_inset Formula $F$
+\end_inset
+
+ of 
+\begin_inset Formula $G$
+\end_inset
+
+,
+ put 
+\begin_inset Formula $U=(g)_{g\in F}$
+\end_inset
+
+ and 
+\begin_inset Formula $X=(\operatorname{Re}U,\operatorname{Im}U)$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula 
+\[
+\delta_{0}(X)=\delta_{0}(\mathbb{C}G)=1+\beta_{1}^{(2)}(G).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Put 
+\begin_inset Formula $M=L(G)$
+\end_inset
+
+ and 
+\begin_inset Formula $B=M\mathbin{\overline{\otimes}}M^{\mathrm{op}}$
+\end_inset
+
+ with its product trace 
+\begin_inset Formula $\tau_{B}$
+\end_inset
+
+.
+ Take 
+\begin_inset Formula $A$
+\end_inset
+
+ and the cocycles of Corollary
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "cor:cocycles"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and let 
+\begin_inset Formula $(S_{j})_{j\in F}$
+\end_inset
+
+ be as in Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:flow"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ For 
+\begin_inset Formula $g\in F$
+\end_inset
+
+ put 
+\begin_inset Formula 
+\[
+D_{g}=\sum_{j\in F}\Delta(A_{g,j})\#S_{j},\qquad Z_{g}=\mathrm{i}D_{g}g.
+\]
+
+\end_inset
+
+Since 
+\begin_inset Formula $A$
+\end_inset
+
+ is real,
+ 
+\begin_inset Formula $D_{g}=D_{g}^{*}$
+\end_inset
+
+.
+ By Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:flow"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ the tuple 
+\begin_inset Formula $\Phi_{\varepsilon^{2}}(X)$
+\end_inset
+
+ has the same joint law as 
+\begin_inset Formula $X$
+\end_inset
+
+ and 
+\begin_inset Formula 
+\[
+\Phi_{\varepsilon^{2}}(X)=X+\varepsilon(\operatorname{Re}Z,\operatorname{Im}Z)+O(\varepsilon^{2})\quad\text{in }L^{2}.
+\]
+
+\end_inset
+
+The entries of 
+\begin_inset Formula $(\operatorname{Re}Z,\operatorname{Im}Z)$
+\end_inset
+
+ are linear combinations of the 
+\begin_inset Formula $S_{j}$
+\end_inset
+
+ with coefficients in 
+\begin_inset Formula $B$
+\end_inset
+
+ acting by 
+\begin_inset Formula $\#$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $M=W^{*}(X)$
+\end_inset
+
+ embeds into 
+\begin_inset Formula $R^{\omega}$
+\end_inset
+
+,
+ Proposition
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "prop:packing"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ gives
+\begin_inset Formula 
+\[
+\delta_{0}(X)\geq\dim_{B}\mathcal{H},
+\]
+
+\end_inset
+
+where 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+ is the closed 
+\begin_inset Formula $M$
+\end_inset
+
+-bimodule generated by the entries of 
+\begin_inset Formula $(\operatorname{Re}Z,\operatorname{Im}Z)$
+\end_inset
+
+.
+ This is also the bimodule generated by the 
+\begin_inset Formula $D_{g}$
+\end_inset
+
+,
+ since 
+\begin_inset Formula $Z_{g}^{*}=-\mathrm{i}g^{*}D_{g}$
+\end_inset
+
+ and 
+\begin_inset Formula $D_{g}=-\mathrm{i}Z_{g}g^{*}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+The isometry in the proof of Proposition
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "prop:packing"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ identifies 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+ with the closed left 
+\begin_inset Formula $B$
+\end_inset
+
+-span of the rows of 
+\begin_inset Formula $\Delta(A)$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ acts entrywise.
+ Since 
+\begin_inset Formula $A\geq0$
+\end_inset
+
+,
+ this is 
+\begin_inset Formula $L^{2}(B)^{F}\Delta(\operatorname{supp}A)$
+\end_inset
+
+.
+ As 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ preserves the trace,
+ we get 
+\begin_inset Formula 
+\[
+\dim_{B}\mathcal{H}=(\operatorname{Tr}\otimes\tau_{B})(\Delta(\operatorname{supp}A))=\operatorname{rank}_{L(G)}A=1+\beta_{1}^{(2)}(G).
+\]
+
+\end_inset
+
+The reverse inequality follows from 
+\begin_inset Formula $\delta_{0}(X)\leq\delta^{*}(X)=1+\beta_{1}^{(2)}(G)$
+\end_inset
+
+ by 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "BCG,MS"
+literal "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Subsection
+A weakening of the requirement of finite presentation
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:extensions"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The proofs of Corollary
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "cor:cocycles"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:dimension"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ use finite presentation of 
+\begin_inset Formula $G$
+\end_inset
+
+ only to obtain 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:finite"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ In both statements one may therefore replace finite presentation by the assumption that 
+\begin_inset Formula $G$
+\end_inset
+
+ is finitely generated and that 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:finite"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds for some finite set 
+\begin_inset Formula $\mathcal{R}$
+\end_inset
+
+ of words representing the identity in 
+\begin_inset Formula $G$
+\end_inset
+
+.
+ For example,
+ this condition holds in either of the following cases.
+ 
+\end_layout
+
+\begin_layout Enumerate
+Let 
+\begin_inset Formula $\mathbb{F}$
+\end_inset
+
+ be the free group on 
+\begin_inset Formula $F$
+\end_inset
+
+ and 
+\begin_inset Formula $N$
+\end_inset
+
+ the kernel of the natural map 
+\begin_inset Formula $\mathbb{F}\to G$
+\end_inset
+
+.
+ The relation module is the abelianization 
+\begin_inset Formula $N_{{\rm ab}}=N/[N,N]$
+\end_inset
+
+ with the action of 
+\begin_inset Formula $G$
+\end_inset
+
+ induced by conjugation in 
+\begin_inset Formula $\mathbb{F}$
+\end_inset
+
+.
+ Suppose that 
+\begin_inset Formula $N_{{\rm ab}}\otimes_{\mathbb{Z}}\mathbb{Q}$
+\end_inset
+
+ is finitely generated as a 
+\begin_inset Formula $\mathbb{Q}G$
+\end_inset
+
+-module.
+ The restriction to 
+\begin_inset Formula $N$
+\end_inset
+
+ of any cocycle on 
+\begin_inset Formula $\mathbb{F}$
+\end_inset
+
+ with coefficients pulled back from 
+\begin_inset Formula $G$
+\end_inset
+
+ induces a 
+\begin_inset Formula $G$
+\end_inset
+
+-equivariant homomorphism on 
+\begin_inset Formula $N_{{\rm ab}}$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $F$
+\end_inset
+
+ is symmetric,
+ the words in 
+\begin_inset Formula $F$
+\end_inset
+
+ representing the identity in 
+\begin_inset Formula $G$
+\end_inset
+
+ normally generate 
+\begin_inset Formula $N$
+\end_inset
+
+.
+ Thus 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:finite"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds for any finite set 
+\begin_inset Formula $\mathcal{R}$
+\end_inset
+
+ of such words whose images generate 
+\begin_inset Formula $N_{{\rm ab}}\otimes_{\mathbb{Z}}\mathbb{Q}$
+\end_inset
+
+ as a 
+\begin_inset Formula $\mathbb{Q}G$
+\end_inset
+
+-module.
+ 
+\end_layout
+
+\begin_layout Enumerate
+Suppose that the von Neumann dimensions of kernels of matrices over 
+\begin_inset Formula $\mathbb{Z}G$
+\end_inset
+
+ belong to 
+\begin_inset Formula $m^{-1}\mathbb{Z}$
+\end_inset
+
+ for some fixed positive integer 
+\begin_inset Formula $m$
+\end_inset
+
+ (for example,
+ this is the case if the strong Atiyah conjecture holds for 
+\begin_inset Formula $G$
+\end_inset
+
+ and the orders of the finite subgroups of 
+\begin_inset Formula $G$
+\end_inset
+
+ are bounded).
+ Exhausting the relators by finite sets gives a decreasing sequence of kernel projections with infimum 
+\begin_inset Formula $P$
+\end_inset
+
+.
+ Their traces must stabilize,
+ and hence so must the projections.
+ 
+\end_layout
+
+\begin_layout Corollary
+\begin_inset CommandInset label
+LatexCommand label
+name "cor:det"
+
+\end_inset
+
+ Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be infinite and finitely generated.
+ Suppose that 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:finite"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds,
+ that 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ embeds into 
+\begin_inset Formula $R^{\omega}$
+\end_inset
+
+ and that 
+\begin_inset Formula $G$
+\end_inset
+
+ satisfies the determinant conjecture.
+ Then 
+\begin_inset Formula 
+\[
+\beta_{1}^{(2)}(G)=0\quad\Longleftrightarrow\quad L(G)\text{ is strongly \ensuremath{1}-bounded}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+If 
+\begin_inset Formula $L(G)$
+\end_inset
+
+ is strongly 
+\begin_inset Formula $1$
+\end_inset
+
+-bounded,
+ then 
+\begin_inset Formula $1+\beta_{1}^{(2)}(G)=\delta_{0}(X)\leq1$
+\end_inset
+
+ by Section
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:extensions"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "J2"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+For the converse we apply the argument of 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~3.2 and Remark~3.3"
+key "Sh"
+literal "false"
+
+\end_inset
+
+.
+ Finite presentation is used there only to ensure that finitely many relators determine the space of cocycles for the diagonal action on the coarse bimodule.
+ This follows from 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:finite"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ since this action is a multiple of 
+\begin_inset Formula $\lambda$
+\end_inset
+
+.
+ In the coordinates 
+\begin_inset Formula $(d(g)g^{*},g\,d(g^{*}))_{g\in F}$
+\end_inset
+
+,
+ which differ from 
+\begin_inset Formula $dX$
+\end_inset
+
+ by a scalar multiple of a unitary,
+ the linearized relations have coefficients in 
+\begin_inset Formula $\Delta(\mathbb{Z}G)$
+\end_inset
+
+ by 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:fox"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ so the determinant conjecture for 
+\begin_inset Formula $G$
+\end_inset
+
+ suffices.
+\end_layout
+
+\begin_layout Section
+Proof of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:counter"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:examples"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Theorem
+\begin_inset CommandInset label
+LatexCommand label
+name "thm:examples"
+
+\end_inset
+
+ There exist countable ICC groups 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ with the following properties.
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+\begin_inset Formula $L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2})$
+\end_inset
+
+,
+ yet 
+\begin_inset Formula $\beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Both 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ are locally embeddable into finite groups and hence sofic.
+\end_layout
+
+\begin_layout Itemize
+Neither 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ nor 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is treeable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ is finitely generated but not finitely presented.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is a strictly increasing union of finitely generated virtually free groups.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+We shall construct 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ as inductive limits of the same sequence of groups
+\begin_inset Formula 
+\[
+G_{n}=\langle A_{n},g,g'\mid[g,D_{n}]=[g',D_{n+1}]=1\rangle,\qquad n\geq0.
+\]
+
+\end_inset
+
+Here 
+\begin_inset Formula $g,g'$
+\end_inset
+
+ are triples of free letters.
+ For a tuple 
+\begin_inset Formula $g$
+\end_inset
+
+ and a subgroup 
+\begin_inset Formula $D$
+\end_inset
+
+,
+ the notation 
+\begin_inset Formula $[g,D]=1$
+\end_inset
+
+ means that each letter commutes with every element of 
+\begin_inset Formula $D$
+\end_inset
+
+.
+ Put 
+\begin_inset Formula 
+\[
+A_{n}=\operatorname{Sym}\{1,\ldots,2n+6\},\qquad e_{j}=(2j-1,2j),\qquad D_{n}=\langle e_{1},\ldots,e_{n}\rangle,\quad D_{0}=\{e\}.
+\]
+
+\end_inset
+
+In particular 
+\begin_inset Formula $D_{n+2}\subset A_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $D_{n}\cong(\mathbb{Z}/2\mathbb{Z})^{n}$
+\end_inset
+
+ has order 
+\begin_inset Formula $2^{n}$
+\end_inset
+
+.
+ Write 
+\begin_inset Formula $\iota_{n}:A_{n}\hookrightarrow A_{n+1}$
+\end_inset
+
+ for the natural inclusion.
+ We extend group homomorphisms by linearity to the group algebras.
+ We use surjective connecting maps for 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and injective connecting maps with proper image for 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The key point is to choose the connecting maps so that the group von Neumann algebra of each limit is still a free group factor.
+ We ensure this by arranging the connecting maps so that on any prescribed finite set they are close in 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+ to an isomorphism of the two factors.
+ We now formulate three key lemmas that go into the proof of Theorem 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:examples"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ We postpone their proofs until later.
+\end_layout
+
+\begin_layout Lemma
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Connecting maps
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:connecting"
+
+\end_inset
+
+ The groups 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+ are finitely generated and virtually free,
+ with 
+\begin_inset Formula $L(G_{n})\cong L(\mathbb{F}_{2})$
+\end_inset
+
+.
+ For every 
+\begin_inset Formula $n$
+\end_inset
+
+,
+ every finite 
+\begin_inset Formula $E\subset\mathbb{C}G_{n}$
+\end_inset
+
+ and every 
+\begin_inset Formula $\varepsilon>0$
+\end_inset
+
+ there exist a homomorphism 
+\begin_inset Formula $\rho:G_{n}\to G_{n+1}$
+\end_inset
+
+ extending 
+\begin_inset Formula $\iota_{n}$
+\end_inset
+
+ and an isomorphism 
+\begin_inset Formula $\sigma:L(G_{n})\to L(G_{n+1})$
+\end_inset
+
+ such that 
+\begin_inset Formula 
+\begin{equation}
+\max_{x\in E}\|\rho(x)-\sigma(x)\|_{2}<\varepsilon.\label{eq:step}
+\end{equation}
+
+\end_inset
+
+We may choose 
+\begin_inset Formula $\rho$
+\end_inset
+
+ to be surjective or to be injective with proper image.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Lemma
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Passage to the limit
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:intertwine"
+
+\end_inset
+
+ The finite sets 
+\begin_inset Formula $E$
+\end_inset
+
+ and tolerances 
+\begin_inset Formula $\varepsilon$
+\end_inset
+
+ in Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:connecting"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ can be chosen recursively so that the resulting inductive limits satisfy 
+\begin_inset Formula 
+\[
+L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2}).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The cohomology calculation does not use 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:step"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Lemma
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Cohomology of the limits
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:limitcohom"
+
+\end_inset
+
+ For any choice of the connecting maps as in Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:connecting"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula 
+\[
+\beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Proof of Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:examples"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+By Lemmas
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:connecting"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:intertwine"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ we can choose the two sequences of connecting maps so that the limits satisfy 
+\begin_inset Formula 
+\[
+L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2}).
+\]
+
+\end_inset
+
+Thus both groups are ICC and nonamenable.
+ By Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:limitcohom"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ their first 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-Betti numbers vanish,
+ so neither is treeable 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Proposition~6.10"
+key "Gab"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Since direct limits of residually finite groups are locally embeddable into finite groups,
+ both 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ are locally embeddable into finite groups and hence sofic.
+\end_layout
+
+\begin_layout Proof
+As a quotient of 
+\begin_inset Formula $G_{0}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ is finitely generated.
+ By Theorem
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "thm:invariance"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ it is not finitely presented.
+ The group 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is the strictly increasing union of the images of the 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+It remains to prove Lemmas
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:limitcohom"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:intertwine"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ and
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:connecting"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ in that order.
+\end_layout
+
+\begin_layout Subsection
+Cohomology of the limits
+\end_layout
+
+\begin_layout Proof
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Proof of Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:limitcohom"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Let 
+\begin_inset Formula $G=\varinjlim(G_{n},\rho_{n})$
+\end_inset
+
+ be either limit.
+ Each 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ embeds in 
+\begin_inset Formula $G$
+\end_inset
+
+ since 
+\begin_inset Formula $\rho_{n}|_{A_{n}}=\iota_{n}$
+\end_inset
+
+.
+ Put 
+\begin_inset Formula $\mathcal{H}=\ell^{2}(G)$
+\end_inset
+
+,
+ with 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+ acting via 
+\begin_inset Formula $G_{n}\to G$
+\end_inset
+
+.
+ By averaging,
+ the restriction of each cocycle to 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ is inner,
+ so the image of the restriction map has 
+\begin_inset Formula $L(G)$
+\end_inset
+
+-dimension at most one.
+ A cocycle vanishing on 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ is determined by its values on the six free letters.
+ All six commute with 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+,
+ so these values lie in 
+\begin_inset Formula $\mathcal{H}^{D_{n}}$
+\end_inset
+
+.
+ The projection onto this space is the average of the elements of 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula 
+\[
+\dim_{L(G)}Z^{1}(G_{n},\mathcal{H})\leq1+6\dim_{L(G)}\mathcal{H}^{D_{n}}=1+6\cdot2^{-n}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Put 
+\begin_inset Formula $M=L(G)$
+\end_inset
+
+
+ and let 
+\begin_inset Formula $E\simeq pM^{k}$
+\end_inset
+
+
+ be a finitely generated projective right 
+\begin_inset Formula $M$
+\end_inset
+
+
+-submodule of 
+\begin_inset Formula $Z^{1}(G,\mathcal{H})$
+\end_inset
+
+
+.
+ The kernel of restriction of 
+\begin_inset Formula $E$
+\end_inset
+
+
+ to the image of 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+
+ is of the form 
+\begin_inset Formula $p_{n}M^{k}$
+\end_inset
+
+
+ for a projection 
+\begin_inset Formula $p_{n}\leq p$
+\end_inset
+
+
+ in 
+\begin_inset Formula $M_{k}(M)$
+\end_inset
+
+
+.
+ Indeed, each evaluation on 
+\begin_inset Formula $E$
+\end_inset
+
+
+ is multiplication by a row 
+\begin_inset Formula $a$
+\end_inset
+
+
+ over 
+\begin_inset Formula $L^{2}(M)$
+\end_inset
+
+
+ with 
+\begin_inset Formula $ap=a$
+\end_inset
+
+
+, and its kernel is 
+\begin_inset Formula $(p-\operatorname{supp}(a^{*}a))M^{k}$
+\end_inset
+
+
+.
+ Since the images of the 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+
+ increase to 
+\begin_inset Formula $G$
+\end_inset
+
+
+, we have 
+\begin_inset Formula $p_{n}\downarrow0$
+\end_inset
+
+
+.
+ Pullback along 
+\begin_inset Formula $G_{n}\to G$
+\end_inset
+
+
+ embeds 
+\begin_inset Formula $E/p_{n}M^{k}$
+\end_inset
+
+
+ into 
+\begin_inset Formula $Z^{1}(G_{n},\mathcal{H})$
+\end_inset
+
+
+.
+ Thus by normality of the trace,
+
+\begin_inset Formula 
+\[
+\dim_{M}E=\lim_{n\to\infty}\dim_{M}(E/p_{n}M^{k})\leq\liminf_{n\to\infty}\dim_{M}Z^{1}(G_{n},\mathcal{H})\leq1.
+\]
+
+\end_inset
+
+
+
+Taking the supremum over 
+\begin_inset Formula $E$
+\end_inset
+
+
+ gives 
+\begin_inset Formula $\dim_{M}Z^{1}(G,\mathcal{H})\leq1$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $G$
+\end_inset
+
+ is infinite,
+ the coboundaries already have dimension one,
+ giving 
+\begin_inset Formula $\beta_{1}^{(2)}(G)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Passage to the limit
+\end_layout
+
+\begin_layout Proof
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Proof of Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:intertwine"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+The argument is the same for both limits.
+ We construct the homomorphisms 
+\begin_inset Formula $\rho_{n}:G_{n}\to G_{n+1}$
+\end_inset
+
+ and the isomorphisms 
+\begin_inset Formula $\pi_{n}:L(G_{n})\to L(\mathbb{F}_{2})$
+\end_inset
+
+ recursively.
+ Let 
+\begin_inset Formula $b_{1},b_{2}$
+\end_inset
+
+ be the canonical free generators of 
+\begin_inset Formula $L(\mathbb{F}_{2})$
+\end_inset
+
+.
+ Write 
+\begin_inset Formula $\rho_{k,n}=\rho_{n-1}\circ\cdots\circ\rho_{k}$
+\end_inset
+
+ for 
+\begin_inset Formula $k<n$
+\end_inset
+
+,
+ and put 
+\begin_inset Formula $\rho_{n,n}=\operatorname{id}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Start with any isomorphism 
+\begin_inset Formula $\pi_{0}:L(G_{0})\to L(\mathbb{F}_{2})$
+\end_inset
+
+.
+ Given an isomorphism 
+\begin_inset Formula $\pi_{n}:L(G_{n})\to L(\mathbb{F}_{2})$
+\end_inset
+
+,
+ choose a finite set 
+\begin_inset Formula $E_{n}\subset\mathbb{C}G_{n}$
+\end_inset
+
+ containing 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ and the six free letters.
+ For 
+\begin_inset Formula $n>0$
+\end_inset
+
+ also require 
+\begin_inset Formula $\rho_{n-1}(E_{n-1})\subset E_{n}$
+\end_inset
+
+.
+ By 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-density we may enlarge 
+\begin_inset Formula $E_{n}$
+\end_inset
+
+ so that 
+\begin_inset Formula $\operatorname{dist}_{2}(b_{j},\pi_{n}(E_{n}))<2^{-n}$
+\end_inset
+
+ for 
+\begin_inset Formula $j=1,2$
+\end_inset
+
+.
+ Choose 
+\begin_inset Formula $\rho_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $\sigma_{n}$
+\end_inset
+
+ as in Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:connecting"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ with 
+\begin_inset Formula $E=E_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $\varepsilon=2^{-n}$
+\end_inset
+
+,
+ taking 
+\begin_inset Formula $\rho_{n}$
+\end_inset
+
+ surjective for 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ and injective with proper image for 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+.
+ Put 
+\begin_inset Formula $\pi_{n+1}=\pi_{n}\circ\sigma_{n}^{-1}$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula 
+\[
+\max_{a\in E_{n}}\|\pi_{n+1}(\rho_{n}(a))-\pi_{n}(a)\|_{2}<2^{-n}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+For each 
+\begin_inset Formula $g$
+\end_inset
+
+ in the chosen generating set of 
+\begin_inset Formula $G_{k}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\rho_{k,n}(g)\in E_{n}$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\geq k$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $\pi_{n}(\rho_{k,n}(g))$
+\end_inset
+
+ converges in 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+ to a unitary.
+ By taking products and adjoints we obtain convergence for every 
+\begin_inset Formula $g\in G_{k}$
+\end_inset
+
+.
+ These limits define a representation of 
+\begin_inset Formula $G=\varinjlim(G_{n},\rho_{n})$
+\end_inset
+
+ in 
+\begin_inset Formula $L(\mathbb{F}_{2})$
+\end_inset
+
+.
+ Its trace at the image of 
+\begin_inset Formula $g$
+\end_inset
+
+ is 
+\begin_inset Formula 
+\[
+\lim_{n}\mathbf{1}_{\{\rho_{k,n}(g)=e\}}=\mathbf{1}_{\{g\text{ represents the identity in }G\}}.
+\]
+
+\end_inset
+
+Thus the representation generates a copy of 
+\begin_inset Formula $L(G)$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $\rho_{n}(E_{n})\subset E_{n+1}$
+\end_inset
+
+,
+ the image of every 
+\begin_inset Formula $a\in E_{n}$
+\end_inset
+
+ in this copy is within 
+\begin_inset Formula $\sum_{l\geq n}2^{-l}$
+\end_inset
+
+ of 
+\begin_inset Formula $\pi_{n}(a)$
+\end_inset
+
+ in 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+.
+ Hence 
+\begin_inset Formula $\operatorname{dist}_{2}(b_{j},L(G))\leq3\cdot2^{-n}$
+\end_inset
+
+ for 
+\begin_inset Formula $j=1,2$
+\end_inset
+
+ and all 
+\begin_inset Formula $n$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $b_{1},b_{2}\in L(G)$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $L(G)=L(\mathbb{F}_{2})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+The finite stages
+\end_layout
+
+\begin_layout Standard
+We verify the first assertion of Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:connecting"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For a finite group 
+\begin_inset Formula $A$
+\end_inset
+
+ and subgroups 
+\begin_inset Formula $D_{1},\ldots,D_{l}\subset A$
+\end_inset
+
+,
+ 
+\begin_inset Formula $l\geq1$
+\end_inset
+
+,
+ put 
+\begin_inset Formula 
+\begin{equation}
+G(A;D_{1},\ldots,D_{l})=\langle A,g^{(1)},\ldots,g^{(l)}\mid[g^{(j)},D_{j}]=1,\ 1\leq j\leq l\rangle,\label{eq:stages}
+\end{equation}
+
+\end_inset
+
+where each 
+\begin_inset Formula $g^{(j)}$
+\end_inset
+
+ consists of three free letters.
+ The presentation identifies this group with 
+\begin_inset Formula 
+\[
+\mathbb{F}\left(\bigsqcup_{j=1}^{l}\{1,2,3\}\times A/D_{j}\right)\rtimes A.
+\]
+
+\end_inset
+
+Here 
+\begin_inset Formula $A$
+\end_inset
+
+ acts by left multiplication on the cosets,
+ and the generator indexed by 
+\begin_inset Formula $(i,aD_{j})$
+\end_inset
+
+ in the 
+\begin_inset Formula $j$
+\end_inset
+
+-th summand corresponds to 
+\begin_inset Formula $ag_{i}^{(j)}a^{-1}$
+\end_inset
+
+.
+ Whenever this action is faithful the group is ICC.
+ Indeed,
+ an element with finite conjugacy class centralizes a positive power of each free generator.
+ Passing to the abelianization of the free group shows that the permutation fixes each generator.
+ The element thus belongs to this free group and is trivial since it centralizes powers of two distinct free generators.
+ When the action is faithful and the 
+\begin_inset Formula $D_{j}$
+\end_inset
+
+ are abelian,
+ as in all our applications,
+ successively amalgamating 
+\begin_inset Formula $L(D_{j})\mathbin{\overline{\otimes}}L(\mathbb{F}_{3})$
+\end_inset
+
+ over 
+\begin_inset Formula $L(D_{j})$
+\end_inset
+
+,
+ starting with 
+\begin_inset Formula $L(A)$
+\end_inset
+
+,
+ gives 
+\begin_inset Formula $L(G(A;D_{1},\ldots,D_{l}))\cong L(\mathbb{F}_{\infty})$
+\end_inset
+
+ by 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Dy,Iso"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $G_{n}=G(A_{n};D_{n},D_{n+1})$
+\end_inset
+
+ the action on 
+\begin_inset Formula $A_{n}/D_{n}$
+\end_inset
+
+ is faithful since the intersection of the conjugates of 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+ is trivial.
+ Indeed any nonidentity element of 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+ has a conjugate moving a point outside 
+\begin_inset Formula $\{1,\ldots,2n\}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Thus 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+ is finitely generated and virtually free with 
+\begin_inset Formula $L(G_{n})\cong L(\mathbb{F}_{2})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Approximation by group words
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:words"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We shall use the following observation twice.
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:finiteaap"
+
+\end_inset
+
+ Suppose that 
+\begin_inset Formula $P,Q\cong L(\mathbb{F}_{\infty})$
+\end_inset
+
+ contain a common finite-dimensional algebra 
+\begin_inset Formula $B$
+\end_inset
+
+ with the same trace.
+ Then the inclusion 
+\begin_inset Formula 
+\[
+J:Q\hookrightarrow P*_{B}Q
+\]
+
+\end_inset
+
+is a pointwise 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+-limit of trace preserving isomorphisms 
+\begin_inset Formula $Q\to P*_{B}Q$
+\end_inset
+
+ fixing 
+\begin_inset Formula $B$
+\end_inset
+
+ pointwise.
+\end_layout
+
+\begin_layout Proof
+By Dykema 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Proposition~4.1"
+key "Dy"
+literal "false"
+
+\end_inset
+
+ and unitary conjugacy of trace preserving embeddings of the finite-dimensional algebra 
+\begin_inset Formula $B$
+\end_inset
+
+ into a finite factor,
+ 
+\begin_inset Formula $B$
+\end_inset
+
+ is freely complemented in both 
+\begin_inset Formula $P$
+\end_inset
+
+ and 
+\begin_inset Formula $Q$
+\end_inset
+
+ by copies of 
+\begin_inset Formula $L(\mathbb{F}_{\infty})$
+\end_inset
+
+.
+ Write 
+\begin_inset Formula 
+\[
+P=B*L(\mathbb{F}_{\infty}),\qquad Q=B*L(\mathbb{F}_{\infty}).
+\]
+
+\end_inset
+
+For each 
+\begin_inset Formula $l$
+\end_inset
+
+,
+ fix 
+\begin_inset Formula $B$
+\end_inset
+
+ and the first 
+\begin_inset Formula $l$
+\end_inset
+
+ generators of the second free group and map its remaining generators bijectively onto the remaining generators of the two free groups.
+ The resulting isomorphisms converge pointwise in 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+ to 
+\begin_inset Formula $J$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+To approximate the new generators by images of words we shall integrate regular cocycles using the proof of 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Lemma~2.4"
+key "Semicirc"
+literal "false"
+
+\end_inset
+
+ with the argument of a Haar unitary in place of the semicircular variable.
+ For related constructions see OpenAI 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Proposition~3.1"
+key "Iso"
+literal "false"
+
+\end_inset
+
+ for free groups and Grabowski and Wirth 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Theorem~4.8 and Corollary~4.17"
+key "GW"
+literal "false"
+
+\end_inset
+
+ for arbitrary finitely generated groups.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $K=\operatorname{Sym}\{1,2,3\}$
+\end_inset
+
+ be the symmetric group on three letters and 
+\begin_inset Formula $H=\langle(2\,3)\rangle$
+\end_inset
+
+ the stabilizer of 
+\begin_inset Formula $1$
+\end_inset
+
+.
+ We use the case 
+\begin_inset Formula $G_{*}=G(K;H)$
+\end_inset
+
+ of 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:stages"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Identifying 
+\begin_inset Formula $K/H$
+\end_inset
+
+ with 
+\begin_inset Formula $\{1,2,3\}$
+\end_inset
+
+ by 
+\begin_inset Formula $\sigma H\mapsto\sigma(1)$
+\end_inset
+
+ and putting 
+\begin_inset Formula $I=\{1,2,3\}^{2}$
+\end_inset
+
+,
+ we have
+\begin_inset Formula 
+\begin{equation}
+G_{*}=\mathbb{F}(I)\rtimes K=K*_{H}(H\times\mathbb{F}_{3}).\label{eq:localgroup}
+\end{equation}
+
+\end_inset
+
+Write 
+\begin_inset Formula $g_{i,j}$
+\end_inset
+
+ for the generator indexed by 
+\begin_inset Formula $(i,j)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The following lemma is a strengthened form of relative AAP 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Proposition~1.1 and Definition~1.3"
+key "Semicirc"
+literal "false"
+
+\end_inset
+
+ in which the new free generators are approximated by images of group words.
+\end_layout
+
+\begin_layout Lemma
+\begin_inset CommandInset label
+LatexCommand label
+name "lem:words"
+
+\end_inset
+
+ Write 
+\begin_inset Formula $N=L(G_{*})$
+\end_inset
+
+,
+ and let 
+\begin_inset Formula $\tilde{g}_{1},\tilde{g}_{2},\tilde{g}_{3}$
+\end_inset
+
+ be the canonical generators of a free copy 
+\begin_inset Formula $M=L(\mathbb{F}_{3})$
+\end_inset
+
+.
+ Given 
+\begin_inset Formula $\varepsilon>0$
+\end_inset
+
+,
+ there exist words 
+\begin_inset Formula $w_{1},w_{2},w_{3}$
+\end_inset
+
+ in 
+\begin_inset Formula $\mathbb{F}(I)$
+\end_inset
+
+ and a trace preserving isomorphism 
+\begin_inset Formula $\phi:N\to N*M$
+\end_inset
+
+ fixing 
+\begin_inset Formula $L(K)$
+\end_inset
+
+ pointwise such that 
+\begin_inset Formula 
+\[
+\max_{i}\|\phi(w_{i})-\tilde{g}_{i}\|_{2}<\varepsilon,\qquad\max_{i}\|\phi(g_{i,1})-g_{i,1}\|_{2}<\varepsilon.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Put
+\begin_inset Formula 
+\[
+x=g_{1,1},\qquad y=g_{2,1},\qquad b=g_{3,2},\qquad a=xby.
+\]
+
+\end_inset
+
+The elements 
+\begin_inset Formula $a,b$
+\end_inset
+
+ freely generate since setting 
+\begin_inset Formula $y=e$
+\end_inset
+
+ sends them to 
+\begin_inset Formula $xb,b$
+\end_inset
+
+,
+ a free basis of 
+\begin_inset Formula $\langle x,b\rangle$
+\end_inset
+
+.
+ Write 
+\begin_inset Formula $\sigma=(2\,3)$
+\end_inset
+
+ and 
+\begin_inset Formula $p_{H}=(1+\sigma)/2$
+\end_inset
+
+.
+ By 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:localgroup"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ for any 
+\begin_inset Formula $\xi,\zeta\in\ell^{2}(G_{*})$
+\end_inset
+
+ there is a regular cocycle 
+\begin_inset Formula $c$
+\end_inset
+
+ vanishing on 
+\begin_inset Formula $K$
+\end_inset
+
+ and 
+\begin_inset Formula $g_{3,1}$
+\end_inset
+
+ with 
+\begin_inset Formula $c(x)=p_{H}\xi$
+\end_inset
+
+ and 
+\begin_inset Formula $c(y)=p_{H}\zeta$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $c(b)=0$
+\end_inset
+
+ and
+\begin_inset Formula 
+\[
+c(a)=E\binom{\xi}{\zeta},\qquad E=(p_{H},\,xbp_{H}).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+We claim that 
+\begin_inset Formula $E$
+\end_inset
+
+ has dense range.
+ Indeed,
+ any vector in the kernel of 
+\begin_inset Formula $EE^{*}=p_{H}+xbp_{H}(xb)^{-1}$
+\end_inset
+
+ is sent to its negative by both 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and 
+\begin_inset Formula $xb\sigma(xb)^{-1}$
+\end_inset
+
+.
+ It is therefore fixed by the infinite-order element 
+\begin_inset Formula $\sigma xb\sigma(xb)^{-1}=xg_{3,3}g_{3,2}^{-1}x^{-1}$
+\end_inset
+
+ and so must be zero.
+\end_layout
+
+\begin_layout Proof
+Let 
+\begin_inset Formula $v_{m}$
+\end_inset
+
+ and 
+\begin_inset Formula $T_{m}$
+\end_inset
+
+ be the words and operators of 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Lemma~4.3"
+key "Semicirc"
+literal "false"
+
+\end_inset
+
+ for the free generators 
+\begin_inset Formula $a,b$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $c(b)=0$
+\end_inset
+
+,
+ we have
+\begin_inset Formula 
+\[
+c(v_{m})=T_{m}c(a)=T_{m}E\binom{\xi}{\zeta}.
+\]
+
+\end_inset
+
+Since 
+\begin_inset Formula $E$
+\end_inset
+
+ has dense range,
+ we may argue as at the end of the proof of that lemma,
+ applying 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Lemma~4.2"
+key "Semicirc"
+literal "false"
+
+\end_inset
+
+ in 
+\begin_inset Formula $N$
+\end_inset
+
+ with the row 
+\begin_inset Formula $E$
+\end_inset
+
+ in place of 
+\begin_inset Formula $1-\lambda(a)$
+\end_inset
+
+.
+ Thus,
+ for every 
+\begin_inset Formula $\eta>0$
+\end_inset
+
+ and all sufficiently large 
+\begin_inset Formula $m$
+\end_inset
+
+,
+ we may choose finitely supported real vectors 
+\begin_inset Formula $\xi,\zeta$
+\end_inset
+
+ so that
+\begin_inset Formula 
+\[
+\max_{i,k}\|c(g_{i,k})\|_{2}<\eta,\qquad\|c(v_{m})-\delta_{e}\|_{2}<\eta.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Proof
+Put 
+\begin_inset Formula $\delta=\varepsilon/4$
+\end_inset
+
+.
+ Having chosen 
+\begin_inset Formula $w_{1},\ldots,w_{j-1}$
+\end_inset
+
+,
+ choose 
+\begin_inset Formula $m,c$
+\end_inset
+
+ as above and put 
+\begin_inset Formula $w_{j}=v_{m}$
+\end_inset
+
+.
+ Then
+\begin_inset Formula 
+\[
+\|c(w_{j})-\delta_{e}\|_{2}<\eta,\qquad\|c(w_{i})\|_{2}\leq|w_{i}|\eta\quad(i<j),
+\]
+
+\end_inset
+
+where 
+\begin_inset Formula $|w_{i}|$
+\end_inset
+
+ denotes word length in 
+\begin_inset Formula $\mathbb{F}(I)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Put 
+\begin_inset Formula $s=\arg\tilde{g}_{j}$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula $s$
+\end_inset
+
+ is uniformly distributed on 
+\begin_inset Formula $[-\pi,\pi]$
+\end_inset
+
+ and 
+\begin_inset Formula $W^{*}(s)=W^{*}(\tilde{g}_{j})$
+\end_inset
+
+.
+ The cocycle identity and the reality of 
+\begin_inset Formula $c$
+\end_inset
+
+ give a 
+\begin_inset Formula $*$
+\end_inset
+
+-derivation 
+\begin_inset Formula $D$
+\end_inset
+
+ of 
+\begin_inset Formula $\mathbb{C}G_{*}*\mathbb{C}[s]$
+\end_inset
+
+ defined by
+\begin_inset Formula 
+\[
+D(s)=0,\qquad D(h)=\mathrm{i}(\Delta(c(h))\#s)h\qquad(h\in G_{*}).
+\]
+
+\end_inset
+
+To see that 
+\begin_inset Formula $\tau\circ D=0$
+\end_inset
+
+,
+ it suffices by cyclicity to check the two factors,
+ where this is immediate,
+ and words 
+\begin_inset Formula $h_{1}b_{1}\cdots h_{n}b_{n}$
+\end_inset
+
+ with 
+\begin_inset Formula $h_{i}\in G_{*}\setminus\{e\}$
+\end_inset
+
+ and 
+\begin_inset Formula $b_{i}\in\mathbb{C}[s]$
+\end_inset
+
+ centered.
+ In each term we replace some 
+\begin_inset Formula $h_{i}$
+\end_inset
+
+ by 
+\begin_inset Formula $ksk^{-1}h_{i}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $k\in G_{*}$
+\end_inset
+
+.
+ Move this 
+\begin_inset Formula $s$
+\end_inset
+
+ to the front by cyclicity.
+ After omitting identity letters,
+ the remaining word is reduced and contains a nontrivial group letter since 
+\begin_inset Formula $k$
+\end_inset
+
+ and 
+\begin_inset Formula $k^{-1}h_{i}$
+\end_inset
+
+ cannot both be 
+\begin_inset Formula $e$
+\end_inset
+
+.
+ It is therefore orthogonal to 
+\begin_inset Formula $W^{*}(s)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Thus 
+\begin_inset Formula $D$
+\end_inset
+
+ is skew-symmetric on 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $G_{*}$
+\end_inset
+
+ is finitely generated and 
+\begin_inset Formula $c$
+\end_inset
+
+ has finitely supported values,
+ 
+\begin_inset Formula $D$
+\end_inset
+
+ maps a finite set of generators to 
+\begin_inset Formula $*$
+\end_inset
+
+-polynomials in these generators.
+ The estimate preceding 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Lemma~2.4"
+key "Semicirc"
+literal "false"
+
+\end_inset
+
+ gives a common positive radius of convergence for the exponential series on polynomials.
+ As in the proof of that lemma,
+ we exponentiate 
+\begin_inset Formula $D$
+\end_inset
+
+ and extend normally to obtain a one-parameter group 
+\begin_inset Formula $(\alpha_{t})$
+\end_inset
+
+ of trace preserving automorphisms of 
+\begin_inset Formula $N*W^{*}(\tilde{g}_{j})$
+\end_inset
+
+ fixing 
+\begin_inset Formula $s$
+\end_inset
+
+ and 
+\begin_inset Formula $L(K)$
+\end_inset
+
+ pointwise.
+ For 
+\begin_inset Formula $d=0,1$
+\end_inset
+
+,
+ integrating the derivative of 
+\begin_inset Formula $e^{-\mathrm{i}dts}\alpha_{t}(h)$
+\end_inset
+
+ from 
+\begin_inset Formula $0$
+\end_inset
+
+ to 
+\begin_inset Formula $1$
+\end_inset
+
+ gives
+\begin_inset Formula 
+\[
+\|\alpha_{1}(h)-\tilde{g}_{j}^{d}h\|_{2}\leq\|\Delta(c(h)-d\delta_{e})\#s\|_{2}=\frac{\pi}{\sqrt{3}}\|c(h)-d\delta_{e}\|_{2},
+\]
+
+\end_inset
+
+since the 
+\begin_inset Formula $ksk^{-1}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $k\in G_{*}$
+\end_inset
+
+,
+ are free centered copies of 
+\begin_inset Formula $s$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Extend 
+\begin_inset Formula $\alpha_{1}$
+\end_inset
+
+ by the identity on the remaining free factors and compose on the left with the automorphism fixing 
+\begin_inset Formula $N$
+\end_inset
+
+ and the other 
+\begin_inset Formula $\tilde{g}_{i}$
+\end_inset
+
+ and sending 
+\begin_inset Formula $\tilde{g}_{j}$
+\end_inset
+
+ to 
+\begin_inset Formula $\tilde{g}_{j}w_{j}^{-1}$
+\end_inset
+
+.
+ The resulting automorphism 
+\begin_inset Formula $\theta_{j}$
+\end_inset
+
+ fixes 
+\begin_inset Formula $L(K)$
+\end_inset
+
+ pointwise and,
+ for 
+\begin_inset Formula $\eta$
+\end_inset
+
+ sufficiently small,
+ satisfies
+\begin_inset Formula 
+\[
+\|\theta_{j}(w_{j})-\tilde{g}_{j}\|_{2}<\delta,\qquad\|\theta_{j}(h)-h\|_{2}<\delta
+\]
+
+\end_inset
+
+for 
+\begin_inset Formula $h=g_{i,1}$
+\end_inset
+
+ 
+\begin_inset Formula $(1\leq i\leq3)$
+\end_inset
+
+ and 
+\begin_inset Formula $h=w_{i}$
+\end_inset
+
+ 
+\begin_inset Formula $(i<j)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Put 
+\begin_inset Formula $\theta=\theta_{1}\theta_{2}\theta_{3}$
+\end_inset
+
+.
+ By telescoping,
+\begin_inset Formula 
+\[
+\|\theta(g_{i,1})-g_{i,1}\|_{2}\leq3\delta,\qquad\|\theta(w_{j})-\tilde{g}_{j}\|_{2}\leq(4-j)\delta,
+\]
+
+\end_inset
+
+since the factors to the right of 
+\begin_inset Formula $\theta_{j}$
+\end_inset
+
+ move 
+\begin_inset Formula $w_{j}$
+\end_inset
+
+ by less than 
+\begin_inset Formula $\delta$
+\end_inset
+
+ each and those to its left fix 
+\begin_inset Formula $\tilde{g}_{j}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Put 
+\begin_inset Formula $B=L(K)$
+\end_inset
+
+.
+ By the discussion following 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:stages"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ both 
+\begin_inset Formula $N=L(G(K;H))$
+\end_inset
+
+ and 
+\begin_inset Formula $B*M=L(G(K;\{e\}))$
+\end_inset
+
+ are isomorphic to 
+\begin_inset Formula $L(\mathbb{F}_{\infty})$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $(B*M)*_{B}N=N*M$
+\end_inset
+
+,
+ Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:finiteaap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ with 
+\begin_inset Formula $P=B*M$
+\end_inset
+
+ and 
+\begin_inset Formula $Q=N$
+\end_inset
+
+ gives a trace preserving isomorphism 
+\begin_inset Formula $\phi_{0}:N\to N*M$
+\end_inset
+
+ fixing 
+\begin_inset Formula $B$
+\end_inset
+
+ pointwise and moving each 
+\begin_inset Formula $g_{i,1}$
+\end_inset
+
+ and 
+\begin_inset Formula $w_{i}$
+\end_inset
+
+ by less than 
+\begin_inset Formula $\delta$
+\end_inset
+
+ in 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+.
+ Taking 
+\begin_inset Formula $\phi=\theta\circ\phi_{0}$
+\end_inset
+
+ proves the lemma since 
+\begin_inset Formula $4\delta=\varepsilon$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Construction of the connecting maps
+\end_layout
+
+\begin_layout Proof
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Proof of Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:connecting"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+Fix 
+\begin_inset Formula $n,E,\varepsilon$
+\end_inset
+
+ as in the statement.
+ Write 
+\begin_inset Formula $g,g'$
+\end_inset
+
+ for the two triples at stage 
+\begin_inset Formula $n$
+\end_inset
+
+ and 
+\begin_inset Formula $g',g''$
+\end_inset
+
+ for those at stage 
+\begin_inset Formula $n+1$
+\end_inset
+
+.
+ Identify 
+\begin_inset Formula $K$
+\end_inset
+
+ with the symmetric group on the ordered triple 
+\begin_inset Formula $(2n+5,2n+1,2n+2)$
+\end_inset
+
+,
+ so that 
+\begin_inset Formula $D_{n}\times K\subset A_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $D_{n+1}=D_{n}\times H$
+\end_inset
+
+.
+ Put
+\begin_inset Formula 
+\[
+a=(2n+2,2n+7)(2n+4,2n+8).
+\]
+
+\end_inset
+
+For any words 
+\begin_inset Formula $w_{i}$
+\end_inset
+
+ in 
+\begin_inset Formula $K$
+\end_inset
+
+ and 
+\begin_inset Formula $g'$
+\end_inset
+
+ define
+\begin_inset Formula 
+\begin{equation}
+\rho|_{A_{n}}=\iota_{n},\qquad\rho(g'_{i})=g'_{i},\qquad\rho(g_{i})=w_{i}h_{i},\qquad h_{i}=\begin{cases}
+ag''_{i} & \text{for }\Lambda,\\
+ag''_{i}a^{-1} & \text{for }\Gamma.
+\end{cases}\label{eq:quotient}
+\end{equation}
+
+\end_inset
+
+Both choices give homomorphisms 
+\begin_inset Formula $G_{n}\to G_{n+1}$
+\end_inset
+
+ since 
+\begin_inset Formula $w_{i}$
+\end_inset
+
+ and 
+\begin_inset Formula $h_{i}$
+\end_inset
+
+ commute with 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+.
+ Moreover,
+ 
+\begin_inset Formula $g_{i}\mapsto w_{i}g_{i}$
+\end_inset
+
+ defines an automorphism of 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+ fixing 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $g'$
+\end_inset
+
+.
+ Thus we may take 
+\begin_inset Formula $w_{i}=e$
+\end_inset
+
+ when checking surjectivity and injectivity.
+\end_layout
+
+\begin_layout Proof
+The two transpositions
+\begin_inset Formula 
+\[
+ae_{n+1}a^{-1}=(2n+1,2n+7),\qquad ae_{n+2}a^{-1}=(2n+3,2n+8)
+\]
+
+\end_inset
+
+together with 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ generate 
+\begin_inset Formula $A_{n+1}$
+\end_inset
+
+.
+ In the first case 
+\begin_inset Formula $h_{1}e_{j}h_{1}^{-1}=ae_{j}a^{-1}$
+\end_inset
+
+ for 
+\begin_inset Formula $j=n+1,n+2$
+\end_inset
+
+,
+ since 
+\begin_inset Formula $g''_{1}$
+\end_inset
+
+ commutes with 
+\begin_inset Formula $D_{n+2}\subset A_{n}$
+\end_inset
+
+.
+ Thus both transpositions belong to the image of 
+\begin_inset Formula $\rho$
+\end_inset
+
+.
+ Hence the image contains 
+\begin_inset Formula $A_{n+1}$
+\end_inset
+
+ and all 
+\begin_inset Formula $g''_{i}=a^{-1}h_{i}$
+\end_inset
+
+,
+ proving surjectivity.
+\end_layout
+
+\begin_layout Proof
+In the second case the same two transpositions show that 
+\begin_inset Formula $A_{n}\cap aD_{n+2}a^{-1}=D_{n}$
+\end_inset
+
+,
+ since each moves a different point outside 
+\begin_inset Formula $\{1,\ldots,2n+6\}$
+\end_inset
+
+.
+ In the semidirect product description following 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:stages"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+,
+ the map on free generators preserves the index 
+\begin_inset Formula $i$
+\end_inset
+
+ and acts on the cosets by
+\begin_inset Formula 
+\[
+bD_{n}\longmapsto baD_{n+2},\qquad bD_{n+1}\longmapsto bD_{n+1}\qquad(b\in A_{n}).
+\]
+
+\end_inset
+
+Both maps are injective and their images lie in different summands.
+ Since 
+\begin_inset Formula $\rho$
+\end_inset
+
+ is also injective on 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+,
+ it is injective on 
+\begin_inset Formula $G_{n}$
+\end_inset
+
+.
+ Its image is proper since it projects onto 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ under the retraction 
+\begin_inset Formula $G_{n+1}\to A_{n+1}$
+\end_inset
+
+ killing both triples.
+\end_layout
+
+\begin_layout Proof
+It remains to choose the 
+\begin_inset Formula $w_{i}$
+\end_inset
+
+ so that 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:step"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ holds.
+ Put
+\begin_inset Formula 
+\[
+P=\langle A_{n+1},g''\mid[g'',D_{n+2}]=1\rangle,\qquad\widehat{G}=P*_{A_{n}}G_{n},
+\]
+
+\end_inset
+
+and let 
+\begin_inset Formula $J:G_{n}\hookrightarrow\widehat{G}$
+\end_inset
+
+ denote the second inclusion.
+ The presentations give
+\begin_inset Formula 
+\begin{align*}
+G_{n+1} & =P*_{D_{n}\times K}(D_{n}\times G_{*}),\\
+\widehat{G} & =P*_{D_{n}\times K}\big(D_{n}\times(G_{*}*\mathbb{F}_{3})\big).
+\end{align*}
+
+\end_inset
+
+Here 
+\begin_inset Formula $g_{i,1}\in G_{*}$
+\end_inset
+
+ corresponds to 
+\begin_inset Formula $g'_{i}$
+\end_inset
+
+ in the first decomposition and to 
+\begin_inset Formula $J(g'_{i})$
+\end_inset
+
+ in the second.
+ We take 
+\begin_inset Formula $\tilde{g}_{i}=J(g_{i})h_{i}^{-1}$
+\end_inset
+
+ as the generators of 
+\begin_inset Formula $\mathbb{F}_{3}$
+\end_inset
+
+.
+ Indeed,
+ adjoining the 
+\begin_inset Formula $J(g_{i})$
+\end_inset
+
+ to 
+\begin_inset Formula $G_{n+1}$
+\end_inset
+
+ imposes only the relations 
+\begin_inset Formula $[J(g_{i}),D_{n}]=1$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $h_{i}\in P$
+\end_inset
+
+ commutes with 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+,
+ the substitution 
+\begin_inset Formula $J(g_{i})=\tilde{g}_{i}h_{i}$
+\end_inset
+
+ gives exactly 
+\begin_inset Formula $[\tilde{g}_{i},D_{n}]=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Choose 
+\begin_inset Formula $w_{i}$
+\end_inset
+
+ and 
+\begin_inset Formula $\phi$
+\end_inset
+
+ as in Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:words"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ with tolerance 
+\begin_inset Formula $\delta>0$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $\phi$
+\end_inset
+
+ fixes 
+\begin_inset Formula $L(K)$
+\end_inset
+
+ pointwise,
+ the two decompositions give an isomorphism
+\begin_inset Formula 
+\[
+\Phi=\mathrm{id}_{L(P)}*_{L(D_{n}\times K)}(\mathrm{id}_{L(D_{n})}\otimes\phi):L(G_{n+1})\longrightarrow L(\widehat{G}).
+\]
+
+\end_inset
+
+It fixes 
+\begin_inset Formula $L(P)$
+\end_inset
+
+ pointwise,
+ and
+\begin_inset Formula 
+\begin{align*}
+\|\Phi(\rho(g_{i}))-J(g_{i})\|_{2} & =\|\phi(w_{i})h_{i}-\tilde{g}_{i}h_{i}\|_{2}<\delta,\\
+\|\Phi(\rho(g'_{i}))-J(g'_{i})\|_{2} & =\|\phi(g_{i,1})-g_{i,1}\|_{2}<\delta.
+\end{align*}
+
+\end_inset
+
+By telescoping and linearity,
+ for 
+\begin_inset Formula $\delta$
+\end_inset
+
+ sufficiently small we have 
+\begin_inset Formula $\|\Phi(\rho(x))-J(x)\|_{2}<\varepsilon/2$
+\end_inset
+
+ for all 
+\begin_inset Formula $x\in E$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Proof
+Since 
+\begin_inset Formula $D_{n+2}$
+\end_inset
+
+ has trivial core in 
+\begin_inset Formula $A_{n+1}$
+\end_inset
+
+,
+ we have 
+\begin_inset Formula $L(P)\cong L(\mathbb{F}_{\infty})$
+\end_inset
+
+ as for 
+\begin_inset Formula $L(G_{n})$
+\end_inset
+
+.
+ By Lemma
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "lem:finiteaap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ we can approximate 
+\begin_inset Formula $J:L(G_{n})\hookrightarrow L(\widehat{G})$
+\end_inset
+
+ within 
+\begin_inset Formula $\varepsilon/2$
+\end_inset
+
+ on 
+\begin_inset Formula $E$
+\end_inset
+
+ by an isomorphism 
+\begin_inset Formula $\psi$
+\end_inset
+
+.
+ Thus 
+\begin_inset Formula $\sigma=\Phi^{-1}\circ\psi$
+\end_inset
+
+ satisfies 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:step"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Arh"
+literal "false"
+
+\end_inset
+
+ C.
+\begin_inset space ~
+\end_inset
+
+Arhancet,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Markov dilations of semigroups of Fourier multipliers}"
+target "https://doi.org/10.1007/s11117-022-00950-w"
+literal "true"
+
+\end_inset
+
+,
+ Positivity 
+\series bold
+26
+\series default
+ (2022),
+ Paper No.
+\begin_inset space ~
+\end_inset
+
+83.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "BCG"
+literal "false"
+
+\end_inset
+
+ P.
+\begin_inset space ~
+\end_inset
+
+Biane,
+ M.
+\begin_inset space ~
+\end_inset
+
+Capitaine and A.
+\begin_inset space ~
+\end_inset
+
+Guionnet,
+ 
+\emph on
+Large deviation bounds for matrix Brownian motion
+\emph default
+,
+ Invent.
+ Math.
+ 
+\series bold
+152
+\series default
+ (2003),
+ 433–459.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "BS"
+literal "false"
+
+\end_inset
+
+ P.
+\begin_inset space ~
+\end_inset
+
+Biane and R.
+\begin_inset space ~
+\end_inset
+
+Speicher,
+ 
+\emph on
+Stochastic calculus with respect to free Brownian motion and analysis on Wigner space
+\emph default
+,
+ Probab.
+ Theory Related Fields 
+\series bold
+112
+\series default
+ (1998),
+ 373–409.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "CGMTD"
+literal "false"
+
+\end_inset
+
+ C.
+\begin_inset space ~
+\end_inset
+
+T.
+\begin_inset space ~
+\end_inset
+
+Conley,
+ D.
+\begin_inset space ~
+\end_inset
+
+Gaboriau,
+ A.
+\begin_inset space ~
+\end_inset
+
+S.
+\begin_inset space ~
+\end_inset
+
+Marks and R.
+\begin_inset space ~
+\end_inset
+
+D.
+\begin_inset space ~
+\end_inset
+
+Tucker-Drob,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{One-ended spanning subforests and treeability of groups}"
+target "https://arxiv.org/abs/2104.07431v3"
+literal "true"
+
+\end_inset
+
+,
+ Trans.
+ Amer.
+ Math.
+ Soc.,
+ to appear,
+ arXiv:2104.07431v3.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "CS"
+literal "false"
+
+\end_inset
+
+ A.
+\begin_inset space ~
+\end_inset
+
+Connes and D.
+\begin_inset space ~
+\end_inset
+
+Shlyakhtenko,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{$L^{2}$-homology for von Neumann algebras}"
+target "https://arxiv.org/abs/math/0309343"
+literal "true"
+
+\end_inset
+
+,
+ J.
+ Reine Angew.
+ Math.
+ 
+\series bold
+586
+\series default
+ (2005),
+ 125–168.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "D"
+literal "false"
+
+\end_inset
+
+ Y.
+\begin_inset space ~
+\end_inset
+
+Dąbrowski,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{A free stochastic partial differential equation}"
+target "https://arxiv.org/abs/1008.4742"
+literal "true"
+
+\end_inset
+
+,
+ Ann.
+ Inst.
+ Henri Poincaré Probab.
+ Stat.
+ 
+\series bold
+50
+\series default
+ (2014),
+ 1404–1455.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Dy"
+literal "false"
+
+\end_inset
+
+ K.
+\begin_inset space ~
+\end_inset
+
+Dykema,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{A description of amalgamated free products of finite von Neumann algebras over finite-dimensional subalgebras}"
+target "https://arxiv.org/abs/0911.2052"
+literal "true"
+
+\end_inset
+
+,
+ Bull.
+ Lond.
+ Math.
+ Soc.
+ 
+\series bold
+43
+\series default
+ (2011),
+ 63–74.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "ES"
+literal "false"
+
+\end_inset
+
+ G.
+\begin_inset space ~
+\end_inset
+
+Elek and E.
+\begin_inset space ~
+\end_inset
+
+Szabó,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Hyperlinearity, essentially free actions and $L^{2}$-invariants. The sofic property}"
+target "https://arxiv.org/abs/math/0408400"
+literal "true"
+
+\end_inset
+
+,
+ Math.
+ Ann.
+ 
+\series bold
+332
+\series default
+ (2005),
+ 421–441.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Gab"
+literal "false"
+
+\end_inset
+
+ D.
+\begin_inset space ~
+\end_inset
+
+Gaboriau,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Invariants $\\ell^2$ de relations d'\\'equivalence et de groupes}"
+target "https://doi.org/10.1007/s102400200002"
+literal "true"
+
+\end_inset
+
+,
+ Publ.
+ Math.
+ Inst.
+ Hautes Études Sci.
+ 
+\series bold
+95
+\series default
+ (2002),
+ 93–150.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "GL"
+literal "false"
+
+\end_inset
+
+ D.
+\begin_inset space ~
+\end_inset
+
+Gaboriau and R.
+\begin_inset space ~
+\end_inset
+
+Lyons,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{A measurable-group-theoretic solution to von Neumann's problem}"
+target "https://doi.org/10.1007/s00222-009-0187-5"
+literal "true"
+
+\end_inset
+
+,
+ Invent.
+ Math.
+ 
+\series bold
+177
+\series default
+ (2009),
+ 533–540.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "GW"
+literal "false"
+
+\end_inset
+
+ Ł.
+\begin_inset space ~
+\end_inset
+
+Grabowski and M.
+\begin_inset space ~
+\end_inset
+
+Wirth,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Von Neumann algebras of limit groups and free complementation}"
+target "https://arxiv.org/abs/2612.29318"
+literal "true"
+
+\end_inset
+
+,
+ preprint,
+ arXiv:2612.29318 (2026).
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Guichardet"
+literal "false"
+
+\end_inset
+
+ A.
+\begin_inset space ~
+\end_inset
+
+Guichardet,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Symmetric Hilbert Spaces and Related Topics}"
+target "https://doi.org/10.1007/BFb0070306"
+literal "true"
+
+\end_inset
+
+,
+ Lecture Notes in Mathematics,
+ vol.
+\begin_inset space ~
+\end_inset
+
+261,
+ Springer-Verlag,
+ Berlin–New York,
+ 1972.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "HJK"
+literal "false"
+
+\end_inset
+
+ B.
+\begin_inset space ~
+\end_inset
+
+Hayes,
+ D.
+\begin_inset space ~
+\end_inset
+
+Jekel and S.
+\begin_inset space ~
+\end_inset
+
+Kunnawalkam Elayavalli,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Vanishing first cohomology and strong $1$-boundedness for von Neumann algebras}"
+target "https://arxiv.org/abs/2110.12324"
+literal "true"
+
+\end_inset
+
+,
+ J.
+ Noncommut.
+ Geom.
+ 
+\series bold
+18
+\series default
+ (2024),
+ 383–409.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "HJKT"
+literal "false"
+
+\end_inset
+
+ B.
+\begin_inset space ~
+\end_inset
+
+Hayes,
+ D.
+\begin_inset space ~
+\end_inset
+
+Jekel and S.
+\begin_inset space ~
+\end_inset
+
+Kunnawalkam Elayavalli,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Property (T) and strong $1$-boundedness for von Neumann algebras}"
+target "https://arxiv.org/abs/2107.03278"
+literal "true"
+
+\end_inset
+
+,
+ J.
+ Inst.
+ Math.
+ Jussieu 
+\series bold
+25
+\series default
+ (2026),
+ 2999–3032.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Hjo"
+literal "false"
+
+\end_inset
+
+ G.
+\begin_inset space ~
+\end_inset
+
+Hjorth,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{A lemma for cost attained}"
+target "https://doi.org/10.1016/j.apal.2005.05.034"
+literal "true"
+
+\end_inset
+
+,
+ Ann.
+ Pure Appl.
+ Logic 
+\series bold
+143
+\series default
+ (2006),
+ 87–102.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Jung"
+literal "false"
+
+\end_inset
+
+ K.
+\begin_inset space ~
+\end_inset
+
+Jung,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{A free entropy dimension lemma}"
+target "https://arxiv.org/abs/math/0207149"
+literal "true"
+
+\end_inset
+
+,
+ Pacific J.
+ Math.
+ 
+\series bold
+211
+\series default
+ (2003),
+ 265–271.
+ 
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Jdiff"
+literal "false"
+
+\end_inset
+
+ K.
+\begin_inset space ~
+\end_inset
+
+Jung,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{The free entropy dimension of hyperfinite von Neumann algebras}"
+target "https://arxiv.org/abs/math/0112039"
+literal "true"
+
+\end_inset
+
+,
+ Trans.
+ Amer.
+ Math.
+ Soc.
+ 
+\series bold
+355
+\series default
+ (2003),
+ 5053–5089.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "J2"
+literal "false"
+
+\end_inset
+
+ K.
+\begin_inset space ~
+\end_inset
+
+Jung,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Strongly $1$-bounded von Neumann algebras}"
+target "https://arxiv.org/abs/math/0510576"
+literal "true"
+
+\end_inset
+
+,
+ Geom.
+ Funct.
+ Anal.
+ 
+\series bold
+17
+\series default
+ (2007),
+ 1180–1200.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "MS"
+literal "false"
+
+\end_inset
+
+ I.
+\begin_inset space ~
+\end_inset
+
+Mineyev and D.
+\begin_inset space ~
+\end_inset
+
+Shlyakhtenko,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Non-microstates free entropy dimension for groups}"
+target "https://arxiv.org/abs/math/0312242"
+literal "true"
+
+\end_inset
+
+,
+ Geom.
+ Funct.
+ Anal.
+ 
+\series bold
+15
+\series default
+ (2005),
+ 476–490.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "MingoSp"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+A.
+\begin_inset space ~
+\end_inset
+
+Mingo and R.
+\begin_inset space ~
+\end_inset
+
+Speicher,
+ 
+\emph on
+Free Probability and Random Matrices
+\emph default
+,
+ Fields Institute Monographs,
+ vol.
+\begin_inset space ~
+\end_inset
+
+35,
+ Springer,
+ 2017.
+ 
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Iso"
+literal "false"
+
+\end_inset
+
+ OpenAI,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{An isomorphism of the free group factors}"
+target "https://github.com/openai/math/tree/main/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026"
+literal "true"
+
+\end_inset
+
+,
+ preprint,
+ October 2026.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "PP"
+literal "false"
+
+\end_inset
+
+ R.
+\begin_inset space ~
+\end_inset
+
+Pemantle and Y.
+\begin_inset space ~
+\end_inset
+
+Peres,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Nonamenable products are not treeable}"
+target "https://doi.org/10.1007/BF02803520"
+literal "true"
+
+\end_inset
+
+,
+ Israel J.
+ Math.
+ 
+\series bold
+118
+\series default
+ (2000),
+ 147–155.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Pet"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+Peterson,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{The boundaries of von Neumann algebras}"
+target "https://doi.org/10.1137/25M1807204"
+literal "true"
+
+\end_inset
+
+,
+ Proc.
+ Int.
+ Cong.
+ Math.
+ 2026,
+ vol.
+\begin_inset space ~
+\end_inset
+
+4,
+ SIAM,
+ 2026,
+ 751–769.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "PetSin"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+Peterson and T.
+\begin_inset space ~
+\end_inset
+
+Sinclair,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{On cocycle superrigidity for Gaussian actions}"
+target "https://doi.org/10.1017/S0143385710000751"
+literal "true"
+
+\end_inset
+
+,
+ Ergodic Theory Dynam.
+ Systems 
+\series bold
+32
+\series default
+ (2012),
+ 249–272.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "PS"
+literal "false"
+
+\end_inset
+
+ S.
+\begin_inset space ~
+\end_inset
+
+Popa and D.
+\begin_inset space ~
+\end_inset
+
+Shlyakhtenko,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Representing interpolated free group factors as group factors}"
+target "https://arxiv.org/abs/1805.10707"
+literal "true"
+
+\end_inset
+
+,
+ Groups Geom.
+ Dyn.
+ 
+\series bold
+14
+\series default
+ (2020),
+ 837–855.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Lower"
+literal "false"
+
+\end_inset
+
+ D.
+\begin_inset space ~
+\end_inset
+
+Shlyakhtenko,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Lower estimates on microstates free entropy dimension}"
+target "https://msp.org/apde/2009/2-2/apde-v2-n2-p01-p.pdf"
+literal "true"
+
+\end_inset
+
+,
+ Anal.
+ PDE 
+\series bold
+2
+\series default
+ (2009),
+ 119–146.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Sh"
+literal "false"
+
+\end_inset
+
+ D.
+\begin_inset space ~
+\end_inset
+
+Shlyakhtenko,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{Von Neumann algebras of sofic groups with $\\beta_1^{(2)}=0$ are strongly $1$-bounded}"
+target "https://arxiv.org/abs/1604.08606"
+literal "true"
+
+\end_inset
+
+,
+ J.
+ Operator Theory 
+\series bold
+85
+\series default
+ (2021),
+ 217–228.
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Semicirc"
+literal "false"
+
+\end_inset
+
+ D.
+\begin_inset space ~
+\end_inset
+
+Shlyakhtenko,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{On the isomorphism of semicircular algebras: Free complementation in free group factors}"
+target "https://arxiv.org/abs/2610.19590v2"
+literal "true"
+
+\end_inset
+
+,
+ arXiv:2610.19590v2 (2026).
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "Voi"
+literal "false"
+
+\end_inset
+
+ D.
+\begin_inset space ~
+\end_inset
+
+Voiculescu,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "\\emph{A strengthened asymptotic freeness result for random matrices with applications to free entropy}"
+target "https://doi.org/10.1155/S107379289800004X"
+literal "true"
+
+\end_inset
+
+,
+ Int.
+ Math.
+ Res.
+ Not.
+ (1998),
+ no.
+\begin_inset space ~
+\end_inset
+
+1,
+ 41–63.
+\end_layout
+
+\end_body
+\end_document

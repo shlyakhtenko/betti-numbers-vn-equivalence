@@ -1,0 +1,20 @@
+#!/bin/sh
+set -eu
+# Render exactly what is staged. Never stage other working tree changes.
+cd "$(git rev-parse --show-toplevel)"
+if ! git diff --quiet -- index.html site/checkpoint.txt; then
+    echo 'Unstaged tracker changes. Review and stage the generated files first.' >&2
+    exit 1
+fi
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+git checkout-index --all --prefix="$snapshot/"
+(
+    cd "$snapshot"
+    python3 -c 'from datetime import datetime, timezone; print(datetime.now(timezone.utc).isoformat(timespec="microseconds"))' >site/checkpoint.txt
+    python3 tools/render.py
+    python3 tools/test.py
+)
+cp "$snapshot/site/checkpoint.txt" site/checkpoint.txt
+cp "$snapshot/index.html" index.html
+git add -- site/checkpoint.txt index.html

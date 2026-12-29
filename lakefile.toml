@@ -1,0 +1,20 @@
+name = "microstates"
+version = "0.1.0"
+defaultTargets = ["Microstates"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c5ea00351c28e24afc9f0f84379aa41082b1188f"
+
+[[lean_lib]]
+name = "Microstates"
+
+[[lean_lib]]
+name = "Complementation"
+
+[[lean_lib]]
+name = "FreeComplements"
+
+[[lean_lib]]
+name = "CStarAbsorption"

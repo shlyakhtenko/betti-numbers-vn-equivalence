@@ -1,0 +1,202 @@
+{
+  "pages": 22,
+  "tex": "419bdc23b770903cc2e9752afbe4f191950891c29fa15d3ab1278440958e5dbb",
+  "labels": {
+    "thm:invariance": [
+      "A",
+      1
+    ],
+    "thm:counter": [
+      "B",
+      1
+    ],
+    "thm:main": [
+      "C",
+      2
+    ],
+    "eq:intro": [
+      "1.1",
+      3
+    ],
+    "eq:recover": [
+      "1.2",
+      4
+    ],
+    "eq:rotation": [
+      "1.3",
+      4
+    ],
+    "eq:estimate": [
+      "1.4",
+      4
+    ],
+    "sec:coc": [
+      "2",
+      5
+    ],
+    "eq:fox": [
+      "2.1",
+      6
+    ],
+    "eq:finite": [
+      "2.2",
+      6
+    ],
+    "eq:dimension": [
+      "2.3",
+      6
+    ],
+    "eq:columns": [
+      "2.4",
+      6
+    ],
+    "prop:kernel": [
+      "2.3",
+      6
+    ],
+    "eq:kernelbound": [
+      "2.5",
+      6
+    ],
+    "lem:separate": [
+      "2.4",
+      6
+    ],
+    "eq:overlap": [
+      "2.6",
+      7
+    ],
+    "lem:cutenergy": [
+      "2.5",
+      7
+    ],
+    "lem:cuttrace": [
+      "2.6",
+      8
+    ],
+    "lem:exponential": [
+      "2.7",
+      8
+    ],
+    "cor:cocycles": [
+      "2.8",
+      10
+    ],
+    "sec:sde": [
+      "3",
+      10
+    ],
+    "eq:iden": [
+      "3.1",
+      10
+    ],
+    "thm:flow": [
+      "3.1",
+      10
+    ],
+    "eq:flow": [
+      "3.2",
+      10
+    ],
+    "lem:unitary": [
+      "3.2",
+      10
+    ],
+    "lem:jones": [
+      "3.3",
+      11
+    ],
+    "eq:jones": [
+      "3.3",
+      11
+    ],
+    "lem:ident": [
+      "3.4",
+      11
+    ],
+    "eq:projected": [
+      "3.4",
+      11
+    ],
+    "eq:split": [
+      "3.5",
+      12
+    ],
+    "eq:survive": [
+      "3.6",
+      13
+    ],
+    "sec:pack": [
+      "4",
+      13
+    ],
+    "prop:packing": [
+      "4.1",
+      13
+    ],
+    "eq:packing": [
+      "4.1",
+      14
+    ],
+    "thm:dimension": [
+      "4.2",
+      15
+    ],
+    "sec:extensions": [
+      "4.3",
+      16
+    ],
+    "cor:det": [
+      "4.4",
+      16
+    ],
+    "sec:examples": [
+      "5",
+      16
+    ],
+    "thm:examples": [
+      "5.1",
+      16
+    ],
+    "lem:connecting": [
+      "5.2",
+      17
+    ],
+    "eq:step": [
+      "5.1",
+      17
+    ],
+    "lem:intertwine": [
+      "5.3",
+      17
+    ],
+    "lem:limitcohom": [
+      "5.4",
+      17
+    ],
+    "eq:stages": [
+      "5.2",
+      18
+    ],
+    "sec:words": [
+      "5.8",
+      18
+    ],
+    "lem:finiteaap": [
+      "5.9",
+      18
+    ],
+    "eq:localgroup": [
+      "5.3",
+      19
+    ],
+    "lem:words": [
+      "5.10",
+      19
+    ],
+    "eq:quotient": [
+      "5.4",
+      20
+    ]
+  }
+}

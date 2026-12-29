@@ -1,0 +1,1790 @@
+%% LyX 2.4.4 created this file.  For more info, see https://www.lyx.org/.
+%% Do not edit unless you really know what you are doing.
+\documentclass[11pt,reqno]{amsart}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amstext}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage[letterpaper]{geometry}
+\geometry{verbose,tmargin=1.06in,bmargin=1.02in,lmargin=1.1in,rmargin=1.1in}
+\usepackage[unicode=true,
+ bookmarks=true,bookmarksnumbered=false,bookmarksopen=false,
+ breaklinks=false,pdfborder={0 0 1},backref=false,colorlinks=false]
+ {hyperref}
+\hypersetup{pdftitle={Vanishing of the first L2-Betti number and W*-equivalence},
+ hidelinks}
+
+\makeatletter
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Textclass specific LaTeX commands.
+\numberwithin{equation}{section}
+\numberwithin{figure}{section}
+\newtheoremstyle{mainresultstyle}{}{}{\itshape}{}{\bfseries}{.}{.5em}
+  {\thmname{#1}\thmnumber{ #2}\thmnote{ {\normalfont[#3]}}}
+\theoremstyle{mainresultstyle}
+\newtheorem{mainresult}{Theorem}
+\renewcommand{\themainresult}{\Alph{mainresult}}
+\theoremstyle{plain}
+\newtheorem{thm}{\protect\theoremname}[section]
+\let\c@subsection\c@thm
+\theoremstyle{plain}
+\newtheorem{prop}[thm]{\protect\propositionname}
+\theoremstyle{plain}
+\newtheorem{lem}[thm]{\protect\lemmaname}
+\theoremstyle{plain}
+\newtheorem{cor}[thm]{\protect\corollaryname}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{\protect\remarkname}
+
+\@ifundefined{date}{}{\date{}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
+\geometry{marginparwidth=0.75in}
+\usepackage[expansion=false]{microtype}
+\setlength{\emergencystretch}{1em}
+\allowdisplaybreaks[1]
+\raggedbottom
+
+\makeatother
+
+\providecommand{\corollaryname}{Corollary}
+\providecommand{\lemmaname}{Lemma}
+\providecommand{\propositionname}{Proposition}
+\providecommand{\remarkname}{Remark}
+\providecommand{\theoremname}{Theorem}
+
+\begin{document}
+\title[The first $L^{2}$-Betti number and $W^{*}$-equivalence]{Vanishing of the first $L^{2}$-Betti number and $W^{*}$-equivalence}
+\date{\today}
+\author{Dima Shlyakhtenko}
+\address{Department of Mathematics, UCLA, Los Angeles, CA 90095}
+\email{shlyakht@math.ucla.edu}
+\begin{abstract}
+We use free stochastic calculus to show that the free entropy dimension
+formula $\delta_{0}(\mathbb{C}G)=1+\beta_{1}^{(2)}(G)$ holds for
+every infinite finitely presented group $G$ for which $L(G)$ embeds
+into $R^{\omega}$. We deduce that for finitely presented sofic groups,
+vanishing of the first $L^{2}$-Betti number is invariant under (stable)
+$W^{*}$-equivalence. In fact, for an infinite group $G$ in this
+class, $\beta_{1}^{(2)}(G)=0$ if and only if $L(G)$ is strongly
+$1$-bounded. Finite generation alone does not suffice for this invariance.
+We construct a non-treeable finitely generated sofic ICC group $\Lambda$
+such that $\beta_{1}^{(2)}(\Lambda)=0$ and $L(\Lambda)\cong L(\mathbb{F}_{2})$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Let $G,G'$ be discrete groups. Recall that $G$ and $G'$ are called
+$W^{*}$-equivalent if there is a trace-preserving isomorphism $L(G)\cong L(G')$
+(see \cite[Section~4]{Pet} and \cite[Section~4.1]{PS}). OpenAI's
+proof of the isomorphism of free group factors \cite{Iso} ruled out
+the possibility (see e.g. \cite{CS}) that even the first $L^{2}$-Betti
+number can be an invariant of $W^{*}$-equivalence. Indeed, the free
+groups $\mathbb{F}_{n}$, $2\leq n\leq\infty$, are all $W^{*}$-equivalent,
+and $\beta_{1}^{(2)}(\mathbb{F}_{n})=n-1$ \cite[Example~1.6]{Gab}.
+
+Nonetheless, this left open the question, raised in \cite[p.~2]{Semicirc},
+whether the first $L^{2}$-Betti numbers of $W^{*}$-equivalent groups
+must vanish simultaneously. Our first result, Theorem~\ref{thm:invariance},
+gives an affirmative answer for finitely presented sofic groups.
+\begin{mainresult}
+\label{thm:invariance} Let $G$ and $G'$ be (stably) $W^{*}$-equivalent
+finitely presented sofic groups. Then 
+\[
+\beta_{1}^{(2)}(G)=0\quad\Longleftrightarrow\quad\beta_{1}^{(2)}(G')=0.
+\]
+In fact, for every infinite finitely presented sofic group $G$, 
+\[
+\beta_{1}^{(2)}(G)=0\quad\Longleftrightarrow\quad L(G)\text{ is strongly \ensuremath{1}-bounded}.
+\]
+\end{mainresult}
+
+Here $G$ and $G'$ are stably $W^{*}$-equivalent if the semifinite
+von Neumann algebras $L(G)\mathbin{\overline{\otimes}}B(\ell^{2}(\mathbb{N}))$
+and $L(G')\mathbin{\overline{\otimes}}B(\ell^{2}(\mathbb{N}))$ are
+isomorphic.
+
+Our second result, Theorem~\ref{thm:counter}, gives a negative answer
+if we do not require finite presentation, even for finitely generated
+sofic ICC groups.
+\begin{mainresult}[Theorem~\ref{thm:examples}]
+\label{thm:counter} There exist countable ICC groups $\Lambda$
+and $\Gamma$ with the following properties.
+\begin{itemize}
+\item $L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2})$, yet $\beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0$.
+\item Both $\Lambda$ and $\Gamma$ are locally embeddable into finite groups
+and hence sofic.
+\item Neither $\Lambda$ nor $\Gamma$ is treeable.
+\item $\Lambda$ is finitely generated but not finitely presented.
+\item $\Gamma$ is a strictly increasing union of finitely generated virtually
+free groups.
+\end{itemize}
+\end{mainresult}
+
+It follows that there can be no cohomology theory for tracial von
+Neumann algebras which, when applied to $L(G)$, detects even the
+vanishing of $\beta_{1}^{(2)}(G)$ for all finitely generated sofic
+groups $G$. Theorem~\ref{thm:invariance} leaves this possibility
+open for finitely presented sofic groups.
+
+Theorem~\ref{thm:counter} also answers a question raised in \cite[Sections~4.4--4.6]{PS}.
+Both $\Gamma$ and $\Lambda$ are $W^{*}$-free, yet neither is treeable.
+Indeed, a treeable group with vanishing first $L^{2}$-Betti number
+cannot be non-amenable \cite[Proposition~6.10]{Gab}. The group $\Gamma$
+is thus non-treeable even though every finitely generated subgroup
+of $\Gamma$ is strongly treeable \cite[Theorem~B.3(10)]{CGMTD}.
+Indeed, any such subgroup lies in a single stage of the increasing
+union and is therefore virtually free. (See also \cite[Theorem~1.3]{PP}.)
+
+A natural question left open by the present paper is whether, for
+a large class of groups (e.g., sofic groups admitting a finite classifying
+space), the vanishing of the $n$-th $L^{2}$-Betti number is a $W^{*}$-equivalence
+invariant for every $n$.
+
+We prove Theorem~\ref{thm:counter} in Section~\ref{sec:examples}.
+Following the strategy outlined in \cite[Remark~3.7]{Sh}, we deduce
+Theorem~\ref{thm:invariance} from Theorem~\ref{thm:main} below,
+which proves \cite[Conjecture~3.6]{Sh}.
+
+Let $F$ be a finite symmetric generating set of $G$. We identify
+$G$ with the canonical basis of its group algebra $\mathbb{C}G$.
+We write $g$ both for an element of $G$ and for the corresponding
+unitary. Put 
+\[
+U=(g)_{g\in F},\qquad X=(\operatorname{Re}U,\operatorname{Im}U).
+\]
+Recall that $\delta_{0}(X)$ depends only on the unital $*$-algebra
+generated by $X$ \cite{Voi}, which in our case is $\mathbb{C}G$.
+\begin{mainresult}[Theorem~\ref{thm:dimension}]
+\label{thm:main} Let $G$ be an infinite finitely presented group.
+Assume that $L(G)$ embeds, trace preservingly, into an ultrapower
+of the hyperfinite $\mathrm{II}_{1}$ factor. Then 
+\[
+\delta_{0}(X)=\delta_{0}(\mathbb{C}G)=1+\beta_{1}^{(2)}(G).
+\]
+\end{mainresult}
+
+\begin{proof}[Proof of Theorem~\ref{thm:invariance}]
+Let $G$ be an infinite finitely presented sofic group. If $\beta_{1}^{(2)}(G)=0$,
+then $L(G)$ is strongly $1$-bounded by \cite[Theorem~3.2]{Sh} (see
+also \cite{HJK}). Conversely, if $L(G)$ is strongly $1$-bounded,
+then $\delta_{0}(X)\leq1$ by \cite{J2}. Since $G$ is sofic, $L(G)$
+embeds into $R^{\omega}$ by \cite{ES}, so Theorem~\ref{thm:main}
+gives $\beta_{1}^{(2)}(G)=0$.
+
+For the first assertion we may assume that both groups are infinite,
+since stable isomorphism preserves the existence of minimal projections.
+If $\beta_{1}^{(2)}(G)=0$, each factor summand of $L(G)$ is strongly
+$1$-bounded by \cite[Lemma~4.2]{HJKT}. The factor summands of $L(G')$
+are amplifications of these and hence strongly $1$-bounded by \cite[Proposition~1.3]{HJKT}.
+The remaining summand, if any, has diffuse center and is also strongly
+$1$-bounded \cite[Section~2.3]{HJKT}. Thus $\delta_{0}(\mathbb{C}G')\leq1$
+by \cite[Corollary~4.9]{HJKT}, and Theorem~\ref{thm:main} gives
+$\beta_{1}^{(2)}(G')=0$.
+\end{proof}
+For the group $\Lambda$ of Theorem~\ref{thm:counter} we have 
+\[
+1\leq\delta_{0}(\mathbb{C}\Lambda)\leq\delta^{*}(\mathbb{C}\Lambda)=1+\beta_{1}^{(2)}(\Lambda)=1
+\]
+by \cite{BCG,Jdiff,MS}, whereas $\delta_{0}(\mathbb{C}\mathbb{F}_{2})=2$
+by Theorem~\ref{thm:main}. Thus it is the implication from vanishing
+to strong $1$-boundedness in Theorem~\ref{thm:invariance} that
+fails for $\Lambda$.
+
+\subsection*{Notation}
+
+Write $|g|_{F}$ for word length. We identify $\mathbb{C}G$ with
+its canonical images in $C_{\max}^{*}(G)$, $C_{r}^{*}(G)$ and $L(G)$.
+In the left regular representation $g$ acts by $\lambda_{g}$, where
+$(\lambda_{g}\xi)(h)=\xi(g^{-1}h)$. The canonical trace on $L(G)$
+is given by $\tau(a)=\langle a\delta_{e},\delta_{e}\rangle$, where
+$(\delta_{g})_{g\in G}$ is the standard orthonormal basis of $\ell^{2}(G)$.
+We identify $L^{2}(L(G),\tau)$ with $\ell^{2}(G)$ by $a\mapsto a\delta_{e}$.
+For $a\in L^{2}(L(G),\tau)$ the expansion $a=\sum_{g}a(g)g$ converges
+in $L^{2}$.
+
+For a finite set $J$ we identify $\ell^{2}(G\times J,\mathbb{R})$
+with $\ell^{2}(G,\mathbb{R}^{J})$ and write $|\cdot|$ for the Euclidean
+norm on $\mathbb{R}^{J}$. Thus for $c=(c_{j})_{j\in J}:G\to\ell^{2}(G,\mathbb{R}^{J})$
+we have 
+\[
+|c(g)(h)|^{2}=\sum_{j\in J}|c_{j}(g)(h)|^{2},\qquad\|c(g)\|^{2}=\sum_{h\in G}|c(g)(h)|^{2}.
+\]
+
+For a finite set $I$ we write $M_{I}(L(G))$ for the algebra of $|I|\times|I|$
+matrices over $L(G)$ indexed by $I$. We use the trace $\operatorname{Tr}_{G}=\operatorname{Tr}_{M_{I}}\otimes\tau$,
+where $\operatorname{Tr}_{M_{I}}$ is the unnormalized trace on $M_{I}(\mathbb{C})$.
+We omit the subscript $M_{I}$ when the index set is clear. Thus $\operatorname{Tr}_{G}(A)=\sum_{i\in I}\tau(A_{i,i})$
+for $A=(A_{i,j})\in M_{I}(L(G))$, and in particular $\operatorname{Tr}_{G}(1)=|I|$.
+We write 
+\[
+A_{i,j}(g)=\tau(A_{i,j}g^{*}),\qquad\|A\|_{2}^{2}=\operatorname{Tr}_{G}(A^{*}A)=\sum_{i,j,g}|A_{i,j}(g)|^{2}.
+\]
+We call $A$ real if $A_{i,j}(g)\in\mathbb{R}$ for all $i,j\in I$
+and $g\in G$.
+
+For a tracial von Neumann algebra $M$ we write $b^{\mathrm{op}}=J_{M}bJ_{M}$
+for right multiplication by $b^{*}$ on $L^{2}(M)$. With this convention
+$b\mapsto b^{\mathrm{op}}$ is conjugate linear and 
+\[
+(a\otimes b^{\mathrm{op}})\#Y=aYb^{*}.
+\]
+The unitaries $g\otimes g^{\mathrm{op}}$, $g\in G$, form a representation
+of $G$ with the canonical trace. We denote the resulting trace preserving
+embedding by 
+\[
+\Delta:L(G)\longrightarrow L(G)\mathbin{\overline{\otimes}}L(G)^{\mathrm{op}},\qquad\Delta(g)=g\otimes g^{\mathrm{op}}\quad(g\in G).
+\]
+We also write $\Delta$ for its isometric extension to $\ell^{2}(G)$.
+In $L(G)*L(\mathbb{F}_{\infty})$ let $S=(S_{j})_{j\in J}$ be a finite
+subfamily of the standard free semicircular generators of the second
+factor. For $c,c_{j}\in\ell^{2}(G)$ we have 
+\[
+\Delta(c)\#S_{j}=\sum_{g\in G}c(g)gS_{j}g^{*},\qquad\left\Vert \sum_{j}\Delta(c_{j})\#S_{j}\right\Vert _{2}^{2}=\sum_{j}\|c_{j}\|_{2}^{2}.
+\]
+Indeed, the $gS_{j}g^{*}$ form an orthonormal family by freeness,
+so the sums converge in $L^{2}$.
+
+\subsection*{Outline of the proof of Theorem~\ref{thm:main}}
+
+For infinite $G$, the computation of the nonmicrostates free entropy
+dimension in \cite[Theorem~4.1]{MS} and the inequality of \cite{BCG}
+give 
+\[
+\delta_{0}(X)\leq\delta^{*}(X)=1+\beta_{1}^{(2)}(G).
+\]
+We need to prove the reverse inequality.
+
+Suppose that one can find a one-parameter family $(U_{g}(t))_{g\in F}$
+of unitaries in the free product $L(G)*L(\mathbb{F}_{\infty})$ such
+that 
+\begin{align}
+(U_{g}(t))_{g\in F} & \ \text{has the same \ensuremath{*}-distribution as }(g)_{g\in F},\nonumber \\
+U_{g}(t) & =g+\mathrm{i}\sqrt{t}\,\sum_{j}(\Delta(c_{j}(g))\#S_{j})g+O(t)\quad\text{in }L^{2},\quad g\in F.\label{eq:intro}
+\end{align}
+Here $c_{j}(g)\in\ell^{2}(G,\mathbb{R})$. The idea is to obtain $(U_{g}(t))_{g\in F}$
+by integrating an $\ell^{2}$ group cocycle. We first explain how
+to integrate the cocycle and then how to choose it so that the microstates
+estimate of Proposition~\ref{prop:packing} gives the required lower
+bound for $\delta_{0}(X)$.
+
+In Guichardet's construction \cite{Guichardet}, the normalized exponential
+vectors corresponding to $\xi$ and $\eta$ in a real Hilbert space
+have inner product $e^{-\|\xi-\eta\|^{2}/2}$. Parthasarathy and Schmidt
+showed how to integrate an additive cocycle to a circle-valued cocycle
+for the Gaussian action (see \cite[Section~4]{PetSin}). To see this
+in our case, let $c=(c_{j})_{j\in J}$ be a cocycle for the action
+of $G$ by left translation on the first coordinate of $\ell^{2}(G\times J,\mathbb{R})$.
+Let $B_{t}(\xi)$ be a standard cylindrical Brownian motion on this
+space and let $\alpha_{g}(B_{t}(\xi))=B_{t}(\lambda_{g}\xi)$. Since
+$c(gh)=c(g)+\lambda_{g}c(h)$, 
+\[
+Z_{g}(t)=\exp(\mathrm{i}B_{t}(c(g)))\qquad\text{satisfies}\qquad Z_{gh}(t)=Z_{g}(t)\alpha_{g}(Z_{h}(t)).
+\]
+The $Z_{g}(t)$ realize the normalized exponential vectors corresponding
+to $\sqrt{t}\,c(g)$. Indeed, 
+\[
+\mathbb{E}(\overline{Z_{g}(t)}Z_{h}(t))=e^{-t\|c(g)-c(h)\|^{2}/2}.
+\]
+By the cocycle identity, $g\mapsto Z_{g}(t)g$ gives a trace preserving
+embedding of $L(G)$ into the crossed product of the Gaussian algebra
+by $G$ (see \cite[Section~3]{Arh}).
+
+In Section~\ref{sec:sde} we give a free analogue of the Parthasarathy--Schmidt
+construction. For each $g$, $Z_{g}(t)$ is Brownian motion on the
+circle run at speed $\|c(g)\|^{2}$. We replace it by free unitary
+Brownian motion at the same speed. Using a single family of freely
+independent free Brownian motions $(\widetilde{S}_{h,j})_{h\in G,j\in J}$
+for all $g$, we put 
+\[
+dV_{g}=\mathrm{i}\sum_{h,j}c_{j}(g)(h)\,d\widetilde{S}_{h,j}\,V_{g}-\tfrac{1}{2}\|c(g)\|^{2}V_{g}\,dt,\qquad V_{g}(0)=1.
+\]
+For $t>0$ the $V_{g}(t)$ are unitaries in the free group factor
+$\mathcal{W}_{t}\cong L(\mathbb{F}_{\infty})$ generated by these
+Brownian motions up to time $t$. They have the same Gram matrix as
+the $Z_{g}(t)$.
+
+The free Itô formula gives an action $\alpha$ of $G$ satisfying
+\[
+V_{gh}=V_{g}\alpha_{g}(V_{h}),\qquad\alpha_{g}(d\widetilde{S}_{h,j})=V_{g}^{*}\,d\widetilde{S}_{gh,j}\,V_{g}.
+\]
+To remove the conjugation we rotate the increments, setting 
+\[
+dS_{h,j}(t)=V_{h}(t)^{*}\,d\widetilde{S}_{h,j}(t)\,V_{h}(t),\qquad S_{h,j}(0)=0.
+\]
+The $S_{h,j}$ are freely independent free Brownian motions and $\alpha_{g}(S_{h,j})=S_{gh,j}$.
+Thus if $\mathcal{B}_{t}$ is the algebra generated by the $S_{h,j}$
+up to time $t$, we have 
+\[
+\mathcal{B}_{t}\rtimes_{\alpha}G=L(G)*W^{*}(S_{e,j}(s):s\leq t,\ j\in J).
+\]
+Suppose that we can recover the $V_{g}(t)$ from the rotated free
+Brownian motion alone, i.e., that 
+\begin{equation}
+V_{g}(t)\in\mathcal{B}_{t},\qquad g\in G,\quad t>0.\label{eq:recover}
+\end{equation}
+The map $g\mapsto V_{g}(t)g$ then extends to a trace preserving embedding
+of $L(G)$ into this free product.
+
+Identifying $t^{-1/2}S_{e,j}(t)$ with $S_{j}$, we have $S_{h,j}(t)=\sqrt{t}\,hS_{j}h^{*}$.
+To obtain \eqref{eq:intro} for $U_{g}(t)=V_{g}(t)g$, it suffices
+to control the error in replacing $\widetilde{S}_{h,j}$ by $S_{h,j}$
+in the term of order $\sqrt{t}$. We need 
+\begin{equation}
+\varepsilon_{g}(t)=\left\Vert \sum_{h,j}c_{j}(g)(h)\big(\widetilde{S}_{h,j}(t)-S_{h,j}(t)\big)\right\Vert _{2}=O(t),\qquad g\in F,\quad t\downarrow0.\label{eq:rotation}
+\end{equation}
+
+Both \eqref{eq:recover} and \eqref{eq:rotation} are implied by the
+following operator inequality. Let $\mathcal{L}_{\nu}=\sum_{g}\nu(g)(1-g)^{*}(1-g)$
+and $\mathcal{L}_{F}=\mathcal{L}_{\mathbf{1}_{F}}$. We shall choose
+the cocycles so that for some $K<\infty$
+\begin{equation}
+\mathcal{L}_{\mu}\leq K\mathcal{L}_{F}\quad\text{in }C_{\max}^{*}(G),\qquad\mu(h)=\sum_{g\in F}|c(g)(h)|^{2}.\label{eq:estimate}
+\end{equation}
+
+We apply \eqref{eq:estimate} to the Jones projections for two inclusions
+(Lemma~\ref{lem:jones}). For $\mathcal{B}_{t}\subset\mathcal{W}_{t}$,
+Gronwall's inequality gives \eqref{eq:recover} on $F$ and hence
+on $G$ by induction on word length. For $\mathbb{C}1\subset\mathcal{W}_{t}$,
+the free Itô isometry gives \eqref{eq:rotation}.
+
+It remains to choose the cocycles. Finite presentation allows us to
+write the space of cocycles as the kernel of a finite matrix $\mathcal{J}$
+over $\mathbb{R}G$ (compare \cite{Sh}). Let $P$ be the kernel projection.
+Take $J=F$. In Proposition~\ref{prop:kernel} we construct a real
+matrix $A=(A_{g,j})\in M_{F}(L(G))$ with $0\leq A\leq P$ and with
+support projection $P$, for which \eqref{eq:estimate} holds with
+$\mu(h)=\mu_{A}(h)=\sum_{g,j\in F}|A_{g,j}(h)|^{2}$. 
+
+By Hahn--Banach separation we may test \eqref{eq:estimate} one vector
+at a time, allowing the matrix $0\leq A'\leq P$ to depend on the
+vector, provided $\operatorname{Tr}_{G}(P-A')=O(1/K)$ uniformly.
+We obtain $A'$ by applying an operator-valued weight to the intersection
+of $P$ with $1_{F}\otimes p$, where $p$ is the indicator of the
+subgraph of a squared Gaussian exponential vector. 
+
+Since $PA=A$, the columns of $A$ give cocycles $c_{j}(g)=A_{g,j}$.
+Applying Proposition~\ref{prop:packing} to \eqref{eq:intro} gives
+$\delta_{0}(X)\geq\operatorname{rank}_{L(G)}A=\operatorname{Tr}_{G}P=1+\beta_{1}^{(2)}(G)$. 
+
+\subsection*{Outline of the proof of Theorem~\ref{thm:counter}}
+
+Generalizing a construction of Hjorth \cite{Hjo}, Popa and the author
+\cite[Sections~2--3]{PS} obtained strongly treeable groups generating
+interpolated free group factors. We use groups of the same form at
+the finite stages. The main difference lies in the choice of the homomorphisms
+connecting successive stages.
+
+We shall construct $\Lambda$ and $\Gamma$ as inductive limits of
+the same sequence of finitely generated virtually free groups $G_{n}$.
+The connecting maps $G_{n}\to G_{n+1}$ are surjective for $\Lambda$
+and injective with proper image for $\Gamma$. In particular $\Lambda$
+is a quotient of $G_{0}$ and hence finitely generated.
+
+The group $G_{n}$ is generated by a finite subgroup $A_{n}$ and
+six additional letters. In either case $A_{n}$ embeds in the limit,
+which we denote here by $G$. Given a cocycle $b$ on $G_{n}$ with
+coefficients in $\ell^{2}(G)$, we may subtract an inner cocycle to
+make $b$ vanish on $A_{n}$. Each additional letter $g$ commutes
+with a subgroup $D\subset A_{n}$ of order at least $2^{n}$. Hence
+$b(g)$ lies in the space of $D$-fixed vectors, of von Neumann dimension
+at most $2^{-n}$. Restricting cocycles on $G$ to the images of the
+$G_{n}$ and letting $n\to\infty$ gives $\beta_{1}^{(2)}(G)=0$.
+
+By \cite{Dy,Iso}, $L(G_{n})\cong L(\mathbb{F}_{2})$ for every $n$.
+The key point is to retain this isomorphism in the limit. Given a
+finite set $E\subset\mathbb{C}G_{n}$ and $\varepsilon>0$, we choose
+$\rho_{n}:G_{n}\to G_{n+1}$ and an isomorphism $\sigma_{n}:L(G_{n})\to L(G_{n+1})$
+so that 
+\[
+\max_{x\in E}\|\rho_{n}(x)-\sigma_{n}(x)\|_{2}<\varepsilon,
+\]
+where we extend $\rho_{n}$ by linearity. In Subsection~\ref{sec:words}
+we prove a form of the relative automorphism approximation property
+(AAP) of \cite{Semicirc} in which the new free generators can be
+approximated by images of group words. The two formulas for $\rho_{n}$
+differ only by a final permutation in the images of three generators.
+We choose the finite sets inductively and take the errors to be summable.
+Approximate intertwining then gives $L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2})$.
+
+\subsection*{AI Use.}
+
+We used OpenAI's ChatGPT Astra 6.3 to investigate whether one can
+always find a family of $\ell^{2}$-cocycles of maximal rank for which
+Dąbrowski's continuous-time Markov chain is nonexplosive. Our initial
+idea was to use the work of Gaboriau and Lyons \cite{GL} on the measurable
+version of von Neumann's problem to induce cocycles from the free
+group, exploiting the tree structure of its Cayley graph. This led
+to a proof, using Gaussian processes, of an equivalent formulation
+of \eqref{eq:estimate} in terms of conditionally negative definite
+functions. After recognizing the connection with Guichardet's work
+\cite{Guichardet} and the Parthasarathy--Schmidt cocycles, we recast
+the argument in the form given in Section~\ref{sec:coc}. The counterexamples
+in Section~\ref{sec:examples} were found by ChatGPT.
+
+\subsection*{Acknowledgements}
+
+This research was sponsored in part by the Army Research Office and
+was accomplished under Grant Number W911NF-25-1-0075. The views and
+conclusions contained in this document are those of the authors and
+should not be interpreted as representing the official policies, either
+expressed or implied, of the Army Research Office or the U.S. Government.
+The U.S. Government is authorized to reproduce and distribute reprints
+for Government purposes notwithstanding any copyright notation herein.
+Research was also supported in part by NSF grant DMS-2348633.
+
+\section{Cocycles with values in the regular representation}
+
+\label{sec:coc}
+
+\subsection{The cocycle space}
+
+Recall that a $1$-cocycle $b:G\to\ell^{2}(G)$ satisfies 
+\[
+b(gh)=b(g)+\lambda_{g}b(h)
+\]
+and is therefore determined by its values $(b(g))_{g\in F}$ on the
+generators. We thus identify the space $Z^{1}(G,\lambda)$ of $1$-cocycles
+with a subspace of $(\ell^{2}(G))^{F}$.
+
+For a word $w=g_{1}\cdots g_{m}$ put 
+\begin{equation}
+\mathcal{J}_{w}\xi=\sum_{i=1}^{m}\lambda_{g_{1}\cdots g_{i-1}}\xi_{g_{i}},\qquad\xi=(\xi_{g})_{g\in F}.\label{eq:fox}
+\end{equation}
+
+Suppose that $G$ is infinite and finitely presented, and let $\mathcal{R}$
+be a finite set of words in $F$ giving a presentation of $G$. Then
+\begin{equation}
+Z^{1}(G,\lambda)=\ker\mathcal{J},\qquad\mathcal{J}=(\mathcal{J}_{w})_{w\in\mathcal{R}}.\label{eq:finite}
+\end{equation}
+Indeed, $g\mapsto\xi_{g}$ extends uniquely to a cocycle $b_{\xi}$
+for the representation $g\mapsto\lambda_{g}$ of the free group on
+$F$. Since $b_{\xi}(w)=\mathcal{J}_{w}\xi$, this cocycle descends
+to $G$ if and only if $\mathcal{J}\xi=0$.
+
+Let $P$ be the orthogonal projection onto $Z^{1}(G,\lambda)$. Then
+$P$ is a real element of $M_{F}(L(G))$. Since $G$ is infinite,
+the map 
+\[
+\partial:\ell^{2}(G)\longrightarrow(\ell^{2}(G))^{F},\qquad\partial\xi=((\lambda_{g}-1)\xi)_{g\in F}
+\]
+is injective. The definition of reduced $L^{2}$-cohomology gives
+\begin{equation}
+\operatorname{Tr}_{G}P=\dim_{L(G)}\overline{\operatorname{ran}\partial}+\dim_{L(G)}(\ker\mathcal{J}\cap\ker\partial^{*})=1+\beta_{1}^{(2)}(G).\label{eq:dimension}
+\end{equation}
+
+Suppose that $A\in M_{F}(L(G))$ is real. Then $PA=A$ if and only
+if each column of $A$ belongs to $Z^{1}(G,\lambda)$. If $0\leq A\leq P$,
+then $PA=A$, so there are real cocycles $(c_{j})_{j\in F}$ with
+\begin{equation}
+c_{j}(g)=A_{g,j},\qquad g,j\in F.\label{eq:columns}
+\end{equation}
+If in addition $\operatorname{supp}A=P$, then \eqref{eq:dimension}
+gives $\operatorname{rank}_{L(G)}A=1+\beta_{1}^{(2)}(G)$, where $\operatorname{rank}_{L(G)}A=\operatorname{Tr}_{G}(\operatorname{supp}|A|)$.
+
+\subsection{A universal operator inequality}
+
+For $0\leq\mu\in\ell^{1}(G)$ define $\mathcal{L}_{\mu},\mathcal{L}_{F}\in C_{\max}^{*}(G)$
+by 
+\[
+\mathcal{L}_{\mu}=\sum_{g\in G}\mu(g)(1-g)^{*}(1-g),\qquad\mathcal{L}_{F}=\sum_{h\in F}(1-h)^{*}(1-h).
+\]
+The sum defining $\mathcal{L}_{\mu}$ converges in norm since $\|1-g\|\leq2$.
+
+For $X\in L^{2}(M_{F}(L(G)))$ write 
+\[
+X=\sum_{h\in G}X(h)h,\qquad\mu_{X}(h)=\operatorname{Tr}(X(h)^{*}X(h))=\sum_{g,j\in F}|X_{g,j}(h)|^{2},
+\]
+where $X(h)=(X_{g,j}(h))_{g,j\in F}$ is an $|F|\times|F|$ complex
+matrix. Thus $\|\mu_{X}\|_{1}=\sum_{g\in G}\Vert X(g)\Vert_{2}^{2}=\|X\|_{2}^{2}$.
+\begin{prop}
+\label{prop:kernel} Let $I$ be a finite set, let $\mathcal{J}\in M_{I\times F}(\mathbb{R}G)$
+and let $P\in M_{F}(L(G))$ be the projection onto $\ker\mathcal{J}$.
+There is a constant $C_{\mathcal{J}}<\infty$ such that for each $K>0$
+there is a real $A\in M_{F}(L(G))$ of support $P$ with 
+\begin{equation}
+0\leq A\leq P,\qquad\mathcal{L}_{\mu_{A}}\leq K\mathcal{L}_{F},\qquad\operatorname{Tr}_{G}(P-A)\leq C_{\mathcal{J}}/K.\label{eq:kernelbound}
+\end{equation}
+\end{prop}
+
+We divide the proof of Proposition~\ref{prop:kernel} into four lemmas.
+The first lemma shows that it suffices to test the operator inequality
+in \eqref{eq:kernelbound} one vector at a time. 
+
+Put $M=M_{F}(L(G))$.
+\begin{lem}
+\label{lem:separate} Let $K>0$ and let $\mathcal{C}\subset\{X:0\leq X\leq P\}$
+be a nonempty convex set, weakly compact in $L^{2}(M)$. Suppose that
+for every orthogonal representation $\pi$ of $G$ and every vector
+$\xi$ there is an $X\in\mathcal{C}$ such that 
+\[
+\sum_{g\in G}\psi(g)\mu_{X}(g)\leq K\sum_{h\in F}\psi(h),\qquad\psi(g)=\|\pi(g)\xi-\xi\|^{2}.
+\]
+Then there is an $X\in\mathcal{C}$ such that $\mathcal{L}_{\mu_{X}}\leq K\mathcal{L}_{F}$.
+\end{lem}
+
+\begin{proof}
+For every state $\varphi$ on $C_{\max}^{*}(G)$, the function $X\mapsto\varphi(\mathcal{L}_{\mu_{X}})$
+is a sum of nonnegative multiples of squared absolute values of coefficients
+of $X$, hence convex and weakly lower semicontinuous. Since states
+detect positivity, the set 
+\[
+\{(X,b)\in\mathcal{C}\times C_{\max}^{*}(G)_{\mathrm{sa}}:\mathcal{L}_{\mu_{X}}\leq b\}
+\]
+is convex and weakly closed. Its projection onto the second factor,
+\[
+\mathcal{U}=\{\mathcal{L}_{\mu_{X}}:X\in\mathcal{C}\}+C_{\max}^{*}(G)_{+},
+\]
+is convex and, by weak compactness of $\mathcal{C}$, weakly closed.
+
+Suppose that $K\mathcal{L}_{F}\notin\mathcal{U}$. By the Hahn--Banach
+theorem there is a continuous real linear functional $\varphi$ on
+$C_{\max}^{*}(G)_{\mathrm{sa}}$ such that 
+\[
+K\varphi(\mathcal{L}_{F})<\inf_{b\in\mathcal{U}}\varphi(b).
+\]
+Since $\mathcal{U}+C_{\max}^{*}(G)_{+}=\mathcal{U}$, $\varphi$ is
+positive. Applying the GNS construction to its complex linear extension
+and passing to the underlying real Hilbert space gives an orthogonal
+representation $\pi$ of $G$ and a vector $\xi$ with 
+\[
+\varphi((1-g)^{*}(1-g))=\|\pi(g)\xi-\xi\|^{2}.
+\]
+By hypothesis there is an $X\in\mathcal{C}$ such that 
+\[
+\varphi(\mathcal{L}_{\mu_{X}})=\sum_{g\in G}\psi(g)\mu_{X}(g)\leq K\sum_{h\in F}\psi(h)=K\varphi(\mathcal{L}_{F}).
+\]
+Since $\mathcal{L}_{\mu_{X}}\in\mathcal{U}$, this contradicts the
+strict separation above.
+\end{proof}
+For a given $\psi$ in Lemma~\ref{lem:separate}, we construct $X$
+from a projection whose overlaps with its translates are controlled
+by $\psi$.
+
+Let $L(G)\subset\mathcal{N}$ be a unital inclusion into a von Neumann
+algebra with a faithful normal semifinite trace $\operatorname{Tr}_{\mathcal{N}}$.
+Let $p\in\mathcal{N}$ be a projection with $\operatorname{Tr}_{\mathcal{N}}(p)=1$
+and put $q_{g}=\operatorname{Tr}_{\mathcal{N}}(p\ gpg^{*})$. We shall
+require that 
+\begin{equation}
+\operatorname{Tr}_{\mathcal{N}}(a\,pgpg^{*})=q_{g}\tau(a),\qquad a\in L(G),\quad g\in G.\label{eq:overlap}
+\end{equation}
+Taking $g=e$ gives $\operatorname{Tr}_{\mathcal{N}}(ap)=\tau(a)$,
+so $\operatorname{Tr}_{\mathcal{N}}(a\ gpg^{*})=\tau(g^{*}ag)=\tau(a)$
+as well. In particular, $(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})(1_{F}\otimes p)=|F|$.
+
+Put $Q=P\wedge(1_{F}\otimes p)$ and define $X\in M_{F}(L(G))$ by
+\[
+\operatorname{Tr}_{G}(Xa)=(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})(Qa),\qquad\forall a\in M_{F}(L(G)).
+\]
+Since $Q\leq1_{F}\otimes p$, the functional on the right is positive
+and dominated by $\operatorname{Tr}_{G}$. Thus $0\leq X\leq1$. Moreover,
+$Q\leq P$, so $\operatorname{Tr}_{G}(X(1-P))=0$. Hence $0\leq X\leq P$
+and thus $PX=X$.
+
+The following Lemma gives an estimate for the term $\sum_{g\in G}\psi(g)\mu_{X}(g)\leq\sum_{g\in G}(e^{\psi(g)}-1)\mu_{X}(g)$:
+\begin{lem}
+\label{lem:cutenergy} Let $\psi:G\to[0,\infty)$ be given. Suppose
+that $p$ is chosen so that \eqref{eq:overlap} holds and $q_{g}\leq e^{-\psi(g)}$
+for all $g\in G$. Then 
+\[
+\sum_{g\in G}(e^{\psi(g)}-1)\mu_{X}(g)\leq\operatorname{Tr}_{G}(X-X^{2})\leq\operatorname{Tr}_{G}(P-X).
+\]
+\end{lem}
+
+\begin{proof}
+For $g,j\in F$ and $h\in G$ we have 
+\[
+X_{g,j}(h)=\operatorname{Tr}_{\mathcal{N}}(Q_{g,j}h^{*})=\langle Q_{g,j},php\rangle_{\operatorname{Tr}_{\mathcal{N}}}.
+\]
+Since 
+\[
+\langle php,ph'p\rangle_{\operatorname{Tr}_{\mathcal{N}}}=\operatorname{Tr}_{\mathcal{N}}(h(h')^{*}phph^{*})=\mathbf{1}_{\{h=h'\}}q_{h},
+\]
+the hypothesis implies that the vectors $\eta_{h}=e^{\psi(h)/2}php$
+are orthogonal and of norm at most $1$. Recall that $\mu_{X}(h)=\sum_{g,j\in F}|X_{g,j}(h)|^{2}$.
+Thus Bessel's inequality gives 
+\begin{align*}
+\sum_{h\in G}e^{\psi(h)}\mu_{X}(h) & =\sum_{g,j\in F}\sum_{h\in G}\left|\left\langle Q_{g,j},\eta_{h}\right\rangle _{\operatorname{Tr}_{\mathcal{N}}}\right|^{2}\\
+ & \leq(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})(Q)=\operatorname{Tr}_{G}X.
+\end{align*}
+Subtracting $\sum_{h}\mu_{X}(h)=\operatorname{Tr}_{G}(X^{2})$ from
+both sides and using $X-X^{2}\leq P-X$ completes the proof.
+\end{proof}
+Since $p$ has trace one, $1-q_{g}=\tfrac{1}{2}\|p-gpg^{*}\|_{2,\operatorname{Tr}_{\mathcal{N}}}^{2}$.
+Thus $g\mapsto1-q_{g}$ is conditionally negative definite. To control
+$\operatorname{Tr}_{G}(P-X)$ we need upper bounds on these squared
+displacements, but only for $g$ in the finite support of $\mathcal{J}$.
+\begin{lem}
+\label{lem:cuttrace} Suppose that \eqref{eq:overlap} holds and that
+the translates $gpg^{*}$, $g\in G$, commute. Write $\mathcal{J}=\sum_{g\in Y}\mathcal{J}(g)g$,
+where $Y$ is a nonempty finite subset of $G$, and put $r=\operatorname{Tr}_{G}(1-P)$.
+Then 
+\[
+\operatorname{Tr}_{G}(P-X)\leq r\sum_{g\in Y}(1-q_{g}).
+\]
+\end{lem}
+
+\begin{proof}
+Let $R$ and $R_{p}$ be the range projections of $\mathcal{J}$ and
+$\mathcal{J}(1_{F}\otimes p)$, respectively. The corresponding initial
+projections are $1-P$ and $1_{F}\otimes p-Q$. By \eqref{eq:overlap}
+and polar decomposition, 
+\[
+(\operatorname{Tr}_{M_{I}}\otimes\operatorname{Tr}_{\mathcal{N}})\big(R(1_{I}\otimes p)R\big)=\operatorname{Tr}_{G}R=\operatorname{Tr}_{G}(1-P)=r.
+\]
+Consequently, 
+\begin{align*}
+\operatorname{Tr}_{G}(P-X) & =(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})\big((1_{F}\otimes p)P(1_{F}\otimes p)-Q\big)\\
+ & =(\operatorname{Tr}_{M_{I}}\otimes\operatorname{Tr}_{\mathcal{N}})\big(R_{p}-R(1_{I}\otimes p)R\big).
+\end{align*}
+Since $R_{p}=RR_{p}R$ and $R_{p}\leq1_{I}\otimes\bigvee_{g\in Y}gpg^{*}$,
+commutativity of the translates gives 
+\begin{align*}
+R_{p}-R(1_{I}\otimes p)R & \leq R\Big(1_{I}\otimes\Big(\bigvee_{g\in Y}gpg^{*}-p\Big)\Big)R\\
+ & \leq\sum_{g\in Y}R\big(1_{I}\otimes((1-p)gpg^{*})\big)R.
+\end{align*}
+By traciality and \eqref{eq:overlap}, 
+\[
+(\operatorname{Tr}_{M_{I}}\otimes\operatorname{Tr}_{\mathcal{N}})\Big(R\big(1_{I}\otimes((1-p)gpg^{*})\big)R\Big)=\operatorname{Tr}_{G}(R)(1-q_{g})=r(1-q_{g}),
+\]
+giving the desired inequality.
+\end{proof}
+We now produce the projections required by the previous two lemmas.
+We realize $e^{-\psi(g)}$ as the inner product of two positive exponential
+vectors. 
+\begin{lem}
+\label{lem:exponential} Let $\pi:G\to O(H)$ be an orthogonal representation,
+$\xi\in H$ and $\psi(g)=\|\pi(g)\xi-\xi\|^{2}$. One can choose $\mathcal{N}$
+and $p$ as above so that \eqref{eq:overlap} holds, the translates
+$gpg^{*}$ commute and 
+\[
+1-e^{-\psi(g)}\leq\tfrac{1}{2}\|p-gpg^{*}\|_{2,\operatorname{Tr}_{\mathcal{N}}}^{2}\leq\sqrt{2\psi(g)}\qquad(g\in G).
+\]
+\end{lem}
+
+\begin{proof}
+Let $W$ be a standard real Gaussian process on $H$, realized on
+a probability space $(\Omega,\mathbb{P})$ with the Gaussian action
+$\alpha$ given by $\alpha_{g}(W(\eta))=W(\pi(g)\eta)$. We use the
+positive realization of Guichardet's normalized exponential vectors
+\cite{Guichardet}. For $\eta\in H$ put 
+\[
+v_{\eta}=\exp\big(W(\eta)-\|\eta\|^{2}\big).
+\]
+The Gaussian moment formula gives 
+\[
+\langle v_{\eta},v_{\eta'}\rangle=e^{\|\eta+\eta'\|^{2}/2-\|\eta\|^{2}-\|\eta'\|^{2}}=e^{-\|\eta-\eta'\|^{2}/2}.
+\]
+Thus $\|v_{\eta}\|_{2}=1$. Also, $\alpha_{g}(v_{\eta})=v_{\pi(g)\eta}$.
+
+Extend the action trivially on $\mathbb{R}_{+}$ and put 
+\[
+\mathcal{N}=L^{\infty}(\Omega\times\mathbb{R}_{+})\rtimes_{\alpha}G,\qquad p(\omega,x)=\mathbf{1}_{\{0\leq x\leq v_{\sqrt{2}\,\xi}(\omega)^{2}\}}.
+\]
+With the canonical semifinite trace induced by $\mathbb{P}$ and Lebesgue
+measure we have $\operatorname{Tr}_{\mathcal{N}}(p)=\mathbb{E}v_{\sqrt{2}\,\xi}^{2}=1$.
+The translates $gpg^{*}$ belong to $L^{\infty}(\Omega\times\mathbb{R}_{+})$
+and hence commute. The canonical conditional expectation onto this
+algebra sends $a\in L(G)$ to $\tau(a)1$, which gives \eqref{eq:overlap}.
+
+Since $gpg^{*}$ is the indicator of the subgraph of $v_{\sqrt{2}\,\pi(g)\xi}^{2}$,
+\[
+q_{g}=\mathbb{E}\min\{v_{\sqrt{2}\,\xi}^{2},v_{\sqrt{2}\,\pi(g)\xi}^{2}\}\leq\langle v_{\sqrt{2}\,\xi},v_{\sqrt{2}\,\pi(g)\xi}\rangle=e^{-\psi(g)}.
+\]
+On the other hand, by Cauchy--Schwarz, 
+\begin{align*}
+1-q_{g} & =\tfrac{1}{2}\|v_{\sqrt{2}\,\xi}^{2}-v_{\sqrt{2}\,\pi(g)\xi}^{2}\|_{1}\\
+ & \leq\tfrac{1}{2}\|v_{\sqrt{2}\,\xi}-v_{\sqrt{2}\,\pi(g)\xi}\|_{2}\,\|v_{\sqrt{2}\,\xi}+v_{\sqrt{2}\,\pi(g)\xi}\|_{2}\\
+ & =\sqrt{1-e^{-2\psi(g)}}\leq\sqrt{2\psi(g)}.
+\end{align*}
+\end{proof}
+%
+\begin{proof}[Proof of Proposition~\ref{prop:kernel}]
+With $Y$ and $r$ as in Lemma~\ref{lem:cuttrace}, put $C=1+\sqrt{2}\,r\sum_{g\in Y}|g|_{F}$.
+Fix $K>0$ and consider the weakly compact convex subset of $L^{2}(M)$
+given by 
+\[
+\mathcal{C}_{K}=\{X\in M:X\text{ is real},\ 0\leq X\leq P,\ \operatorname{Tr}_{G}(P-X)\leq C^{2}/K\}.
+\]
+
+We verify the hypothesis of Lemma~\ref{lem:separate} for $\mathcal{C}_{K}$.
+Given an orthogonal representation $\pi:G\to O(H)$ and a vector $\xi\in H$,
+put $\psi(g)=\|\pi(g)\xi-\xi\|^{2}$. If $\sum_{g\in F}\psi(g)=0$,
+then $\xi$ is $G$-invariant and we can take $X=P$. Otherwise, by
+homogeneity we may normalize $\xi$ so that 
+\[
+\sum_{g\in F}\psi(g)=\frac{C^{2}}{K^{2}}.
+\]
+Let $\mathcal{N}$ and $p$ be as in the proof of Lemma~\ref{lem:exponential}.
+Then \eqref{eq:overlap} holds, the translates of $p$ commute and
+\[
+q_{g}\leq e^{-\psi(g)},\qquad1-q_{g}\leq\sqrt{2\psi(g)}\leq\frac{\sqrt{2}\,C}{K}|g|_{F},
+\]
+where the last inequality follows from the triangle inequality.
+
+Recall that $X\in M_{F}(L(G))$ is determined by 
+\[
+\operatorname{Tr}_{G}(Xa)=(\operatorname{Tr}_{M_{F}}\otimes\operatorname{Tr}_{\mathcal{N}})\big((P\wedge(1_{F}\otimes p))a\big),\qquad\forall a\in M_{F}(L(G)).
+\]
+Coefficientwise complex conjugation on the Gaussian crossed product
+fixes $p$ and, since $\mathcal{J}$ is real, also $P$. Thus $X$
+is real. Since $\psi(g)\leq e^{\psi(g)}-1$, Lemmas~\ref{lem:cutenergy}
+and~\ref{lem:cuttrace} give 
+\[
+\sum_{g\in G}\psi(g)\mu_{X}(g)\leq\operatorname{Tr}_{G}(P-X)\leq\frac{\sqrt{2}\,Cr}{K}\sum_{g\in Y}|g|_{F}\leq\frac{C^{2}}{K}=K\sum_{h\in F}\psi(h).
+\]
+Thus $X\in\mathcal{C}_{K}$ and the required inequality holds.
+
+Lemma~\ref{lem:separate} now gives an $X_{K}\in\mathcal{C}_{K}$
+with $\mathcal{L}_{\mu_{X_{K}}}\leq K\mathcal{L}_{F}$. It remains
+to arrange that $A$ has support $P$. Put $A=\sum_{n\geq1}2^{-n}X_{nK/2}$.
+Then $A$ is real, $0\leq A\leq P$ and by convexity 
+\[
+\mathcal{L}_{\mu_{A}}\leq\sum_{n\geq1}2^{-n}\mathcal{L}_{\mu_{X_{nK/2}}}\leq\sum_{n\geq1}2^{-n}(nK/2)\mathcal{L}_{F}=K\mathcal{L}_{F}.
+\]
+The bound $\operatorname{Tr}_{G}(P-X_{nK/2})\leq2C^{2}/(nK)$ gives
+$\operatorname{Tr}_{G}(P-A)\leq2C^{2}/K$. Since $\operatorname{supp}A\geq\operatorname{supp}X_{nK/2}\geq X_{nK/2}$
+for every $n$, the same bound gives $\operatorname{supp}A=P$ on
+letting $n\to\infty$. This proves \eqref{eq:kernelbound} with $C_{\mathcal{J}}=2C^{2}$.
+\end{proof}
+We now apply Proposition~\ref{prop:kernel} to $\mathcal{J}$ in
+\eqref{eq:finite} with $K=1$. By \eqref{eq:columns}, $\mu_{A}(h)=\sum_{g\in F}|c(g)(h)|^{2}$.
+Thus \eqref{eq:kernelbound} and \eqref{eq:dimension} give the following.
+\begin{cor}
+\label{cor:cocycles} If $G$ is infinite and finitely presented,
+there exist real cocycles $(c_{j})_{j\in F}$ satisfying \eqref{eq:estimate}
+for which $A=(c_{j}(g))_{g,j\in F}\in M_{F}(L(G))$ is positive and
+has rank $1+\beta_{1}^{(2)}(G)$. 
+\end{cor}
+
+
+\section{Integration of cocycles and the basic construction}
+
+\label{sec:sde}
+
+In this section $G$ is any group generated by a finite symmetric
+set $F$ and 
+\[
+c=(c_{j})_{j\in J}:G\longrightarrow\ell^{2}(G,\mathbb{R}^{J})
+\]
+is a cocycle for a finite multiple of $\lambda$, $1\leq|J|<\infty$.
+We shall use the identities 
+\begin{equation}
+c(g^{-1})(g^{-1}h)=-c(g)(h),\qquad\|c(g^{-1}h)\|^{2}=\|c(h)-c(g)\|^{2}.\label{eq:iden}
+\end{equation}
+
+\begin{thm}
+\label{thm:flow} Assume that $c$ satisfies \eqref{eq:estimate}.
+Let $(S_{j})_{j\in J}$ be part of a countably infinite standard free
+semicircular family generating $L(\mathbb{F}_{\infty})$. There are
+trace preserving embeddings 
+\[
+\Phi_{t}:L(G)\longrightarrow L(G)*L(\mathbb{F}_{\infty}),\qquad t>0,
+\]
+such that, as $t\downarrow0$, 
+\begin{equation}
+\left\Vert \Phi_{t}(g)-g-\mathrm{i}\sqrt{t}\sum_{j}(\Delta(c_{j}(g))\#S_{j})g\right\Vert _{2}=O(t),\qquad g\in F.\label{eq:flow}
+\end{equation}
+\end{thm}
+
+We divide the proof of Theorem~\ref{thm:flow} into three lemmas.
+We first construct the unitaries $V_{g}(t)$ without assuming \eqref{eq:estimate}.
+
+Let $(\widetilde{S}_{h,j})_{h\in G,j\in J}$ be freely independent
+free Brownian motions generating $\mathcal{W}_{t}$ up to time $t$.
+For each $g$ take the free unitary Brownian motion of speed $\|c(g)\|^{2}$
+given by 
+\[
+dV_{g}=\mathrm{i}\sum_{h,j}c_{j}(g)(h)\,d\widetilde{S}_{h,j}\,V_{g}-\tfrac{1}{2}\|c(g)\|^{2}V_{g}\,dt,\qquad V_{g}(0)=1.
+\]
+Put 
+\[
+S_{h,j}(t)=\int_{0}^{t}V_{h}(s)^{*}\,d\widetilde{S}_{h,j}(s)\,V_{h}(s),\qquad\mathcal{B}_{t}=W^{*}(S_{h,j}(s):s\leq t,\ h\in G,\ j\in J).
+\]
+
+\begin{lem}
+\label{lem:unitary} The $S_{h,j}$ are freely independent free Brownian
+motions for the filtration $(\mathcal{W}_{t})_{t}$. There is a trace
+preserving action $\alpha$ of $G$ on $\bigvee_{t\geq0}\mathcal{W}_{t}$
+leaving each $\mathcal{W}_{t}$ invariant such that 
+\[
+\alpha_{g}(S_{h,j})=S_{gh,j},\qquad V_{gh}(t)=V_{g}(t)\alpha_{g}(V_{h}(t)).
+\]
+For each $t>0$ the map $g\mapsto V_{g}(t)g$ gives a trace preserving
+embedding of $L(G)$ into $\mathcal{W}_{t}\rtimes_{\alpha}G$. Moreover,
+\[
+\mathcal{B}_{t}\rtimes_{\alpha}G=L(G)*W^{*}(S_{e,j}(s):s\leq t,\ j\in J),
+\]
+where the identification fixes $L(G)$ pointwise.
+\end{lem}
+
+\begin{proof}
+The first assertion follows from freeness, since conjugating each
+increment by a unitary in the past preserves the joint law of the
+increments and the past.
+
+For each $g\in G$ the same argument gives compatible trace preserving
+endomorphisms $\alpha_{g}$ of the algebras $\mathcal{W}_{t}$, determined
+by 
+\[
+\alpha_{g}(d\widetilde{S}_{h,j})=V_{g}^{*}\,d\widetilde{S}_{gh,j}\,V_{g}.
+\]
+By the free Itô formula \cite{BS} and $c(gh)-c(g)=\lambda_{g}c(h)$,
+the process $V_{g}^{*}V_{gh}$ satisfies the equation for $V_{h}$
+with $d\widetilde{S}_{h',j}$ replaced by $\alpha_{g}(d\widetilde{S}_{h',j})$.
+Uniqueness for this linear equation gives $\alpha_{g}(V_{h})=V_{g}^{*}V_{gh}$.
+Substituting in the defining formulas gives $\alpha_{g}\alpha_{h}=\alpha_{gh}$
+and $\alpha_{g}(S_{h,j})=S_{gh,j}$. In particular,
+\[
+\tau(V_{g}(t)^{*}V_{h}(t))=\tau(V_{g^{-1}h}(t))=e^{-t\|c(g^{-1}h)\|^{2}/2}.
+\]
+It follows that the map $g\mapsto V_{g}(t)g\in\mathcal{W}_{t}\rtimes_{\alpha}G$
+is a unitary representation of $G$, and $\tau(V_{g}(t)g)=0$ for
+$g\ne e$. Since $S_{h,j}=hS_{e,j}h^{*}$, the $G$-translates of
+$W^{*}(S_{e,j}(s):s\leq t,\ j\in J)$ are freely independent and generate
+$\mathcal{B}_{t}$. Thus $L(G)$ and $W^{*}(S_{e,j}(s):s\leq t,\ j\in J)$
+are free and generate $\mathcal{B}_{t}\rtimes_{\alpha}G$.
+\end{proof}
+To prove Theorem~\ref{thm:flow}, we would like to take $\Phi_{t}(g)=V_{g}(t)g$.
+The $S_{h,j}$ are freely independent free Brownian motions, but a
+priori $\mathcal{B}_{t}$ could be a proper subalgebra of $\mathcal{W}_{t}$.
+If $V_{g}(t)\notin\mathcal{B}_{t}$, then $V_{g}(t)g$ lies outside
+the free product in Lemma~\ref{lem:unitary}, since $(\mathcal{B}_{t}\rtimes_{\alpha}G)\cap\mathcal{W}_{t}=\mathcal{B}_{t}$.
+
+Recall that $\mu(h)=\sum_{g\in F}|c(g)(h)|^{2}$.
+
+We shall use the following estimate twice, first with $\mathcal{D}=\mathcal{B}_{t}$
+to identify the two filtrations and then with $\mathcal{D}=\mathbb{C}1$
+to prove \eqref{eq:rotation}.
+\begin{lem}
+\label{lem:jones} Assume that \eqref{eq:estimate} holds. Let $t\geq0$
+and let $\mathcal{D}\subset\mathcal{W}_{t}$ be an $\alpha$-invariant
+von Neumann subalgebra. Then the function $g\mapsto\operatorname{dist}_{2}(V_{g}(t),\mathcal{D})^{2}$
+is symmetric and satisfies 
+\begin{equation}
+\sum_{g\in G}\mu(g)\operatorname{dist}_{2}(V_{g}(t),\mathcal{D})^{2}\leq K\sum_{h\in F}\operatorname{dist}_{2}(V_{h}(t),\mathcal{D})^{2}.\label{eq:jones}
+\end{equation}
+\end{lem}
+
+\begin{proof}
+The action $\alpha$ extends to the basic construction $\langle\mathcal{W}_{t},e_{\mathcal{D}}\rangle$
+for $\mathcal{D}\subset\mathcal{W}_{t}$, fixing the Jones projection
+$e_{\mathcal{D}}$ and preserving the canonical trace $\operatorname{Tr}$.
+By the identity for $V_{gh}$ in Lemma~\ref{lem:unitary}, 
+\[
+\rho_{t,\mathcal{D}}(g)T=V_{g}(t)\alpha_{g}(T)V_{g}(t)^{*}
+\]
+defines a unitary representation on $L^{2}(\langle\mathcal{W}_{t},e_{\mathcal{D}}\rangle,\operatorname{Tr})$.
+Since $e_{\mathcal{D}}V_{g}(t)e_{\mathcal{D}}=E_{\mathcal{D}}(V_{g}(t))e_{\mathcal{D}}$
+and $\operatorname{Tr}(xe_{\mathcal{D}})=\tau(x)$ for $x\in\mathcal{W}_{t}$,
+\begin{align*}
+\tfrac{1}{2}\|\rho_{t,\mathcal{D}}(g)e_{\mathcal{D}}-e_{\mathcal{D}}\|_{2,\operatorname{Tr}}^{2} & =1-\langle\rho_{t,\mathcal{D}}(g)e_{\mathcal{D}},e_{\mathcal{D}}\rangle_{\operatorname{Tr}}\\
+ & =1-\|E_{\mathcal{D}}(V_{g}(t))\|_{2}^{2}=\operatorname{dist}_{2}(V_{g}(t),\mathcal{D})^{2}.
+\end{align*}
+This proves symmetry. Applying \eqref{eq:estimate} to $e_{\mathcal{D}}$
+in this representation gives 
+\[
+\tfrac{1}{2}\sum_{g\in G}\mu(g)\|\rho_{t,\mathcal{D}}(g)e_{\mathcal{D}}-e_{\mathcal{D}}\|_{2,\operatorname{Tr}}^{2}\leq\tfrac{K}{2}\sum_{h\in F}\|\rho_{t,\mathcal{D}}(h)e_{\mathcal{D}}-e_{\mathcal{D}}\|_{2,\operatorname{Tr}}^{2},
+\]
+which is precisely \eqref{eq:jones}.
+\end{proof}
+\begin{lem}
+\label{lem:ident} Equation \eqref{eq:estimate} implies that $\mathcal{B}_{t}=\mathcal{W}_{t}$
+for every $t\geq0$.
+\end{lem}
+
+\begin{proof}
+Put 
+\[
+X_{g}(t)=E_{\mathcal{B}_{t}}V_{g}(t),\qquad q_{t}(g)=\|V_{g}(t)-X_{g}(t)\|_{2}^{2}=1-\|X_{g}(t)\|_{2}^{2}.
+\]
+We shall show that $q_{t}(g)=0$ for every $g\in G$ and $t\geq0$.
+
+Since $d\widetilde{S}_{h,j}=V_{h}\,dS_{h,j}\,V_{h}^{*}$ and $V_{h}^{*}V_{g}=\alpha_{h}(V_{h^{-1}g})$,
+projecting the integral equation for $V_{g}$ onto $\mathcal{B}_{t}$
+gives 
+\begin{equation}
+X_{g}(t)=e^{-t\|c(g)\|^{2}/2}1+\mathrm{i}\sum_{h,j}c_{j}(g)(h)\int_{0}^{t}e^{-(t-s)\|c(g)\|^{2}/2}X_{h}(s)\,dS_{h,j}(s)\,\alpha_{h}(X_{h^{-1}g}(s)).\label{eq:projected}
+\end{equation}
+Indeed, for $D,D'\in\mathcal{W}_{s}$ and an increment $\delta S_{h,j}$
+in $(s,t]$, freeness implies
+\[
+E_{\mathcal{B}_{t}}(D)=E_{\mathcal{B}_{s}}(D),\qquad E_{\mathcal{B}_{t}}(D\,\delta S_{h,j}\,D')=E_{\mathcal{B}_{s}}(D)\,\delta S_{h,j}\,E_{\mathcal{B}_{s}}(D').
+\]
+Applying these identities to step-function approximations and using
+the equivariance of $E_{\mathcal{B}_{s}}$ and the free Itô isometry,
+we obtain \eqref{eq:projected}.
+
+Applying the free Itô isometry to the difference between the integral
+equation for $V_{g}$ and its projection \eqref{eq:projected} gives
+\begin{align}
+q_{t}(g) & =\int_{0}^{t}e^{-(t-s)\|c(g)\|^{2}}\sum_{h}|c(g)(h)|^{2}\big[1-(1-q_{s}(h))(1-q_{s}(h^{-1}g))\big]\,ds\nonumber \\
+ & \leq\int_{0}^{t}\sum_{h}|c(g)(h)|^{2}\big(q_{s}(h)+q_{s}(h^{-1}g)\big)\,ds.\label{eq:split}
+\end{align}
+
+By Lemma~\ref{lem:jones} with $\mathcal{D}=\mathcal{B}_{t}$, the
+function $q_{t}(g)=\operatorname{dist}_{2}(V_{g}(t),\mathcal{B}_{t})^{2}$
+is symmetric. Put $D(t)=\sum_{g\in F}q_{t}(g)$. Summing \eqref{eq:split}
+over $g\in F$ gives 
+\begin{align*}
+D(t) & \leq\int_{0}^{t}\sum_{g\in F,h\in G}|c(g)(h)|^{2}\big(q_{s}(h)+q_{s}(h^{-1}g)\big)\,ds\\
+ & =2\int_{0}^{t}\sum_{h}\mu(h)q_{s}(h)\,ds\leq2K\int_{0}^{t}D(s)\,ds.
+\end{align*}
+The first equality follows from \eqref{eq:iden} and the symmetry
+of $F$ and $q_{s}$, and the last inequality from \eqref{eq:jones}.
+The integral form of Gronwall's inequality now gives $D(t)=0$. Thus
+$V_{h}(t)\in\mathcal{B}_{t}$ for every $h\in F$. Since $\mathcal{B}_{t}$
+is $\alpha$-invariant, the identity $V_{gh}(t)=V_{g}(t)\alpha_{g}(V_{h}(t))$
+gives \eqref{eq:recover} by induction on word length. Finally, $d\widetilde{S}_{h,j}=V_{h}\,dS_{h,j}\,V_{h}^{*}$
+gives $\mathcal{W}_{t}=\mathcal{B}_{t}$.
+\end{proof}
+%
+\begin{proof}[Proof of Theorem~\ref{thm:flow}]
+Fix $t>0$. By Lemmas~\ref{lem:unitary} and~\ref{lem:ident} we
+may identify $\mathcal{W}_{t}\rtimes_{\alpha}G$ with $L(G)*L(\mathbb{F}_{\infty})$,
+fixing $L(G)$ pointwise and sending $t^{-1/2}S_{e,j}(t)$ to $S_{j}$.
+Indeed, extend the orthonormal family $(t^{-1/2}\mathbf{1}_{[0,t]}\otimes e_{j})_{j\in J}$
+to an orthonormal basis of $L^{2}([0,t];\mathbb{R}^{J})$. Under this
+identification put $\Phi_{t}(g)=V_{g}(t)g$.
+
+Since $\|V_{g}(s)-1\|_{2}^{2}=2(1-e^{-s\|c(g)\|^{2}/2})\leq s\|c(g)\|^{2}$,
+the equation for $V_{g}$ and the free Itô isometry give 
+\[
+\Phi_{t}(g)=g+\mathrm{i}\sum_{h,j}c_{j}(g)(h)\widetilde{S}_{h,j}(t)g+O(t)\quad\text{in }L^{2},\qquad g\in F.
+\]
+Indeed, the drift has norm at most $t\|c(g)\|^{2}/2$ and the squared
+$L^{2}$-norm of the stochastic remainder is $\|c(g)\|^{2}\int_{0}^{t}\|V_{g}(s)-1\|_{2}^{2}\,ds$.
+
+Since $S_{h,j}(t)=\sqrt{t}\,hS_{j}h^{*}$, \eqref{eq:flow} is equivalent
+to the same estimate with $S_{h,j}(t)$ in place of $\widetilde{S}_{h,j}(t)$.
+It is therefore sufficient to show that
+\[
+\varepsilon_{g}(t)=\left\Vert \sum_{h,j}c_{j}(g)(h)\big(\widetilde{S}_{h,j}(t)-S_{h,j}(t)\big)\right\Vert _{2}=O(t),\qquad g\in F.
+\]
+Since $\tau(d\widetilde{S}_{h,j}\,dS_{h,j})=|\tau(V_{h})|^{2}\,dt$
+and $\operatorname{dist}_{2}(V_{h}(s),\mathbb{C}1)^{2}=1-|\tau(V_{h}(s))|^{2}=1-e^{-s\|c(h)\|^{2}}$,
+the free Itô isometry and Lemma~\ref{lem:jones} with $\mathcal{D}=\mathbb{C}1$
+give 
+\begin{align*}
+\sum_{g\in F}\varepsilon_{g}(t)^{2} & =2\int_{0}^{t}\sum_{h}\mu(h)\operatorname{dist}_{2}(V_{h}(s),\mathbb{C}1)^{2}\,ds\\
+ & \leq2K\int_{0}^{t}\sum_{g\in F}(1-e^{-s\|c(g)\|^{2}})\,ds\leq Kt^{2}\sum_{g\in F}\|c(g)\|^{2},
+\end{align*}
+as claimed.
+\end{proof}
+\begin{rem}
+Consider the continuous-time Markov process on finite sequences in
+$G$ in which each entry $g$ splits into $(h,h^{-1}g)$ at rate $|c(g)(h)|^{2}$,
+with independent Poisson clocks. Each split preserves the ordered
+product. Deleting identity entries and suppressing splits that insert
+them gives Dąbrowski's chain \cite[Notation~40 and Corollary~41]{D}.
+Under $\mathbb{P}_{g}$ the process starts at $(g)$. Let $J_{t}$
+count the splits by time $t$, with $J_{t}=\infty$ in case of explosion.
+
+For $n\geq0$, $\mathbb{P}_{g}(J_{t}=n)$ is the squared $L^{2}$-norm
+of the component of $X_{g}(t)$ in the $n$-th Wigner chaos of $(S_{h,j})_{h,j}$
+(see \cite{BS}). Indeed, in \eqref{eq:projected} the constant term
+has squared norm $e^{-t\|c(g)\|^{2}}$, the probability of no split.
+If $A,B\in L^{2}(\mathcal{B}_{s})$ belong to the Wigner chaoses of
+degrees $a$ and $b$, respectively, the increment $A\,dS_{h,j}(s)\,B$
+gives a component of degree $a+1+b$ with the latest time $s$ in
+position $a+1$. Different positions give orthogonal contributions.
+Since $\alpha_{h}$ preserves each chaos, the Itô isometry gives the
+same recursion for the squared norms of the chaos components as conditioning
+on the first split at time $t-s$ gives for $\mathbb{P}_{g}(J_{t}=n)$.
+Summing over $n$, we obtain 
+\[
+\|E_{\mathcal{B}_{t}}(V_{g}(t))\|_{2}^{2}=\mathbb{P}_{g}(J_{t}<\infty).
+\]
+Thus, (without relying on \eqref{eq:estimate}), 
+\begin{equation}
+\mathbb{P}_{g}(J_{t}=\infty)=q_{t}(g)=\operatorname{dist}_{2}(V_{g}(t),\mathcal{B}_{t})^{2}.\label{eq:survive}
+\end{equation}
+In particular, \eqref{eq:recover} is equivalent to nonexplosion for
+every initial $g\in G$.
+\end{rem}
+
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:pack}
+
+Given the results of \S\ref{sec:sde}, Theorem~\ref{thm:main} can
+be deduced from \cite[Theorem~16]{Lower}. For completeness, we give
+a self-contained proof using the following packing estimate.
+\begin{prop}
+\label{prop:packing} Let $X=(X_{i})_{i=1}^{n}$ be a self-adjoint
+tuple such that $M=W^{*}(X)$ embeds trace preservingly into $R^{\omega}$.
+Put $B=M\mathbin{\overline{\otimes}}M^{\mathrm{op}}$ with its product
+trace $\tau_{B}$. Let $S=(S_{j})_{j\geq1}$ be a standard free semicircular
+family free from $M$. For $T\in M_{n\times\ell}(B)$ put $V_{i}=\sum_{j=1}^{\ell}T_{i,j}\#S_{j}$.
+Suppose that for some $C<\infty$ and every sufficiently small $\varepsilon>0$
+there is a self-adjoint tuple $Y_{\varepsilon}\in W^{*}(X,S)^{n}$
+with the same joint law as $X$ and
+\[
+\|Y_{\varepsilon}-X-\varepsilon V\|_{2}\leq C\varepsilon^{2}.
+\]
+Then
+\[
+\delta_{0}(X)\geq\dim_{B}\overline{\sum_{i=1}^{n}MV_{i}M}^{\,L^{2}}=\operatorname{rank}_{B}T.
+\]
+\end{prop}
+
+\begin{proof}
+By freeness the map $(b_{j})_{j=1}^{\ell}\mapsto\sum_{j=1}^{\ell}b_{j}\#S_{j}$
+is an isometry from $L^{2}(B)^{\ell}$ onto the closed $M$-bimodule
+generated by $S_{1},\ldots,S_{\ell}$. It identifies the closed bimodule
+generated by the $V_{i}$ with the closed left $B$-span of the rows
+of $T$, of dimension $(\operatorname{Tr}\otimes\tau_{B})(\operatorname{supp}|T|)=\operatorname{rank}_{B}T$.
+
+Fix $R_{0}>\max\{2,\|X_{1}\|,\ldots,\|X_{n}\|\}$. Denote by $\operatorname{tr}_{N}$
+the normalized trace on $N\times N$ matrices. For $m\in\mathbb{N}$
+and $\gamma>0$ let 
+\[
+\Gamma_{R_{0}}(X;m,N,\gamma)=\bigcap_{k=1}^{m}\ \bigcap_{\substack{p\ \mathrm{monomial}\\
+\deg p=k
+}
+}\left\{ x\in(M_{N}(\mathbb{C})_{\mathrm{sa}})_{\|\cdot\|\leq R_{0}}^{n}:\left|\operatorname{tr}_{N}(p(x))-\tau(p(X))\right|<\gamma\right\} 
+\]
+be Voiculescu's microstate space. Following \cite[Definition~2.1]{Jung},
+write $P_{a}(E)$ for the maximum number of pairwise disjoint open
+balls of radius $a$ with centers in $E$, using the norm $\|x\|_{2}=(\sum_{i}\operatorname{tr}_{N}(x_{i}^{2}))^{1/2}$.
+Put
+\[
+\mathbb{P}_{a,R_{0}}(X)=\inf_{m\in\mathbb{N},\,\gamma>0}\limsup_{N\to\infty}N^{-2}\log P_{a}(\Gamma_{R_{0}}(X;m,N,\gamma)).
+\]
+By Jung's packing formula \cite[Remark~2.3 and Corollary~2.4]{Jung},
+\[
+\delta_{0}(X)=\limsup_{a\downarrow0}\frac{\mathbb{P}_{a,R_{0}}(X)}{|\log a|}.
+\]
+By embeddability, $0\leq\delta_{0}(X)\leq n$. It suffices to show
+that for each $0<d<\operatorname{rank}_{B}T$ there are $b,c>0$ such
+that for all sufficiently small $\varepsilon$,
+\begin{equation}
+\mathbb{P}_{\varepsilon^{2},R_{0}}(X)\geq\mathbb{P}_{b\varepsilon,R_{0}}(X)+d\log(c/\varepsilon).\label{eq:packing}
+\end{equation}
+Indeed, since $|\log(b\varepsilon)|\sim\log(c/\varepsilon)\sim|\log\varepsilon|$
+as $\varepsilon\downarrow0$,
+\[
+2\delta_{0}(X)=\limsup_{\varepsilon\downarrow0}\frac{\mathbb{P}_{\varepsilon^{2},R_{0}}(X)}{|\log\varepsilon|}\geq\limsup_{\varepsilon\downarrow0}\frac{\mathbb{P}_{b\varepsilon,R_{0}}(X)}{|\log\varepsilon|}+d=\delta_{0}(X)+d,
+\]
+whence $\delta_{0}(X)\geq d$.
+
+Choose $\lambda>0$ so that $e_{T}=\mathbf{1}_{(2\lambda,\infty)}(|T|)$
+satisfies $(\operatorname{Tr}\otimes\tau_{B})(e_{T})>d$. Choose a
+matrix $Q=Q_{\varepsilon}$ of polynomial tensors in $X$ with $\|Q(X)-T\|_{2}<\varepsilon$.
+Since $V$ is the $L^{2}$-limit of $(Y_{\varepsilon}-X)/\varepsilon$,
+it is self-adjoint. Thus each entry of $T$ is fixed by the conjugate
+linear involution $a\otimes b^{\mathrm{op}}\mapsto b\otimes a^{\mathrm{op}}$.
+Symmetrizing $Q$ entrywise, we may therefore assume that $Q(x)\#H$
+is self-adjoint for all self-adjoint $x,H$.
+
+Put $e_{Q}=\mathbf{1}_{(\lambda,\infty)}(|Q(X)|)$ and $e_{0}=e_{T}\wedge(1-e_{Q})$.
+Since $\lambda\|e_{0}\|_{2}\leq\|(T-Q(X))e_{0}\|_{2}<\varepsilon$,
+we have for small $\varepsilon$
+\[
+(\operatorname{Tr}\otimes\tau_{B})(e_{Q})\geq(\operatorname{Tr}\otimes\tau_{B})(e_{T})-\|e_{0}\|_{2}^{2}\geq(\operatorname{Tr}\otimes\tau_{B})(e_{T})-\varepsilon^{2}/\lambda^{2}>d.
+\]
+It follows that for sufficiently accurate microstates $x$ of $X$,
+the real linear map
+\[
+Q_{x}:(M_{N}(\mathbb{C})_{\mathrm{sa}})^{\ell}\longrightarrow(M_{N}(\mathbb{C})_{\mathrm{sa}})^{n},\qquad H\longmapsto Q(x)\#H
+\]
+has at least $dN^{2}$ singular values greater than $\lambda$. Indeed,
+for fixed $Q$ the moments of $Q_{x}^{*}Q_{x}$ with respect to $N^{-2}\operatorname{Tr}$
+converge to those of $Q(X)^{*}Q(X)$ as $x$ tends to $X$ in moments.
+To see this, complexify $Q_{x}$ and use the fact that the normalized
+trace of $y\mapsto ayb^{*}$ on $M_{N}(\mathbb{C})$ is $\operatorname{tr}_{N}(a)\operatorname{tr}_{N}(b^{*})$.
+Since the cutoff bounds $\|Q_{x}\|$ for fixed $Q$, the spectral
+measures of $|Q_{x}|$ converge weakly to that of $|Q(X)|$. The assertion
+follows by considering the open interval $(\lambda,\infty)$.
+
+For each $N$ let $(H_{j})_{j\geq1}$ be independent $N\times N$
+GUE matrices normalized by $\mathbb{E}\operatorname{tr}_{N}(H_{j}^{2})=1$.
+The tuple $H=(H_{1},\ldots,H_{\ell})$ has covariance $N^{-2}I$ in
+the above norm. Projecting onto $p=\lceil dN^{2}\rceil$ of the corresponding
+left singular directions and bounding the Gaussian density by its
+maximum gives, for every center $z$ and radius $r>0$,
+\[
+\Pr(\|Q_{x}H-z\|_{2}\leq r)\leq\left(\frac{N}{\lambda\sqrt{2\pi}}\right)^{p}\frac{\pi^{p/2}r^{p}}{\Gamma(1+p/2)}\leq\left(\frac{\sqrt{e}\,r}{\lambda\sqrt{d}}\right)^{p}.
+\]
+
+Fix $m\in\mathbb{N}$ and $\gamma>0$. We claim that for some $r\geq\ell$
+and all $N\geq r$, each $(x,H_{1},\ldots,H_{r})\in\Gamma_{R_{0}}(X,S_{1},\ldots,S_{r};r,N,1/r)$
+admits $y\in\Gamma_{R_{0}}(X;m,N,\gamma)$ such that
+\[
+\|y-x-\varepsilon Q_{x}H\|_{2}\leq(C+2)\varepsilon^{2},\qquad\|y-x\|_{2}\leq L\varepsilon,\qquad L=\|V\|_{2}+2.
+\]
+Otherwise, for each $r\geq\ell$ choose a counterexample $(x^{(r)},H_{1}^{(r)},\ldots,H_{r}^{(r)})$
+of size $N_{r}\geq r$, setting $H_{j}^{(r)}=0$ for $j>r$. Fix a
+free ultrafilter $\omega$. The map $X\mapsto(x^{(r)})_{\omega},\quad S_{j}\mapsto(H_{j}^{(r)})_{\omega}$
+then gives a trace-preserving embedding $W^{*}(X,S)\hookrightarrow\prod_{\omega}M_{N_{r}}(\mathbb{C})$
+into the tracial ultraproduct of matrices. Since $Y_{\varepsilon}$
+has the same law as $X$, we may represent its image by self-adjoint
+tuples $y^{(r)}$ with $\|y_{i}^{(r)}\|\leq R_{0}$. Now
+\[
+\|Y_{\varepsilon}-X-\varepsilon Q(X)\#(S_{j})_{j=1}^{\ell}\|_{2}\leq(C+1)\varepsilon^{2},\qquad\|Y_{\varepsilon}-X\|_{2}\leq\varepsilon\|V\|_{2}+C\varepsilon^{2}<L\varepsilon.
+\]
+Thus for $\omega$-almost all $r$ we have $y^{(r)}\in\Gamma_{R_{0}}(X;m,N_{r},\gamma)$
+satisfying both estimates, a contradiction. With $r$ now fixed, asymptotic
+freeness \cite[Section~4.2]{MingoSp} and the Bai--Yin theorem $(\|H_{j}\|\to2<R_{0})$
+imply that for $m'$ sufficiently large, $\gamma'>0$ sufficiently
+small and all large $N$, the joint microstate condition holds with
+probability at least $1/2$ for every $x\in\Gamma_{R_{0}}(X;m',N,\gamma')$.
+
+We now prove \eqref{eq:packing}. Fix $N$ sufficiently large and
+$x\in\Gamma_{R_{0}}(X;m',N,\gamma')$. Take a maximal family of disjoint
+open balls of radius $\varepsilon^{2}$ in $\Gamma_{R_{0}}(X;m,N,\gamma)$
+with centers within $L\varepsilon$ of $x$. Write $\mathcal{Y}_{x}$
+for the set of centers. By maximality, every $y\in\Gamma_{R_{0}}(X;m,N,\gamma)$
+within $L\varepsilon$ of $x$ lies within $2\varepsilon^{2}$ of
+some $y_{0}\in\mathcal{Y}_{x}$. The union bound and the Gaussian
+estimate for each fixed $y_{0}$ give
+\[
+\frac{1}{2}\leq\sum_{y_{0}\in\mathcal{Y}_{x}}\Pr\left(\left\Vert Q_{x}H-\frac{y_{0}-x}{\varepsilon}\right\Vert _{2}\leq(C+4)\varepsilon\right)\leq|\mathcal{Y}_{x}|\left(\frac{\varepsilon}{c}\right)^{dN^{2}},
+\]
+where $c=\lambda\sqrt{d/e}/(C+4)$. Thus $|\mathcal{Y}_{x}|\geq\tfrac{1}{2}(c/\varepsilon)^{dN^{2}}$.
+Take $b=2L+2$ and let $x$ run over the centers of a largest family
+of disjoint open balls of radius $b\varepsilon$ in $\Gamma_{R_{0}}(X;m',N,\gamma')$.
+These centers are at least $b\varepsilon$ apart, so all the resulting
+$\varepsilon^{2}$-balls are pairwise disjoint. Thus
+\[
+P_{\varepsilon^{2}}(\Gamma_{R_{0}}(X;m,N,\gamma))\geq\tfrac{1}{2}(c/\varepsilon)^{dN^{2}}P_{b\varepsilon}(\Gamma_{R_{0}}(X;m',N,\gamma')).
+\]
+Hence
+\begin{align*}
+ & \limsup_{N\to\infty}N^{-2}\log P_{\varepsilon^{2}}(\Gamma_{R_{0}}(X;m,N,\gamma))\\
+ & \quad\geq\limsup_{N\to\infty}N^{-2}\log P_{b\varepsilon}(\Gamma_{R_{0}}(X;m',N,\gamma'))+d\log(c/\varepsilon)\\
+ & \quad\geq\mathbb{P}_{b\varepsilon,R_{0}}(X)+d\log(c/\varepsilon).
+\end{align*}
+Taking the infimum over $m$ and $\gamma$ gives \eqref{eq:packing}.
+\end{proof}
+\begin{thm}
+\label{thm:dimension} Let $G$ be an infinite finitely presented
+group. Assume that $L(G)$ embeds, trace preservingly, into an ultrapower
+of the hyperfinite $\mathrm{II}_{1}$ factor. For a finite symmetric
+generating set $F$ of $G$, put $U=(g)_{g\in F}$ and $X=(\operatorname{Re}U,\operatorname{Im}U)$.
+Then 
+\[
+\delta_{0}(X)=\delta_{0}(\mathbb{C}G)=1+\beta_{1}^{(2)}(G).
+\]
+\end{thm}
+
+\begin{proof}
+Put $M=L(G)$ and $B=M\mathbin{\overline{\otimes}}M^{\mathrm{op}}$
+with its product trace $\tau_{B}$. Take $A$ and the cocycles of
+Corollary~\ref{cor:cocycles} and let $(S_{j})_{j\in F}$ be as in
+Theorem~\ref{thm:flow}. For $g\in F$ put 
+\[
+D_{g}=\sum_{j\in F}\Delta(A_{g,j})\#S_{j},\qquad Z_{g}=\mathrm{i}D_{g}g.
+\]
+Since $A$ is real, $D_{g}=D_{g}^{*}$. By Theorem~\ref{thm:flow}
+the tuple $\Phi_{\varepsilon^{2}}(X)$ has the same joint law as $X$
+and 
+\[
+\Phi_{\varepsilon^{2}}(X)=X+\varepsilon(\operatorname{Re}Z,\operatorname{Im}Z)+O(\varepsilon^{2})\quad\text{in }L^{2}.
+\]
+The entries of $(\operatorname{Re}Z,\operatorname{Im}Z)$ are linear
+combinations of the $S_{j}$ with coefficients in $B$ acting by $\#$.
+Since $M=W^{*}(X)$ embeds into $R^{\omega}$, Proposition~\ref{prop:packing}
+gives
+\[
+\delta_{0}(X)\geq\dim_{B}\mathcal{H},
+\]
+where $\mathcal{H}$ is the closed $M$-bimodule generated by the
+entries of $(\operatorname{Re}Z,\operatorname{Im}Z)$. This is also
+the bimodule generated by the $D_{g}$, since $Z_{g}^{*}=-\mathrm{i}g^{*}D_{g}$
+and $D_{g}=-\mathrm{i}Z_{g}g^{*}$.
+
+The isometry in the proof of Proposition~\ref{prop:packing} identifies
+$\mathcal{H}$ with the closed left $B$-span of the rows of $\Delta(A)$,
+where $\Delta$ acts entrywise. Since $A\geq0$, this is $L^{2}(B)^{F}\Delta(\operatorname{supp}A)$.
+As $\Delta$ preserves the trace, we get 
+\[
+\dim_{B}\mathcal{H}=(\operatorname{Tr}\otimes\tau_{B})(\Delta(\operatorname{supp}A))=\operatorname{rank}_{L(G)}A=1+\beta_{1}^{(2)}(G).
+\]
+The reverse inequality follows from $\delta_{0}(X)\leq\delta^{*}(X)=1+\beta_{1}^{(2)}(G)$
+by \cite{BCG,MS}. 
+\end{proof}
+
+\subsection{A weakening of the requirement of finite presentation}\label{sec:extensions}
+
+The proofs of Corollary~\ref{cor:cocycles} and Theorem~\ref{thm:dimension}
+use finite presentation of $G$ only to obtain \eqref{eq:finite}.
+In both statements one may therefore replace finite presentation by
+the assumption that $G$ is finitely generated and that \eqref{eq:finite}
+holds for some finite set $\mathcal{R}$ of words representing the
+identity in $G$. For example, this condition holds in either of the
+following cases. 
+\begin{enumerate}
+\item Let $\mathbb{F}$ be the free group on $F$ and $N$ the kernel of
+the natural map $\mathbb{F}\to G$. The relation module is the abelianization
+$N_{{\rm ab}}=N/[N,N]$ with the action of $G$ induced by conjugation
+in $\mathbb{F}$. Suppose that $N_{{\rm ab}}\otimes_{\mathbb{Z}}\mathbb{Q}$
+is finitely generated as a $\mathbb{Q}G$-module. The restriction
+to $N$ of any cocycle on $\mathbb{F}$ with coefficients pulled back
+from $G$ induces a $G$-equivariant homomorphism on $N_{{\rm ab}}$.
+Since $F$ is symmetric, the words in $F$ representing the identity
+in $G$ normally generate $N$. Thus \eqref{eq:finite} holds for
+any finite set $\mathcal{R}$ of such words whose images generate
+$N_{{\rm ab}}\otimes_{\mathbb{Z}}\mathbb{Q}$ as a $\mathbb{Q}G$-module. 
+\item Suppose that the von Neumann dimensions of kernels of matrices over
+$\mathbb{Z}G$ belong to $m^{-1}\mathbb{Z}$ for some fixed positive
+integer $m$ (for example, this is the case if the strong Atiyah conjecture
+holds for $G$ and the orders of the finite subgroups of $G$ are
+bounded). Exhausting the relators by finite sets gives a decreasing
+sequence of kernel projections with infimum $P$. Their traces must
+stabilize, and hence so must the projections. 
+\end{enumerate}
+\begin{cor}
+\label{cor:det} Let $G$ be infinite and finitely generated. Suppose
+that \eqref{eq:finite} holds, that $L(G)$ embeds into $R^{\omega}$
+and that $G$ satisfies the determinant conjecture. Then 
+\[
+\beta_{1}^{(2)}(G)=0\quad\Longleftrightarrow\quad L(G)\text{ is strongly \ensuremath{1}-bounded}.
+\]
+\end{cor}
+
+\begin{proof}
+If $L(G)$ is strongly $1$-bounded, then $1+\beta_{1}^{(2)}(G)=\delta_{0}(X)\leq1$
+by Section~\ref{sec:extensions} and \cite{J2}.
+
+For the converse we apply the argument of \cite[Theorem~3.2 and Remark~3.3]{Sh}.
+Finite presentation is used there only to ensure that finitely many
+relators determine the space of cocycles for the diagonal action on
+the coarse bimodule. This follows from \eqref{eq:finite} since this
+action is a multiple of $\lambda$. In the coordinates $(d(g)g^{*},g\,d(g^{*}))_{g\in F}$,
+which differ from $dX$ by a scalar multiple of a unitary, the linearized
+relations have coefficients in $\Delta(\mathbb{Z}G)$ by \eqref{eq:fox},
+so the determinant conjecture for $G$ suffices.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:counter}}\label{sec:examples}
+\begin{thm}
+\label{thm:examples} There exist countable ICC groups $\Lambda$
+and $\Gamma$ with the following properties.
+\begin{itemize}
+\item $L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2})$, yet $\beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0$.
+\item Both $\Lambda$ and $\Gamma$ are locally embeddable into finite groups
+and hence sofic.
+\item Neither $\Lambda$ nor $\Gamma$ is treeable.
+\item $\Lambda$ is finitely generated but not finitely presented.
+\item $\Gamma$ is a strictly increasing union of finitely generated virtually
+free groups.
+\end{itemize}
+\end{thm}
+
+We shall construct $\Lambda$ and $\Gamma$ as inductive limits of
+the same sequence of groups
+\[
+G_{n}=\langle A_{n},g,g'\mid[g,D_{n}]=[g',D_{n+1}]=1\rangle,\qquad n\geq0.
+\]
+Here $g,g'$ are triples of free letters. For a tuple $g$ and a subgroup
+$D$, the notation $[g,D]=1$ means that each letter commutes with
+every element of $D$. Put 
+\[
+A_{n}=\operatorname{Sym}\{1,\ldots,2n+6\},\qquad e_{j}=(2j-1,2j),\qquad D_{n}=\langle e_{1},\ldots,e_{n}\rangle,\quad D_{0}=\{e\}.
+\]
+In particular $D_{n+2}\subset A_{n}$ and $D_{n}\cong(\mathbb{Z}/2\mathbb{Z})^{n}$
+has order $2^{n}$. Write $\iota_{n}:A_{n}\hookrightarrow A_{n+1}$
+for the natural inclusion. We extend group homomorphisms by linearity
+to the group algebras. We use surjective connecting maps for $\Lambda$
+and injective connecting maps with proper image for $\Gamma$.
+
+The key point is to choose the connecting maps so that the group von
+Neumann algebra of each limit is still a free group factor. We ensure
+this by arranging the connecting maps so that on any prescribed finite
+set they are close in $L^{2}$ to an isomorphism of the two factors.
+We now formulate three key lemmas that go into the proof of Theorem
+\ref{thm:examples}. We postpone their proofs until later.
+\begin{lem}[Connecting maps]
+\label{lem:connecting} The groups $G_{n}$ are finitely generated
+and virtually free, with $L(G_{n})\cong L(\mathbb{F}_{2})$. For every
+$n$, every finite $E\subset\mathbb{C}G_{n}$ and every $\varepsilon>0$
+there exist a homomorphism $\rho:G_{n}\to G_{n+1}$ extending $\iota_{n}$
+and an isomorphism $\sigma:L(G_{n})\to L(G_{n+1})$ such that 
+\begin{equation}
+\max_{x\in E}\|\rho(x)-\sigma(x)\|_{2}<\varepsilon.\label{eq:step}
+\end{equation}
+We may choose $\rho$ to be surjective or to be injective with proper
+image.
+\end{lem}
+
+\begin{lem}[Passage to the limit]
+\label{lem:intertwine} The finite sets $E$ and tolerances $\varepsilon$
+in Lemma~\ref{lem:connecting} can be chosen recursively so that
+the resulting inductive limits satisfy 
+\[
+L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2}).
+\]
+\end{lem}
+
+The cohomology calculation does not use \eqref{eq:step}.
+\begin{lem}[Cohomology of the limits]
+\label{lem:limitcohom} For any choice of the connecting maps as
+in Lemma~\ref{lem:connecting}, 
+\[
+\beta_{1}^{(2)}(\Lambda)=\beta_{1}^{(2)}(\Gamma)=0.
+\]
+\end{lem}
+
+\begin{proof}[Proof of Theorem~\ref{thm:examples}]
+By Lemmas~\ref{lem:connecting} and~\ref{lem:intertwine} we can
+choose the two sequences of connecting maps so that the limits satisfy
+\[
+L(\Lambda)\cong L(\Gamma)\cong L(\mathbb{F}_{2}).
+\]
+Thus both groups are ICC and nonamenable. By Lemma~\ref{lem:limitcohom}
+their first $L^{2}$-Betti numbers vanish, so neither is treeable
+\cite[Proposition~6.10]{Gab}.
+
+Since direct limits of residually finite groups are locally embeddable
+into finite groups, both $\Lambda$ and $\Gamma$ are locally embeddable
+into finite groups and hence sofic.
+
+As a quotient of $G_{0}$, $\Lambda$ is finitely generated. By Theorem~\ref{thm:invariance}
+it is not finitely presented. The group $\Gamma$ is the strictly
+increasing union of the images of the $G_{n}$.
+\end{proof}
+It remains to prove Lemmas~\ref{lem:limitcohom}, \ref{lem:intertwine}
+and~\ref{lem:connecting}, in that order.
+
+\subsection{Cohomology of the limits}
+\begin{proof}[Proof of Lemma~\ref{lem:limitcohom}]
+Let $G=\varinjlim(G_{n},\rho_{n})$ be either limit. Each $A_{n}$
+embeds in $G$ since $\rho_{n}|_{A_{n}}=\iota_{n}$. Put $\mathcal{H}=\ell^{2}(G)$,
+with $G_{n}$ acting via $G_{n}\to G$. By averaging, the restriction
+of each cocycle to $A_{n}$ is inner, so the image of the restriction
+map has $L(G)$-dimension at most one. A cocycle vanishing on $A_{n}$
+is determined by its values on the six free letters. All six commute
+with $D_{n}$, so these values lie in $\mathcal{H}^{D_{n}}$. The
+projection onto this space is the average of the elements of $D_{n}$.
+Thus 
+\[
+\dim_{L(G)}Z^{1}(G_{n},\mathcal{H})\leq1+6\dim_{L(G)}\mathcal{H}^{D_{n}}=1+6\cdot2^{-n}.
+\]
+
+Put $M=L(G)$ and let $E\simeq pM^{k}$ be a finitely generated projective
+right $M$-submodule of $Z^{1}(G,\mathcal{H})$. The kernel of restriction
+of $E$ to the image of $G_{n}$ is of the form $p_{n}M^{k}$ for
+a projection $p_{n}\leq p$ in $M_{k}(M)$. Indeed, each evaluation
+on $E$ is multiplication by a row $a$ over $L^{2}(M)$ with $ap=a$,
+and its kernel is $(p-\operatorname{supp}(a^{*}a))M^{k}$. Since the
+images of the $G_{n}$ increase to $G$, we have $p_{n}\downarrow0$.
+Pullback along $G_{n}\to G$ embeds $E/p_{n}M^{k}$ into $Z^{1}(G_{n},\mathcal{H})$.
+Thus by normality of the trace,
+\[
+\dim_{M}E=\lim_{n\to\infty}\dim_{M}(E/p_{n}M^{k})\leq\liminf_{n\to\infty}\dim_{M}Z^{1}(G_{n},\mathcal{H})\leq1.
+\]
+Taking the supremum over $E$ gives $\dim_{M}Z^{1}(G,\mathcal{H})\leq1$.
+Since $G$ is infinite, the coboundaries already have dimension one,
+giving $\beta_{1}^{(2)}(G)=0$.
+\end{proof}
+
+\subsection{Passage to the limit}
+\begin{proof}[Proof of Lemma~\ref{lem:intertwine}]
+The argument is the same for both limits. We construct the homomorphisms
+$\rho_{n}:G_{n}\to G_{n+1}$ and the isomorphisms $\pi_{n}:L(G_{n})\to L(\mathbb{F}_{2})$
+recursively. Let $b_{1},b_{2}$ be the canonical free generators of
+$L(\mathbb{F}_{2})$. Write $\rho_{k,n}=\rho_{n-1}\circ\cdots\circ\rho_{k}$
+for $k<n$, and put $\rho_{n,n}=\operatorname{id}$.
+
+Start with any isomorphism $\pi_{0}:L(G_{0})\to L(\mathbb{F}_{2})$.
+Given an isomorphism $\pi_{n}:L(G_{n})\to L(\mathbb{F}_{2})$, choose
+a finite set $E_{n}\subset\mathbb{C}G_{n}$ containing $A_{n}$ and
+the six free letters. For $n>0$ also require $\rho_{n-1}(E_{n-1})\subset E_{n}$.
+By $L^{2}$-density we may enlarge $E_{n}$ so that $\operatorname{dist}_{2}(b_{j},\pi_{n}(E_{n}))<2^{-n}$
+for $j=1,2$. Choose $\rho_{n}$ and $\sigma_{n}$ as in Lemma~\ref{lem:connecting}
+with $E=E_{n}$ and $\varepsilon=2^{-n}$, taking $\rho_{n}$ surjective
+for $\Lambda$ and injective with proper image for $\Gamma$. Put
+$\pi_{n+1}=\pi_{n}\circ\sigma_{n}^{-1}$. Then 
+\[
+\max_{a\in E_{n}}\|\pi_{n+1}(\rho_{n}(a))-\pi_{n}(a)\|_{2}<2^{-n}.
+\]
+
+For each $g$ in the chosen generating set of $G_{k}$ we have $\rho_{k,n}(g)\in E_{n}$
+for all $n\geq k$, so $\pi_{n}(\rho_{k,n}(g))$ converges in $L^{2}$
+to a unitary. By taking products and adjoints we obtain convergence
+for every $g\in G_{k}$. These limits define a representation of $G=\varinjlim(G_{n},\rho_{n})$
+in $L(\mathbb{F}_{2})$. Its trace at the image of $g$ is 
+\[
+\lim_{n}\mathbf{1}_{\{\rho_{k,n}(g)=e\}}=\mathbf{1}_{\{g\text{ represents the identity in }G\}}.
+\]
+Thus the representation generates a copy of $L(G)$. Since $\rho_{n}(E_{n})\subset E_{n+1}$,
+the image of every $a\in E_{n}$ in this copy is within $\sum_{l\geq n}2^{-l}$
+of $\pi_{n}(a)$ in $L^{2}$. Hence $\operatorname{dist}_{2}(b_{j},L(G))\leq3\cdot2^{-n}$
+for $j=1,2$ and all $n$. Thus $b_{1},b_{2}\in L(G)$, so $L(G)=L(\mathbb{F}_{2})$.
+\end{proof}
+
+\subsection{The finite stages}
+
+We verify the first assertion of Lemma~\ref{lem:connecting}.
+
+For a finite group $A$ and subgroups $D_{1},\ldots,D_{l}\subset A$,
+$l\geq1$, put 
+\begin{equation}
+G(A;D_{1},\ldots,D_{l})=\langle A,g^{(1)},\ldots,g^{(l)}\mid[g^{(j)},D_{j}]=1,\ 1\leq j\leq l\rangle,\label{eq:stages}
+\end{equation}
+where each $g^{(j)}$ consists of three free letters. The presentation
+identifies this group with 
+\[
+\mathbb{F}\left(\bigsqcup_{j=1}^{l}\{1,2,3\}\times A/D_{j}\right)\rtimes A.
+\]
+Here $A$ acts by left multiplication on the cosets, and the generator
+indexed by $(i,aD_{j})$ in the $j$-th summand corresponds to $ag_{i}^{(j)}a^{-1}$.
+Whenever this action is faithful the group is ICC. Indeed, an element
+with finite conjugacy class centralizes a positive power of each free
+generator. Passing to the abelianization of the free group shows that
+the permutation fixes each generator. The element thus belongs to
+this free group and is trivial since it centralizes powers of two
+distinct free generators. When the action is faithful and the $D_{j}$
+are abelian, as in all our applications, successively amalgamating
+$L(D_{j})\mathbin{\overline{\otimes}}L(\mathbb{F}_{3})$ over $L(D_{j})$,
+starting with $L(A)$, gives $L(G(A;D_{1},\ldots,D_{l}))\cong L(\mathbb{F}_{\infty})$
+by \cite{Dy,Iso}.
+
+For $G_{n}=G(A_{n};D_{n},D_{n+1})$ the action on $A_{n}/D_{n}$ is
+faithful since the intersection of the conjugates of $D_{n}$ is trivial.
+Indeed any nonidentity element of $D_{n}$ has a conjugate moving
+a point outside $\{1,\ldots,2n\}$.
+
+Thus $G_{n}$ is finitely generated and virtually free with $L(G_{n})\cong L(\mathbb{F}_{2})$.
+
+\subsection{Approximation by group words}\label{sec:words}
+
+We shall use the following observation twice.
+\begin{lem}
+\label{lem:finiteaap} Suppose that $P,Q\cong L(\mathbb{F}_{\infty})$
+contain a common finite-dimensional algebra $B$ with the same trace.
+Then the inclusion 
+\[
+J:Q\hookrightarrow P*_{B}Q
+\]
+is a pointwise $L^{2}$-limit of trace preserving isomorphisms $Q\to P*_{B}Q$
+fixing $B$ pointwise.
+\end{lem}
+
+\begin{proof}
+By Dykema \cite[Proposition~4.1]{Dy} and unitary conjugacy of trace
+preserving embeddings of the finite-dimensional algebra $B$ into
+a finite factor, $B$ is freely complemented in both $P$ and $Q$
+by copies of $L(\mathbb{F}_{\infty})$. Write 
+\[
+P=B*L(\mathbb{F}_{\infty}),\qquad Q=B*L(\mathbb{F}_{\infty}).
+\]
+For each $l$, fix $B$ and the first $l$ generators of the second
+free group and map its remaining generators bijectively onto the remaining
+generators of the two free groups. The resulting isomorphisms converge
+pointwise in $L^{2}$ to $J$.
+\end{proof}
+To approximate the new generators by images of words we shall integrate
+regular cocycles using the proof of \cite[Lemma~2.4]{Semicirc} with
+the argument of a Haar unitary in place of the semicircular variable.
+For related constructions see OpenAI \cite[Proposition~3.1]{Iso}
+for free groups and Grabowski and Wirth \cite[Theorem~4.8 and Corollary~4.17]{GW}
+for arbitrary finitely generated groups.
+
+Let $K=\operatorname{Sym}\{1,2,3\}$ be the symmetric group on three
+letters and $H=\langle(2\,3)\rangle$ the stabilizer of $1$. We use
+the case $G_{*}=G(K;H)$ of \eqref{eq:stages}. Identifying $K/H$
+with $\{1,2,3\}$ by $\sigma H\mapsto\sigma(1)$ and putting $I=\{1,2,3\}^{2}$,
+we have
+\begin{equation}
+G_{*}=\mathbb{F}(I)\rtimes K=K*_{H}(H\times\mathbb{F}_{3}).\label{eq:localgroup}
+\end{equation}
+Write $g_{i,j}$ for the generator indexed by $(i,j)$.
+
+The following lemma is a strengthened form of relative AAP \cite[Proposition~1.1 and Definition~1.3]{Semicirc}
+in which the new free generators are approximated by images of group
+words.
+\begin{lem}
+\label{lem:words} Write $N=L(G_{*})$, and let $\tilde{g}_{1},\tilde{g}_{2},\tilde{g}_{3}$
+be the canonical generators of a free copy $M=L(\mathbb{F}_{3})$.
+Given $\varepsilon>0$, there exist words $w_{1},w_{2},w_{3}$ in
+$\mathbb{F}(I)$ and a trace preserving isomorphism $\phi:N\to N*M$
+fixing $L(K)$ pointwise such that 
+\[
+\max_{i}\|\phi(w_{i})-\tilde{g}_{i}\|_{2}<\varepsilon,\qquad\max_{i}\|\phi(g_{i,1})-g_{i,1}\|_{2}<\varepsilon.
+\]
+\end{lem}
+
+\begin{proof}
+Put
+\[
+x=g_{1,1},\qquad y=g_{2,1},\qquad b=g_{3,2},\qquad a=xby.
+\]
+The elements $a,b$ freely generate since setting $y=e$ sends them
+to $xb,b$, a free basis of $\langle x,b\rangle$. Write $\sigma=(2\,3)$
+and $p_{H}=(1+\sigma)/2$. By \eqref{eq:localgroup}, for any $\xi,\zeta\in\ell^{2}(G_{*})$
+there is a regular cocycle $c$ vanishing on $K$ and $g_{3,1}$ with
+$c(x)=p_{H}\xi$ and $c(y)=p_{H}\zeta$. Thus $c(b)=0$ and
+\[
+c(a)=E\binom{\xi}{\zeta},\qquad E=(p_{H},\,xbp_{H}).
+\]
+
+We claim that $E$ has dense range. Indeed, any vector in the kernel
+of $EE^{*}=p_{H}+xbp_{H}(xb)^{-1}$ is sent to its negative by both
+$\sigma$ and $xb\sigma(xb)^{-1}$. It is therefore fixed by the infinite-order
+element $\sigma xb\sigma(xb)^{-1}=xg_{3,3}g_{3,2}^{-1}x^{-1}$ and
+so must be zero.
+
+Let $v_{m}$ and $T_{m}$ be the words and operators of \cite[Lemma~4.3]{Semicirc}
+for the free generators $a,b$. Since $c(b)=0$, we have
+\[
+c(v_{m})=T_{m}c(a)=T_{m}E\binom{\xi}{\zeta}.
+\]
+Since $E$ has dense range, we may argue as at the end of the proof
+of that lemma, applying \cite[Lemma~4.2]{Semicirc} in $N$ with the
+row $E$ in place of $1-\lambda(a)$. Thus, for every $\eta>0$ and
+all sufficiently large $m$, we may choose finitely supported real
+vectors $\xi,\zeta$ so that
+\[
+\max_{i,k}\|c(g_{i,k})\|_{2}<\eta,\qquad\|c(v_{m})-\delta_{e}\|_{2}<\eta.
+\]
+
+Put $\delta=\varepsilon/4$. Having chosen $w_{1},\ldots,w_{j-1}$,
+choose $m,c$ as above and put $w_{j}=v_{m}$. Then
+\[
+\|c(w_{j})-\delta_{e}\|_{2}<\eta,\qquad\|c(w_{i})\|_{2}\leq|w_{i}|\eta\quad(i<j),
+\]
+where $|w_{i}|$ denotes word length in $\mathbb{F}(I)$.
+
+Put $s=\arg\tilde{g}_{j}$. Then $s$ is uniformly distributed on
+$[-\pi,\pi]$ and $W^{*}(s)=W^{*}(\tilde{g}_{j})$. The cocycle identity
+and the reality of $c$ give a $*$-derivation $D$ of $\mathbb{C}G_{*}*\mathbb{C}[s]$
+defined by
+\[
+D(s)=0,\qquad D(h)=\mathrm{i}(\Delta(c(h))\#s)h\qquad(h\in G_{*}).
+\]
+To see that $\tau\circ D=0$, it suffices by cyclicity to check the
+two factors, where this is immediate, and words $h_{1}b_{1}\cdots h_{n}b_{n}$
+with $h_{i}\in G_{*}\setminus\{e\}$ and $b_{i}\in\mathbb{C}[s]$
+centered. In each term we replace some $h_{i}$ by $ksk^{-1}h_{i}$,
+$k\in G_{*}$. Move this $s$ to the front by cyclicity. After omitting
+identity letters, the remaining word is reduced and contains a nontrivial
+group letter since $k$ and $k^{-1}h_{i}$ cannot both be $e$. It
+is therefore orthogonal to $W^{*}(s)$.
+
+Thus $D$ is skew-symmetric on $L^{2}$. Since $G_{*}$ is finitely
+generated and $c$ has finitely supported values, $D$ maps a finite
+set of generators to $*$-polynomials in these generators. The estimate
+preceding \cite[Lemma~2.4]{Semicirc} gives a common positive radius
+of convergence for the exponential series on polynomials. As in the
+proof of that lemma, we exponentiate $D$ and extend normally to obtain
+a one-parameter group $(\alpha_{t})$ of trace preserving automorphisms
+of $N*W^{*}(\tilde{g}_{j})$ fixing $s$ and $L(K)$ pointwise. For
+$d=0,1$, integrating the derivative of $e^{-\mathrm{i}dts}\alpha_{t}(h)$
+from $0$ to $1$ gives
+\[
+\|\alpha_{1}(h)-\tilde{g}_{j}^{d}h\|_{2}\leq\|\Delta(c(h)-d\delta_{e})\#s\|_{2}=\frac{\pi}{\sqrt{3}}\|c(h)-d\delta_{e}\|_{2},
+\]
+since the $ksk^{-1}$, $k\in G_{*}$, are free centered copies of
+$s$.
+
+Extend $\alpha_{1}$ by the identity on the remaining free factors
+and compose on the left with the automorphism fixing $N$ and the
+other $\tilde{g}_{i}$ and sending $\tilde{g}_{j}$ to $\tilde{g}_{j}w_{j}^{-1}$.
+The resulting automorphism $\theta_{j}$ fixes $L(K)$ pointwise and,
+for $\eta$ sufficiently small, satisfies
+\[
+\|\theta_{j}(w_{j})-\tilde{g}_{j}\|_{2}<\delta,\qquad\|\theta_{j}(h)-h\|_{2}<\delta
+\]
+for $h=g_{i,1}$ $(1\leq i\leq3)$ and $h=w_{i}$ $(i<j)$.
+
+Put $\theta=\theta_{1}\theta_{2}\theta_{3}$. By telescoping,
+\[
+\|\theta(g_{i,1})-g_{i,1}\|_{2}\leq3\delta,\qquad\|\theta(w_{j})-\tilde{g}_{j}\|_{2}\leq(4-j)\delta,
+\]
+since the factors to the right of $\theta_{j}$ move $w_{j}$ by less
+than $\delta$ each and those to its left fix $\tilde{g}_{j}$.
+
+Put $B=L(K)$. By the discussion following \eqref{eq:stages}, both
+$N=L(G(K;H))$ and $B*M=L(G(K;\{e\}))$ are isomorphic to $L(\mathbb{F}_{\infty})$.
+Since $(B*M)*_{B}N=N*M$, Lemma~\ref{lem:finiteaap} with $P=B*M$
+and $Q=N$ gives a trace preserving isomorphism $\phi_{0}:N\to N*M$
+fixing $B$ pointwise and moving each $g_{i,1}$ and $w_{i}$ by less
+than $\delta$ in $L^{2}$. Taking $\phi=\theta\circ\phi_{0}$ proves
+the lemma since $4\delta=\varepsilon$.
+\end{proof}
+
+\subsection{Construction of the connecting maps}
+\begin{proof}[Proof of Lemma~\ref{lem:connecting}]
+Fix $n,E,\varepsilon$ as in the statement. Write $g,g'$ for the
+two triples at stage $n$ and $g',g''$ for those at stage $n+1$.
+Identify $K$ with the symmetric group on the ordered triple $(2n+5,2n+1,2n+2)$,
+so that $D_{n}\times K\subset A_{n}$ and $D_{n+1}=D_{n}\times H$.
+Put
+\[
+a=(2n+2,2n+7)(2n+4,2n+8).
+\]
+For any words $w_{i}$ in $K$ and $g'$ define
+\begin{equation}
+\rho|_{A_{n}}=\iota_{n},\qquad\rho(g'_{i})=g'_{i},\qquad\rho(g_{i})=w_{i}h_{i},\qquad h_{i}=\begin{cases}
+ag''_{i} & \text{for }\Lambda,\\
+ag''_{i}a^{-1} & \text{for }\Gamma.
+\end{cases}\label{eq:quotient}
+\end{equation}
+Both choices give homomorphisms $G_{n}\to G_{n+1}$ since $w_{i}$
+and $h_{i}$ commute with $D_{n}$. Moreover, $g_{i}\mapsto w_{i}g_{i}$
+defines an automorphism of $G_{n}$ fixing $A_{n}$ and $g'$. Thus
+we may take $w_{i}=e$ when checking surjectivity and injectivity.
+
+The two transpositions
+\[
+ae_{n+1}a^{-1}=(2n+1,2n+7),\qquad ae_{n+2}a^{-1}=(2n+3,2n+8)
+\]
+together with $A_{n}$ generate $A_{n+1}$. In the first case $h_{1}e_{j}h_{1}^{-1}=ae_{j}a^{-1}$
+for $j=n+1,n+2$, since $g''_{1}$ commutes with $D_{n+2}\subset A_{n}$.
+Thus both transpositions belong to the image of $\rho$. Hence the
+image contains $A_{n+1}$ and all $g''_{i}=a^{-1}h_{i}$, proving
+surjectivity.
+
+In the second case the same two transpositions show that $A_{n}\cap aD_{n+2}a^{-1}=D_{n}$,
+since each moves a different point outside $\{1,\ldots,2n+6\}$. In
+the semidirect product description following \eqref{eq:stages}, the
+map on free generators preserves the index $i$ and acts on the cosets
+by
+\[
+bD_{n}\longmapsto baD_{n+2},\qquad bD_{n+1}\longmapsto bD_{n+1}\qquad(b\in A_{n}).
+\]
+Both maps are injective and their images lie in different summands.
+Since $\rho$ is also injective on $A_{n}$, it is injective on $G_{n}$.
+Its image is proper since it projects onto $A_{n}$ under the retraction
+$G_{n+1}\to A_{n+1}$ killing both triples.
+
+It remains to choose the $w_{i}$ so that \eqref{eq:step} holds.
+Put
+\[
+P=\langle A_{n+1},g''\mid[g'',D_{n+2}]=1\rangle,\qquad\widehat{G}=P*_{A_{n}}G_{n},
+\]
+and let $J:G_{n}\hookrightarrow\widehat{G}$ denote the second inclusion.
+The presentations give
+\begin{align*}
+G_{n+1} & =P*_{D_{n}\times K}(D_{n}\times G_{*}),\\
+\widehat{G} & =P*_{D_{n}\times K}\big(D_{n}\times(G_{*}*\mathbb{F}_{3})\big).
+\end{align*}
+Here $g_{i,1}\in G_{*}$ corresponds to $g'_{i}$ in the first decomposition
+and to $J(g'_{i})$ in the second. We take $\tilde{g}_{i}=J(g_{i})h_{i}^{-1}$
+as the generators of $\mathbb{F}_{3}$. Indeed, adjoining the $J(g_{i})$
+to $G_{n+1}$ imposes only the relations $[J(g_{i}),D_{n}]=1$. Since
+$h_{i}\in P$ commutes with $D_{n}$, the substitution $J(g_{i})=\tilde{g}_{i}h_{i}$
+gives exactly $[\tilde{g}_{i},D_{n}]=1$.
+
+Choose $w_{i}$ and $\phi$ as in Lemma~\ref{lem:words} with tolerance
+$\delta>0$. Since $\phi$ fixes $L(K)$ pointwise, the two decompositions
+give an isomorphism
+\[
+\Phi=\mathrm{id}_{L(P)}*_{L(D_{n}\times K)}(\mathrm{id}_{L(D_{n})}\otimes\phi):L(G_{n+1})\longrightarrow L(\widehat{G}).
+\]
+It fixes $L(P)$ pointwise, and
+\begin{align*}
+\|\Phi(\rho(g_{i}))-J(g_{i})\|_{2} & =\|\phi(w_{i})h_{i}-\tilde{g}_{i}h_{i}\|_{2}<\delta,\\
+\|\Phi(\rho(g'_{i}))-J(g'_{i})\|_{2} & =\|\phi(g_{i,1})-g_{i,1}\|_{2}<\delta.
+\end{align*}
+By telescoping and linearity, for $\delta$ sufficiently small we
+have $\|\Phi(\rho(x))-J(x)\|_{2}<\varepsilon/2$ for all $x\in E$.
+
+Since $D_{n+2}$ has trivial core in $A_{n+1}$, we have $L(P)\cong L(\mathbb{F}_{\infty})$
+as for $L(G_{n})$. By Lemma~\ref{lem:finiteaap} we can approximate
+$J:L(G_{n})\hookrightarrow L(\widehat{G})$ within $\varepsilon/2$
+on $E$ by an isomorphism $\psi$. Thus $\sigma=\Phi^{-1}\circ\psi$
+satisfies \eqref{eq:step}.
+\end{proof}
+\begin{thebibliography}{10}
+\bibitem{Arh} C.~Arhancet, \href{https://doi.org/10.1007/s11117-022-00950-w}{\emph{Markov dilations of semigroups of Fourier multipliers}},
+Positivity \textbf{26} (2022), Paper No.~83.
+
+\bibitem{BCG} P.~Biane, M.~Capitaine and A.~Guionnet, \emph{Large
+deviation bounds for matrix Brownian motion}, Invent. Math. \textbf{152}
+(2003), 433--459.
+
+\bibitem{BS} P.~Biane and R.~Speicher, \emph{Stochastic calculus
+with respect to free Brownian motion and analysis on Wigner space},
+Probab. Theory Related Fields \textbf{112} (1998), 373--409.
+
+\bibitem{CGMTD} C.~T.~Conley, D.~Gaboriau, A.~S.~Marks and R.~D.~Tucker-Drob,
+\href{https://arxiv.org/abs/2104.07431v3}{\emph{One-ended spanning subforests and treeability of groups}},
+Trans. Amer. Math. Soc., to appear, arXiv:2104.07431v3.
+
+\bibitem{CS} A.~Connes and D.~Shlyakhtenko, \href{https://arxiv.org/abs/math/0309343}{\emph{$L^{2}$-homology for von Neumann algebras}},
+J. Reine Angew. Math. \textbf{586} (2005), 125--168.
+
+\bibitem{D} Y.~Dąbrowski, \href{https://arxiv.org/abs/1008.4742}{\emph{A free stochastic partial differential equation}},
+Ann. Inst. Henri Poincaré Probab. Stat. \textbf{50} (2014), 1404--1455.
+
+\bibitem{Dy} K.~Dykema, \href{https://arxiv.org/abs/0911.2052}{\emph{A description of amalgamated free products of finite von Neumann algebras over finite-dimensional subalgebras}},
+Bull. Lond. Math. Soc. \textbf{43} (2011), 63--74.
+
+\bibitem{ES} G.~Elek and E.~Szabó, \href{https://arxiv.org/abs/math/0408400}{\emph{Hyperlinearity, essentially free actions and $L^{2}$-invariants. The sofic property}},
+Math. Ann. \textbf{332} (2005), 421--441.
+
+\bibitem{Gab} D.~Gaboriau, \href{https://doi.org/10.1007/s102400200002}{\emph{Invariants $\ell^2$ de relations d'\'equivalence et de groupes}},
+Publ. Math. Inst. Hautes Études Sci. \textbf{95} (2002), 93--150.
+
+\bibitem{GL} D.~Gaboriau and R.~Lyons, \href{https://doi.org/10.1007/s00222-009-0187-5}{\emph{A measurable-group-theoretic solution to von Neumann's problem}},
+Invent. Math. \textbf{177} (2009), 533--540.
+
+\bibitem{GW} Ł.~Grabowski and M.~Wirth, \href{https://arxiv.org/abs/2612.29318}{\emph{Von Neumann algebras of limit groups and free complementation}},
+preprint, arXiv:2612.29318 (2026).
+
+\bibitem{Guichardet} A.~Guichardet, \href{https://doi.org/10.1007/BFb0070306}{\emph{Symmetric Hilbert Spaces and Related Topics}},
+Lecture Notes in Mathematics, vol.~261, Springer-Verlag, Berlin--New
+York, 1972.
+
+\bibitem{HJK} B.~Hayes, D.~Jekel and S.~Kunnawalkam Elayavalli,
+\href{https://arxiv.org/abs/2110.12324}{\emph{Vanishing first cohomology and strong $1$-boundedness for von Neumann algebras}},
+J. Noncommut. Geom. \textbf{18} (2024), 383--409.
+
+\bibitem{HJKT} B.~Hayes, D.~Jekel and S.~Kunnawalkam Elayavalli,
+\href{https://arxiv.org/abs/2107.03278}{\emph{Property (T) and strong $1$-boundedness for von Neumann algebras}},
+J. Inst. Math. Jussieu \textbf{25} (2026), 2999--3032.
+
+\bibitem{Hjo} G.~Hjorth, \href{https://doi.org/10.1016/j.apal.2005.05.034}{\emph{A lemma for cost attained}},
+Ann. Pure Appl. Logic \textbf{143} (2006), 87--102.
+
+\bibitem{Jung} K.~Jung, \href{https://arxiv.org/abs/math/0207149}{\emph{A free entropy dimension lemma}},
+Pacific J. Math. \textbf{211} (2003), 265--271. 
+
+\bibitem{Jdiff} K.~Jung, \href{https://arxiv.org/abs/math/0112039}{\emph{The free entropy dimension of hyperfinite von Neumann algebras}},
+Trans. Amer. Math. Soc. \textbf{355} (2003), 5053--5089.
+
+\bibitem{J2} K.~Jung, \href{https://arxiv.org/abs/math/0510576}{\emph{Strongly $1$-bounded von Neumann algebras}},
+Geom. Funct. Anal. \textbf{17} (2007), 1180--1200.
+
+\bibitem{MS} I.~Mineyev and D.~Shlyakhtenko, \href{https://arxiv.org/abs/math/0312242}{\emph{Non-microstates free entropy dimension for groups}},
+Geom. Funct. Anal. \textbf{15} (2005), 476--490.
+
+\bibitem{MingoSp} J.~A.~Mingo and R.~Speicher, \emph{Free Probability
+and Random Matrices}, Fields Institute Monographs, vol.~35, Springer,
+2017. 
+
+\bibitem{Iso} OpenAI, \href{https://github.com/openai/math/tree/main/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026}{\emph{An isomorphism of the free group factors}},
+preprint, October 2026.
+
+\bibitem{PP} R.~Pemantle and Y.~Peres, \href{https://doi.org/10.1007/BF02803520}{\emph{Nonamenable products are not treeable}},
+Israel J. Math. \textbf{118} (2000), 147--155.
+
+\bibitem{Pet} J.~Peterson, \href{https://doi.org/10.1137/25M1807204}{\emph{The boundaries of von Neumann algebras}},
+Proc. Int. Cong. Math. 2026, vol.~4, SIAM, 2026, 751--769.
+
+\bibitem{PetSin} J.~Peterson and T.~Sinclair, \href{https://doi.org/10.1017/S0143385710000751}{\emph{On cocycle superrigidity for Gaussian actions}},
+Ergodic Theory Dynam. Systems \textbf{32} (2012), 249--272.
+
+\bibitem{PS} S.~Popa and D.~Shlyakhtenko, \href{https://arxiv.org/abs/1805.10707}{\emph{Representing interpolated free group factors as group factors}},
+Groups Geom. Dyn. \textbf{14} (2020), 837--855.
+
+\bibitem{Lower} D.~Shlyakhtenko, \href{https://msp.org/apde/2009/2-2/apde-v2-n2-p01-p.pdf}{\emph{Lower estimates on microstates free entropy dimension}},
+Anal. PDE \textbf{2} (2009), 119--146.
+
+\bibitem{Sh} D.~Shlyakhtenko, \href{https://arxiv.org/abs/1604.08606}{\emph{Von Neumann algebras of sofic groups with $\beta_1^{(2)}=0$ are strongly $1$-bounded}},
+J. Operator Theory \textbf{85} (2021), 217--228.
+
+\bibitem{Semicirc} D.~Shlyakhtenko, \href{https://arxiv.org/abs/2610.19590v2}{\emph{On the isomorphism of semicircular algebras: Free complementation in free group factors}},
+arXiv:2610.19590v2 (2026).
+
+\bibitem{Voi} D.~Voiculescu, \href{https://doi.org/10.1155/S107379289800004X}{\emph{A strengthened asymptotic freeness result for random matrices with applications to free entropy}},
+Int. Math. Res. Not. (1998), no.~1, 41--63.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,2280 @@
+{
+  "date": "28 December 2026",
+  "pages": 22,
+  "manuscript": {
+    "paper/Microstates.lyx": "31eea23ba0dfd7cfaa51a8ac9f0ad9fbb752d3a94d6791614ff95c58b1f5ce18",
+    "paper/Microstates.tex": "419bdc23b770903cc2e9752afbe4f191950891c29fa15d3ab1278440958e5dbb"
+  },
+  "priority": [
+    "4.3",
+    "4.4",
+    "3.5",
+    "B"
+  ],
+  "sections": [
+    "Main results and notation",
+    "Cocycles and the universal inequality",
+    "Free stochastic integration",
+    "The microstates dimension estimate",
+    "Proof of Theorem B"
+  ],
+  "targets": [
+    {
+      "id": "A",
+      "section": "1",
+      "ref": "Theorem A",
+      "pages": "1–2",
+      "title": "Vanishing and stable W∗-equivalence",
+      "claim": "Vanishing of β₁⁽²⁾ is invariant under stable W∗-equivalence for finitely presented sofic groups. For infinite groups in this class it is equivalent to strong 1-boundedness.",
+      "proved": "BettiIso.invariant proves simultaneous vanishing for arbitrary unital W∗-isomorphisms of the group algebras, including the finite case, without a trace assumption. BettiTrace.corner gives the orbital criterion for the normalized corner trace when the center is finite dimensional. StableFinite.simultaneous proves that stable W∗-equivalence preserves finiteness, using the commutant model of the countable amplification. StableFinite.betti proves simultaneous vanishing if either group is finite. MinimalOrbit.finite rules out nonzero self-adjoint scalar corners in infinite group algebras using summability of the Gram coefficients of the conjugation orbit. SoficApprox.generators derives the approximability input of DimensionLower.lower from soficity for any realization of the regular trace. PermWords.estimate controls all mixed moments of the real and imaginary parts of permutation matrices. CanonicalLower.vanishing deduces vanishing from the two dimension inequalities in the canonical model. FlowLower.sofic_vanishing now deduces vanishing from δ₀(X) ≤ 1 without a deformation hypothesis. LogModels.gram proves logarithmic integrability for a sum of vector spectral measures from moment convergence of positive integral matrix models, allowing kernels and varying spectral radii. SoficDeterminant.logIntegrable proves the required logarithmic integrability from soficity. SoficUniform.criterion proves that vanishing is equivalent to Jung’s 1-boundedness of the canonical Cartesian tuple for every symmetric finite generating tuple of an infinite finitely presented sofic group. OrbitRate.bounded converts a uniform small-ball estimate for random conjugates and tuple 1-boundedness into a scale-independent bound on packing modulo conjugacy. The Gaussian chart estimate in OrbitPacking.fiber is checked. OrbitSpread.bounded constructs random unitary conjugations by the Cayley transform of a GUE matrix and proves the orbital packing bound under a regularized double commutator determinant estimate. CommPolynomial.control proves the regularized determinant bound from positive support, logarithmic integrability and the prescribed limiting moments. CommPolynomial.moment identifies the moments through iterated double commutators. DifferenceSpectrum.support excludes zero spectral mass for the group difference operator on infinite groups. DifferenceGram establishes total mass one and computes the action of the Gram operator on each group basis vector. GroupOrbit.sofic proves a scale-independent orbital packing bound for the canonical tuple when the first Betti number vanishes. GroupOrbit.bounded only requires a finite test, approximability and logarithmic integrability for integral group matrices. OrbitChange.bounded transfers the orbital bound between mutually L²-generating self-adjoint tuples. OrbitInvariant.invariant proves invariance of the existence of a finite generating tuple with this bound under trace-preserving star isomorphisms. BettiOrbit.criterion identifies vanishing with a finite orbital bound for infinite finitely presented sofic groups. BettiOrbit.tracial proves the trace-preserving isomorphism case. FCHarmonic.vanishing and StableCenter.reduction reduce stable invariance to the finite-center case. CentralSeparation.separate and CornerComparison.residual establish projection comparison up to a central projection. CornerPeeling.frame gives finite frames from a full projection to a finite corner equipped with a faithful trace in the finite-center case. StableMass.trace constructs the faithful trace on the coordinate corner. StableFrame.frame obtains a finite frame for the two coordinate corners under a stable isomorphism when the target center is finite-dimensional. StableCoding.realization gives an explicit isomorphism onto a finite matrix corner. FrameTrace and ChartTrace prove cyclicity and strict positivity on nonzero squares for the matrix trace and its pullback. TraceDomination.compare proves domination of faithful traces on a finite-center von Neumann algebra. StableWeights.comparison compares the group and corner traces in both directions. TraceResidual.split extracts a positive multiple of one trace from the other with faithful remainder. BlockRate.transfer proves that a uniform orbital bound descends to any tuple whose microstates extend as direct summands with bounded dimension ratio. PolarControl.replace and BlockRecovery.recover give a dimension-independent estimate. TraceMixture.transfer descends orbital bounds to a positively weighted summand when the other trace admits models. TraceChange.iff_of_models and CornerState.transfer compare the normalized matrix corner and group traces assuming model existence for every faithful trace on the tuple. CenterTrace.unique determines positive traces by their values on central projections. CentralModels.all reduces approximation for every faithful trace to approximation for the normalized canonical trace on each minimal central summand. GeneratedModels.approx extends model existence to tuples in the polynomial closure. CutModels.round and CutModels.compressed prove convergence of all moments for compression by a rounded central projection. CornerSequence.transfer reduces the orbital estimate to a sequential construction with variable compression ranks. BlockDecode.continuous verifies uniform orbital continuity for matrices assembled from marked coordinates. CornerRecovery.realize recovers the original tuple from asymptotically isometric rectangular intertwiners. BlockNorm.bound controls the decoded coordinates uniformly. JointSequence.finite adjoins finitely many elements along a subsequence while retaining the input coordinates. ModelProjection.realize rounds matrix projections in the enlarged joint model. FrameRecovery.construct proves the Gram and intertwining limits simultaneously for the compressed frame columns. FrameOrbit.transfer transfers the orbital bound through a pair of finite frames, using normalized compressed moments, rank control and recovery of every marked block. TheoremA.invariant proves simultaneous vanishing for stably isomorphic group von Neumann algebras without a trace restriction. For infinite groups TheoremA.criterion uses the finite orbital packing formulation of strong 1-boundedness and TheoremA.generators proves the equivalent ordinary packing bound for every finite self-adjoint generating tuple.",
+      "todo": "",
+      "deps": [
+        "C"
+      ],
+      "modules": [
+        "OrbitObstruction",
+        "MinimalTrace",
+        "MinimalOrbit",
+        "FiniteCorner",
+        "Stabilization",
+        "StableCorner",
+        "StableFinite",
+        "SoficModels",
+        "PermError",
+        "PermTrace",
+        "PermParts",
+        "PermWords",
+        "SoficApprox",
+        "DeterminantLog",
+        "GramMoments",
+        "LogTransfer",
+        "LogModels",
+        "SoficNet",
+        "SoficPairs",
+        "SoficGram",
+        "SoficBlocks",
+        "SoficDeterminant",
+        "OneBounded",
+        "SoficUniform",
+        "Ellipsoid",
+        "OrbitChart",
+        "OrbitGaussian",
+        "OrbitPacking",
+        "OrbitRate",
+        "MatrixSize",
+        "OrbitCayley",
+        "RelativeUnitary",
+        "OrbitMotion",
+        "DoubleComm",
+        "OrbitSpread",
+        "RegularizedLog",
+        "GramDet",
+        "CommGram",
+        "CommPolynomial",
+        "DifferenceSpectrum",
+        "DifferenceGram",
+        "DifferenceMoments",
+        "CartesianLap",
+        "ConjugateLap",
+        "NoiseControl",
+        "GroupOrbit",
+        "OrbitWord",
+        "OrbitTransport",
+        "OrbitDecoder",
+        "OrbitModel",
+        "OrbitLimits",
+        "OrbitChange",
+        "OrbitInvariant",
+        "UnitaryCover",
+        "OrbitAction",
+        "OrbitNet",
+        "OrbitReturn",
+        "OrbitGroup",
+        "SymmetricGenerators",
+        "BettiOrbit",
+        "FCHarmonic",
+        "FCCenter",
+        "StableCenter",
+        "CornerComparison",
+        "CentralSeparation",
+        "CenterProjections",
+        "CornerCut",
+        "CornerMass",
+        "CornerBound",
+        "CornerPeeling",
+        "StableAlgebra",
+        "StableMass",
+        "StableFrame",
+        "FrameEntries",
+        "FrameMatrix",
+        "CoordinateCorner",
+        "CornerChart",
+        "FrameCoding",
+        "FrameRange",
+        "StableCoding",
+        "FrameTrace",
+        "ChartTrace",
+        "TraceRatio",
+        "TracePacking",
+        "ProjectionPacking",
+        "SpectralStep",
+        "TraceStep",
+        "TraceDomination",
+        "StableWeights",
+        "TraceResidual",
+        "NearPolar",
+        "PolarControl",
+        "BlockColumn",
+        "SmallUnitaryCover",
+        "BlockRecovery",
+        "BlockOrbit",
+        "BlockRate",
+        "PaddedMatrix",
+        "PaddedTuple",
+        "PaddingRatio",
+        "PaddingMoment",
+        "TraceMixture",
+        "TraceBlend",
+        "TraceChange",
+        "CornerState",
+        "TraceDoubling",
+        "CenterTrace",
+        "CentralPartition",
+        "CentralState",
+        "CentralModels",
+        "GeneratedModels",
+        "MatrixCut",
+        "RoundSpectrum",
+        "NearModels",
+        "CutModels",
+        "CutRank",
+        "SummandModels",
+        "FiniteCenterModels",
+        "BettiTrace",
+        "TraceGenerators",
+        "BettiIso",
+        "OrbitCover",
+        "OrbitFiber",
+        "CornerRate",
+        "CornerSequence",
+        "MatrixFlatten",
+        "BlockDecode",
+        "GramExtension",
+        "ColumnRepair",
+        "BlockRepair",
+        "BlockPin",
+        "RectangularDefect",
+        "CornerRecovery",
+        "BlockNorm",
+        "FrameIntertwiner",
+        "JointExtension",
+        "JointSequence",
+        "ModelClosure",
+        "ModelBlocks",
+        "ModelProjection",
+        "StackColumns",
+        "ColumnModels",
+        "CompressedColumns",
+        "FrameLimits",
+        "FrameRecovery",
+        "CornerRanks",
+        "CornerMoments",
+        "CornerDecode",
+        "CornerCutoff",
+        "CornerLift",
+        "FrameSequence",
+        "FrameTuple",
+        "FrameOrbit",
+        "StablePair",
+        "TheoremA"
+      ],
+      "source": [
+        [
+          92,
+          102
+        ],
+        [
+          169,
+          186
+        ]
+      ],
+      "formula": "",
+      "endpoints": [
+        "TheoremA.invariant",
+        "TheoremA.criterion",
+        "TheoremA.generators"
+      ],
+      "anchors": {
+        "thm:invariance": "A"
+      }
+    },
+    {
+      "id": "C",
+      "section": "1",
+      "ref": "Theorem C · Theorem 4.2",
+      "pages": "2, 15",
+      "title": "The microstates dimension formula",
+      "claim": "For an infinite finitely presented group G whose group von Neumann algebra embeds trace preservingly into an ultrapower of the hyperfinite II₁ factor, take X to be the real and imaginary parts of a finite symmetric generating set.",
+      "proved": "TheoremC.of_embedding proves δ₀(X) = 1 + β₁⁽²⁾(G) for an infinite finitely presented group and any finite symmetric generating tuple, in Jung’s packing convention. The embedding is specified by a trace-preserving map to a quotient of bounded sequences over an L²-dense matrix tower, with the trace given by the filter limit. TheoremC.equality needs only microstate approximability and TheoremC.sofic supplies it from soficity. TransferRelators.finite changes presentations. FlowLower.lower uses the concrete deformation and filtration equality directly, without the general free-product identification of Theorem 3.1. EntropyComparison.comparison proves the integrated bound via Gaussian translation and polynomial prediction. The Fox rank computation supplies the upper coefficient without the determinant conjecture. GroupAlgebraValue.singleton proves that all admissible finite symmetric group generating tuples give the same value. This establishes the group algebra notation in this setting without invoking general invariance under algebraic changes of variables.",
+      "todo": "",
+      "deps": [
+        "2.8",
+        "3.4",
+        "4.1",
+        "betti"
+      ],
+      "modules": [
+        "DiagonalRank",
+        "DiagonalNoise",
+        "DiagonalOrbit",
+        "VelocityModule",
+        "VelocityPair",
+        "VelocityRank",
+        "CartesianTuple",
+        "GroupPacking",
+        "DimensionLower",
+        "RegularMoments",
+        "GroupTower",
+        "DimensionLaw",
+        "GroupDimension",
+        "CanonicalLower",
+        "FreeNoise",
+        "NoiseHost",
+        "NoiseGenerators",
+        "DenseGenerators",
+        "NoiseMotion",
+        "NoiseLower",
+        "InverseVelocity",
+        "CartesianError",
+        "UnitaryPath",
+        "Twist",
+        "NoiseKernel",
+        "NoiseFlow",
+        "VelocitySeries",
+        "VelocityEndpoint",
+        "VelocityNorm",
+        "FlowLower",
+        "LogTail",
+        "FisherCut",
+        "FisherBound",
+        "ProjectedScore",
+        "EntropyFromFisher",
+        "JacobianAction",
+        "JacobianSecant",
+        "JacobianTuple",
+        "JacobianBounds",
+        "JacobianProjection",
+        "JacobianExpectation",
+        "JacobianScore",
+        "ScoreRegularity",
+        "RelationEntropy",
+        "FunctionalCutoff",
+        "VectorMeasure",
+        "VectorTail",
+        "CutoffRange",
+        "CutoffMass",
+        "JacobianRank",
+        "CutoffComparison",
+        "PositiveRelators",
+        "DoubledTest",
+        "PositiveMatrix",
+        "ColumnCut",
+        "FoxSpectral",
+        "GroupLetters",
+        "GroupWords",
+        "FoxDerivative",
+        "FoxColumns",
+        "FoxEntropy",
+        "SignedGram",
+        "SignedFrame",
+        "GroupRotation",
+        "FrameAdjoint",
+        "NoiseExtraction",
+        "CanonicalUpper",
+        "NoiseUpper",
+        "LogMoment",
+        "LogKernel",
+        "GaussianShift",
+        "GaussianAxis",
+        "GaussianCost",
+        "GaussianSum",
+        "GaussianStep",
+        "GaussianChain",
+        "ChannelTest",
+        "ChannelRisk",
+        "ChannelSuccess",
+        "ChannelProfile",
+        "ChannelClip",
+        "ChannelLoss",
+        "Prediction",
+        "ChannelAdvance",
+        "PredictionCost",
+        "RiskIntegral",
+        "IntegratedRisk",
+        "PredictionDistance",
+        "PredictorEval",
+        "PredictorTuple",
+        "PredictorLimit",
+        "PredictorProbability",
+        "EntropyComparison",
+        "NoiseComparison",
+        "TransferRelators",
+        "TheoremC",
+        "GroupAlgebraValue"
+      ],
+      "source": [
+        [
+          154,
+          167
+        ],
+        [
+          1162,
+          1208
+        ]
+      ],
+      "formula": "δ₀(X) = δ₀(ℂG) = 1 + β₁⁽²⁾(G)",
+      "endpoints": [
+        "TheoremC.of_embedding",
+        "TheoremC.equality",
+        "TheoremC.sofic",
+        "EntropyComparison.comparison",
+        "GroupAlgebraValue.equality"
+      ],
+      "anchors": {
+        "thm:main": "C",
+        "thm:dimension": "4.2"
+      }
+    },
+    {
+      "id": "coeff",
+      "section": "1",
+      "ref": "Notation · §1",
+      "title": "Group coefficients and their total mass",
+      "pages": "2–3, 6",
+      "claim": "The coefficient τ(xg*) is the g-coordinate of xδₑ. For a finite family of entries, the total squared coefficient mass is the sum of their squared L² norms.",
+      "proved": "The coefficient formula, Parseval and the total mass identity hold in the concrete matrix representation. The matrix trace is cyclic, monotone and faithful on positive elements. The real-linear coefficient map into ℓ²(G × (F × F)) is injective on the matrix algebra. Commuting with the right regular action is equivalent to membership in L(G).",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "Coefficients",
+        "Blocks",
+        "MatrixTrace",
+        "MatrixL2",
+        "Rectangular",
+        "RightCommutant"
+      ],
+      "endpoints": [
+        "Coefficients.coefficient_eq",
+        "Coefficients.total_mass",
+        "MatrixTrace.tr_mul_comm",
+        "MatrixTrace.tr_eq_zero_iff",
+        "MatrixL2.hasSum_mass",
+        "MatrixL2.coeff_injective",
+        "Rectangular.trace_comp_comm"
+      ],
+      "source": [
+        [
+          216,
+          226
+        ],
+        [
+          496,
+          501
+        ]
+      ],
+      "formula": "∑_h μ_X(h) = ∑_{g,j} τ(X_{g,j}* X_{g,j})",
+      "anchors": {}
+    },
+    {
+      "id": "fox",
+      "section": "2",
+      "ref": "Equations (2.1)–(2.2)",
+      "pages": "5–6",
+      "title": "Cocycles from the relator kernel",
+      "claim": "A tuple on the generators extends uniquely to a 1-cocycle exactly when the relator rows vanish.",
+      "proved": "Lean proves the word formula and the linear kernel criterion for every compatible additive action. The kernel of the free presentation must be the normal closure of the relators. The argument includes signed words. The result is specialized to the earlier project’s left regular action on complex ℓ²(G). Each relator gives a continuous row. The kernel is closed and invariant under the diagonal commutant and coefficientwise conjugation.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "Cocycle",
+        "Regular.cocycle_iff",
+        "Regular.regular_kernel",
+        "RelatorSpace",
+        "Reality"
+      ],
+      "source": [
+        [
+          440,
+          466
+        ]
+      ],
+      "formula": "Z¹(G, λ) = ker 𝒥",
+      "endpoints": [
+        "Cocycle.fox_word",
+        "Cocycle.mem_ker_jacobian_iff",
+        "Regular.regular_kernel",
+        "RelatorSpace.mem_iff",
+        "RelatorSpace.closed"
+      ],
+      "anchors": {
+        "eq:fox": "2.1",
+        "eq:finite": "2.2",
+        "sec:coc": "2"
+      }
+    },
+    {
+      "id": "columns",
+      "section": "2",
+      "pages": "6",
+      "ref": "Projection and equation (2.4)",
+      "title": "The real kernel projection and its columns",
+      "claim": "The kernel projection P belongs to the real part of the matrix algebra. Every real 0 ≤ A ≤ P yields real regular cocycles with the prescribed generator values.",
+      "proved": "Commutant invariance puts each block of P in L(G). Conjugation invariance gives real entries. The equation PA = A is equivalent to membership of all identity-vector columns in the kernel. Positivity gives this equation, and uniqueness propagates reality to every group element.",
+      "todo": "",
+      "deps": [
+        "coeff",
+        "fox"
+      ],
+      "modules": [
+        "Reducing",
+        "Kernel",
+        "Columns",
+        "Compression"
+      ],
+      "source": [
+        [
+          467,
+          468
+        ],
+        [
+          478,
+          485
+        ]
+      ],
+      "formula": "c_j(q(i)) = A_{i,j} δₑ",
+      "endpoints": [
+        "Kernel.projection_real",
+        "Columns.projection_mem",
+        "Columns.projection_mul_iff",
+        "Columns.columns"
+      ],
+      "anchors": {
+        "eq:columns": "2.4"
+      }
+    },
+    {
+      "id": "dim",
+      "section": "2",
+      "ref": "Equation (2.3)",
+      "pages": "6",
+      "title": "The dimension of the regular cocycle space",
+      "claim": "For infinite G the closure of the coboundaries has dimension one. Use the harmonic model of reduced cohomology for a fixed generating tuple q.",
+      "proved": "The injective coboundary map has an equivariant polar isometry onto the closure of its range. The tracial identity for a column gives this projection trace one. The complement within the regular cocycles is ker 𝒥 ∩ ker ∂*. Its trace defines firstBetti q using all relations. The equality holds for any presentation on this tuple.",
+      "todo": "",
+      "deps": [
+        "coeff",
+        "fox",
+        "columns"
+      ],
+      "modules": [
+        "Regular.fixed_eq_zero",
+        "Regular.coboundary_injective",
+        "Regular.square_sum",
+        "Regular.trace_coefficients",
+        "Coboundary",
+        "Polar",
+        "ColumnMap",
+        "OrthogonalSplit",
+        "Dimension"
+      ],
+      "source": [
+        [
+          467,
+          476
+        ]
+      ],
+      "formula": "Tr_G P = 1 + β₁⁽²⁾(q)",
+      "endpoints": [
+        "Dimension.harmonic_eq",
+        "Dimension.boundary_projection",
+        "Dimension.harmonic_mem",
+        "Dimension.dimension"
+      ],
+      "anchors": {
+        "eq:dimension": "2.3"
+      }
+    },
+    {
+      "id": "betti",
+      "section": "2",
+      "ref": "Betti number · identification",
+      "pages": "1, 6",
+      "title": "Independence of the generating tuple",
+      "claim": "For every finitely generated group G the harmonic dimension is independent of the chosen finite tuple of generators.",
+      "proved": "Evaluating a cocycle on words for the new generators gives two equivariant rectangular maps. Their composites are the two cocycle projections, so rectangular trace cyclicity compares the traces. For infinite G subtract one. For finite G average the cocycle to produce a coboundary. Betti.betaOne now depends only on G.",
+      "todo": "",
+      "deps": [
+        "dim"
+      ],
+      "modules": [
+        "Betti",
+        "FiniteBetti",
+        "GeneratorChange"
+      ],
+      "endpoints": [
+        "GeneratorChange.exists_maps",
+        "Betti.independent",
+        "Betti.betaOne_eq",
+        "Betti.betaOne_finite",
+        "Betti.trace_formula"
+      ],
+      "source": [
+        [
+          92,
+          102
+        ],
+        [
+          467,
+          476
+        ]
+      ],
+      "formula": "Tr_G P = 1 + β₁⁽²⁾(G)     for infinite G",
+      "anchors": {
+        "thm:invariance": "A",
+        "eq:dimension": "2.3"
+      }
+    },
+    {
+      "id": "compact",
+      "section": "2",
+      "ref": "Proposition 2.3 · compactness",
+      "pages": "9",
+      "title": "Weak compactness of the admissible matrices",
+      "claim": "Real matrices in [0,P] with a given upper bound on the trace loss form a weakly compact convex set in coefficient space.",
+      "proved": "Coefficient convergence gives Cauchy convergence on the group basis. The uniform bound gives strong convergence everywhere. The limit is still real, satisfies the order bounds and belongs to the same matrix algebra. The trace converges. Reflexivity and weak closedness yield compactness.",
+      "todo": "",
+      "deps": [
+        "coeff",
+        "columns"
+      ],
+      "modules": [
+        "StrongLimit",
+        "MatrixLimit",
+        "WeakCompact",
+        "Admissible"
+      ],
+      "source": [
+        [
+          705,
+          713
+        ]
+      ],
+      "formula": "0 ≤ X ≤ P     ·     Tr_G(P − X) ≤ b",
+      "endpoints": [
+        "Admissible.recover",
+        "Admissible.convex",
+        "Admissible.compact"
+      ],
+      "anchors": {}
+    },
+    {
+      "id": "average",
+      "section": "2",
+      "ref": "Proposition 2.3 · averaging",
+      "pages": "9",
+      "title": "Passing to full support",
+      "claim": "Given real admissible matrices at all positive tolerances k with trace loss ≤ C/k, obtain support P and the same vector bound at K with trace loss ≤ 2C/K.",
+      "proved": "The norm-convergent dyadic series has the common kernel of its summands. Its support dominates every summand, so equality of traces and faithfulness force full support. Jensen’s inequality bounds all displacement tests at once.",
+      "todo": "",
+      "deps": [
+        "coeff",
+        "columns"
+      ],
+      "modules": [
+        "Averaging",
+        "OperatorAverage",
+        "AverageEnergy",
+        "MatrixAverage",
+        "Support",
+        "FullSupport.average_full",
+        "FullSupport.upgrade"
+      ],
+      "source": [
+        [
+          741,
+          752
+        ]
+      ],
+      "formula": "A = ∑_{n≥1} 2⁻ⁿ X_{nK/2}",
+      "endpoints": [
+        "FullSupport.average_full",
+        "FullSupport.upgrade"
+      ],
+      "anchors": {}
+    },
+    {
+      "id": "2.3",
+      "section": "2",
+      "ref": "Proposition 2.3",
+      "pages": "6–9",
+      "title": "The universal operator inequality",
+      "claim": "For every K > 0, construct a real 0 ≤ A ≤ P of support P for the kernel of a finite rectangular matrix over ℝG.",
+      "proved": "KernelInequality.universal proves the inequality in the maximal group C*-algebra for every real rectangular group-ring matrix. The trace constant is chosen before K. CutSelection.estimates constructs the Gaussian witnesses. The proof uses the concrete cases of Lemmas 2.5–2.7 and does not require their abstract semifinite generalizations.",
+      "todo": "",
+      "deps": [
+        "compact",
+        "average",
+        "2.4"
+      ],
+      "modules": [
+        "WordBound",
+        "Transfer.from_normalized",
+        "Selection",
+        "FullSupport.from_estimates",
+        "RealSupport",
+        "CutSelection",
+        "UniversalVector.matrix",
+        "UniversalVector.integral",
+        "KernelInequality.universal"
+      ],
+      "source": [
+        [
+          502,
+          510
+        ],
+        [
+          705,
+          752
+        ]
+      ],
+      "formula": "ℒ_{μ_A} ≤ K ℒ_F     ·     Tr_G(P − A) ≤ C_𝒥 / K",
+      "endpoints": [
+        "KernelInequality.universal",
+        "CutSelection.estimates",
+        "UniversalVector.matrix"
+      ],
+      "anchors": {
+        "prop:kernel": "2.3",
+        "eq:kernelbound": "2.5"
+      }
+    },
+    {
+      "id": "2.4",
+      "section": "2",
+      "ref": "Lemma 2.4",
+      "pages": "6–7",
+      "title": "One vector at a time",
+      "claim": "Pass from a choice of X depending on an orthogonal representation and a vector to a single X satisfying the universal inequality.",
+      "proved": "Laplacian.simultaneous proves the maximal order conclusion on the coefficient Hilbert space. Separation and weak compactness give simultaneous vector tests. Each complex representation is also a real orthogonal representation. The group unitaries span a dense subspace, and every unitary representation, in any universe, is bounded by this norm. DistanceTest.order_iff proves the converse for real orthogonal tests by complexification.",
+      "todo": "",
+      "deps": [
+        "coeff"
+      ],
+      "modules": [
+        "OneVector",
+        "Displacement",
+        "Quadratic",
+        "VectorTests",
+        "Separation",
+        "ProductOrder",
+        "CyclicModel",
+        "Maximal",
+        "UniversalNorm",
+        "VectorOrder",
+        "Laplacian",
+        "ComplexAction",
+        "DistanceTest.order_iff"
+      ],
+      "source": [
+        [
+          517,
+          561
+        ]
+      ],
+      "formula": "",
+      "endpoints": [
+        "Laplacian.simultaneous",
+        "Laplacian.summable",
+        "UniversalNorm.norm_sum_le",
+        "UniversalNorm.dense_span",
+        "Maximal.le_iff",
+        "ProductOrder.subalgebra_square_iff"
+      ],
+      "anchors": {
+        "lem:separate": "2.4"
+      }
+    },
+    {
+      "id": "2.5",
+      "section": "2",
+      "ref": "Lemma 2.5",
+      "pages": "7–8",
+      "title": "Exponential energy from Bessel’s inequality",
+      "claim": "Estimate the coefficient mass of the contraction obtained from the intersection of P and 1 ⊗ p.",
+      "proved": "AbstractEnergy.lemma25 constructs X in M_F(L(G)), proves 0 ≤ X ≤ P, verifies its trace pairing against every matrix entry and proves both inequalities. It applies to every projection below P and the diagonal amplification of p. The only trace properties used are the normalized overlap identity and cyclicity T(apb) = φ(ba) with φ the positive compressed state. CutDensity.exponential supplies the concrete real version for the Gaussian model.",
+      "todo": "",
+      "deps": [
+        "coeff",
+        "columns"
+      ],
+      "modules": [
+        "Energy",
+        "MatrixEnergy",
+        "PowerLimit",
+        "FieldLimit",
+        "ProjectionIntegral",
+        "Density",
+        "CutIntersection",
+        "CutEnergy",
+        "CutDensity",
+        "TraceBessel",
+        "StateEnergy",
+        "TraceCut",
+        "AntiGram",
+        "CutColumn",
+        "CutRows",
+        "RowSupport",
+        "RowDensity",
+        "DensityPair",
+        "CutPair",
+        "AbstractEnergy"
+      ],
+      "source": [
+        [
+          566,
+          615
+        ]
+      ],
+      "formula": "∑_h (exp(ψ(h)) − 1) μ_X(h) ≤ Tr_G(X − X²) ≤ Tr_G(P − X)",
+      "endpoints": [
+        "AbstractEnergy.lemma25",
+        "CutDensity.exponential"
+      ],
+      "anchors": {
+        "eq:overlap": "2.6",
+        "lem:cutenergy": "2.5"
+      }
+    },
+    {
+      "id": "2.6",
+      "section": "2",
+      "ref": "Lemma 2.6",
+      "pages": "8",
+      "title": "The trace lost on intersecting projections",
+      "claim": "With commuting translates of p, bound the trace loss by the sum of the lost overlaps on the finite support Y of 𝒥.",
+      "proved": "CutLoss.bound proves the stated trace loss for every finitely supported equivariant rectangular operator in the covariant cut model. It includes measurability and covariance of the polar field, the initial and final projection formulas, equality of integrated traces, and the translated compression estimates. CutSwap.cost computes the lost overlap in the compressed state, and CutSwap.sandwich moves a cut between the source and target of a partial isometry. SemifiniteLoss.bound proves the general inequality in a common amplification of two von Neumann algebras, using the cyclicity identity on the ideal of p and the prescribed overlap. The source projection F allows a rectangular operator. Both polar partial isometries are constructed inside the respective algebras.",
+      "todo": "",
+      "deps": [
+        "coeff"
+      ],
+      "modules": [
+        "JoinBound",
+        "PartialPolar",
+        "RangeTrace",
+        "MassTransport",
+        "CutTrace",
+        "PolarField",
+        "PolarCovariance",
+        "RangeCut",
+        "CutLoss",
+        "CutSwap",
+        "CutPolar",
+        "CutSupport",
+        "CutTranslate",
+        "CutSandwich",
+        "CutSource",
+        "CutDefect",
+        "SemifiniteLoss"
+      ],
+      "source": [
+        [
+          620,
+          654
+        ]
+      ],
+      "formula": "Tr_G(P − X) ≤ r ∑_{g∈Y} (1 − q_g)",
+      "endpoints": [
+        "SemifiniteLoss.bound",
+        "CutLoss.bound"
+      ],
+      "anchors": {
+        "lem:cuttrace": "2.6"
+      }
+    },
+    {
+      "id": "2.7",
+      "section": "2",
+      "ref": "Lemma 2.7",
+      "pages": "8–9",
+      "title": "Gaussian subgraphs and displacements",
+      "claim": "For ψ(g) = ‖π(g)ξ − ξ‖² realize the required projection in a semifinite Gaussian crossed product.",
+      "proved": "Lean constructs the Gaussian law on path space from independent coordinates on a Hilbert basis. It proves invariance under every orthogonal shift, equivariance and unit mass of the subgraphs, and both displacement bounds. The proof works for arbitrary real Hilbert spaces without a separability assumption. CutAction.exists_cuts gives the overlap bounds for every displacement test. The diagonal projections commute, transform by conjugation and preserve squared norms after integration. CutOverlap.overlap verifies (2.6) in this model for arbitrary constant operators. CutAction.exists_exhaustion realizes the same Gaussian cuts with an increasing exhaustion by invariant sets of finite measure. StripRegular.subgraph verifies conjugation in the regular crossed-product representation. StripAlgebra.tracial proves the finite strip trace identity for one element of the generated star algebra and one element of its bicommutant. GaussianCorner.exists_model realizes the regular crossed product, a normal injective spatial amplification of L(G), and a trace-one projection with commuting translates. StripLaw.law proves the faithful normal semifinite weight properties. StripOverlap.overlap computes the finite-ideal trace for every group von Neumann algebra element. StripDistance.displacement identifies the squared trace norm and gives both bounds.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "Overlap",
+        "GaussianBasis",
+        "GaussianLimit",
+        "GaussianAction",
+        "Isonormal",
+        "CutAction",
+        "DiagonalCut",
+        "CutNorm",
+        "CutOverlap",
+        "StripAction",
+        "StripVector",
+        "StripProjection",
+        "StripRegular",
+        "StripMirror",
+        "FibreRoute",
+        "MirrorTrace",
+        "StripAlgebra",
+        "FiniteOrbitClosure",
+        "StrongOrbit",
+        "StripCrossed",
+        "StripTotal",
+        "StripSeparation",
+        "VectorWeight",
+        "StripWeight",
+        "StripSemifinite",
+        "FibreSpatial",
+        "FibreNormal",
+        "StripInclusion",
+        "StripLimit",
+        "StripOverlap",
+        "StripLaw",
+        "StripDistance",
+        "GaussianCorner"
+      ],
+      "source": [
+        [
+          658,
+          703
+        ]
+      ],
+      "formula": "1 − exp(−ψ(g)) ≤ 1 − q_g ≤ √(2ψ(g))",
+      "endpoints": [
+        "GaussianCorner.exists_model",
+        "StripLaw.law",
+        "StripOverlap.overlap",
+        "StripDistance.displacement"
+      ],
+      "anchors": {
+        "lem:exponential": "2.7"
+      }
+    },
+    {
+      "id": "2.8",
+      "section": "2",
+      "ref": "Corollary 2.8",
+      "pages": "4, 10",
+      "title": "Cocycles of full rank",
+      "claim": "Apply the universal estimate with K = 1 to the finite relator matrix to obtain real cocycles with the required total rank.",
+      "proved": "For every finite presentation Lean constructs real regular cocycles with a positive group von Neumann algebra matrix of rank 1 + β₁⁽²⁾(G). KernelInequality.of_presentation gives the constant-one order inequality in the full group C*-algebra. The vector formulation is also available directly.",
+      "todo": "",
+      "deps": [
+        "betti",
+        "columns",
+        "2.3"
+      ],
+      "modules": [
+        "Rank",
+        "CocycleEstimate",
+        "UniversalVector.of_presentation",
+        "KernelInequality.of_presentation"
+      ],
+      "source": [
+        [
+          339,
+          345
+        ],
+        [
+          753,
+          761
+        ]
+      ],
+      "formula": "",
+      "endpoints": [
+        "KernelInequality.of_presentation",
+        "UniversalVector.of_presentation"
+      ],
+      "anchors": {
+        "cor:cocycles": "2.8",
+        "eq:estimate": "1.4"
+      }
+    },
+    {
+      "id": "3.1",
+      "section": "3",
+      "ref": "Theorem 3.1",
+      "pages": "3–4, 10–12",
+      "title": "Integration of regular cocycles",
+      "claim": "Under (1.4) construct trace-preserving embeddings of L(G) into L(G) ∗ L(ℱ∞) with the prescribed first variation.",
+      "proved": "CocycleRates.first_variation proves the O(t) error from the maximal inequality and the two free Itô norm identities. Gaussian vectors prove positivity of exp(−s‖c(g⁻¹h)‖²). RotationEstimate bounds the sum of squared rotation errors by Kt² times the total generator energy. GridError and FiniteRotationError prove the exact integrated rotation error for any finite set of coordinates. InfiniteError.variation proves the O(t) L² estimate for the concrete unitary path in the rotated noises, with the full infinite row. The finite error identity and the maximal group algebra bound control every truncation. The rotated series converges in operator norm by equality of moments. FixedVariation.exists_twist pulls the unitaries back through the rotation with their multiplication law, kernel membership and first variation. ScaledVariation.uniform scales the cocycles at time one to give an error at most Cε² uniformly over the generators. FlowEmbedding.exists_embedding gives trace-preserving injective star homomorphisms from L(G) in the concrete free product for arbitrary K, with a uniform Ct error for t positive. FlowSeries.series identifies the velocity by the norm-convergent diagonal series. TheoremFlow.integrate transports these embeddings to any generated tracial free product model with the prescribed group and countable semicircular family. FlowGraph.identify matches the two families pointwise. Only the rotation and action results of Lemma 3.2 enter this route, which uses Lemma 3.4 directly and does not require the separate crossed-product identification.",
+      "todo": "",
+      "deps": [
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "modules": [
+        "RotationEstimate",
+        "Schoenberg",
+        "CocycleRates",
+        "GridError",
+        "FiniteRotationError",
+        "GroupedError",
+        "MotionError",
+        "CutRotation",
+        "RotationNorm",
+        "RotationSeries",
+        "InfiniteError",
+        "LimitBound",
+        "GraphIntertwine",
+        "RotationPullback",
+        "PullbackEstimate",
+        "FixedVariation",
+        "CocycleScale",
+        "ScaledVariation",
+        "RegularSpan",
+        "RegularImage",
+        "TraceEmbedding",
+        "TwistEmbedding",
+        "FlowRate",
+        "NoiseTwist",
+        "FlowSeries",
+        "FlowEmbedding",
+        "FlowBound",
+        "FreeComparison",
+        "FlowModel",
+        "FlowPair",
+        "FlowGraph",
+        "FlowHost",
+        "FlowTransport",
+        "TheoremFlow"
+      ],
+      "source": [
+        [
+          260,
+          266
+        ],
+        [
+          331,
+          337
+        ],
+        [
+          766,
+          778
+        ],
+        [
+          779,
+          791
+        ],
+        [
+          945,
+          976
+        ]
+      ],
+      "formula": "Φₜ(g) = g + i√t ∑ⱼ (Δ(cⱼ(g)) # Sⱼ)g + O(t) in L²",
+      "endpoints": [
+        "TheoremFlow.integrate",
+        "FlowGraph.identify",
+        "FlowEmbedding.exists_embedding",
+        "FlowSeries.series"
+      ],
+      "anchors": {
+        "thm:flow": "3.1",
+        "eq:flow": "3.2",
+        "eq:intro": "1.1",
+        "eq:rotation": "1.3",
+        "sec:sde": "3",
+        "eq:iden": "3.1"
+      }
+    },
+    {
+      "id": "3.2",
+      "section": "3",
+      "ref": "Lemma 3.2",
+      "pages": "10–11",
+      "title": "Rotation of the free Brownian motions",
+      "claim": "The rotated family remains free Brownian. The resulting action gives the multiplicative identity, a crossed-product embedding and a free-product identification fixing L(G).",
+      "proved": "FreeConjugation.joint_trace and free_rotated prove preservation of freeness and joint moments on each time step. CrossedEmbedding.exists_embedding constructs the injective trace-preserving star homomorphism on L(G) for regular covariant coordinates, given the unitary multiplication law. A diagonal unitary conjugates a multiple of the regular representation to the twisted shifts. FieldSeries.map constructs the operator-norm convergent real linear semicircular field for square-summable coefficients. FieldLaw.standard proves its standard law on unit vectors. FieldJet.free proves joint freeness for a countable orthonormal family together with the given base algebra, via the scalar Schwinger–Dyson equations. BrownianNoise realizes the time processes inside the kernel algebra with the required values at time one. BrownianGrid.disjoint proves freeness of the normalized increments together with the group algebra for any countable collection of intervals disjoint within each channel. BrownianOrbit.free proves joint freeness of group translates of the increments. KernelAction.stable proves invariance of the kernel algebra. DriverPath realizes arbitrary real square-summable combinations as paths in that algebra, with the exact increment formula and operator-norm Hölder estimate. SplitTrace.quartic bounds the trace error when splitting an exponential into two unitary steps. SplitRefinement.bound estimates the accumulated trace error under an explicit factorization of the current block against the past. BlockFree.free proves freeness under regrouping disjoint sets of indices. BlockProduct.factors and ProductGrid.estimate discharge the past factorization for the square-summable Brownian paths on every strictly increasing nonnegative grid. DyadicLimit.V is the unitary limit of the ordered exponential products in the kernel algebra for every real square-summable coefficient vector. DyadicVariation.first bounds its L² error from 1+iT_w(t) by an explicit constant times t for the original noise. AdaptedLimit.adapted puts the unitary limits in the natural filtration. HistoryFree.free establishes joint freeness of future increments from the entire bounded past. BrownianLaw.law supplies the concrete hypotheses of the free Itô isometry for the original Brownian motions. ContinuousLimit.continuous proves L² continuity of the adapted limiting unitary on the entire nonnegative half-line, including zero, by locally uniform approximation. UnitaryMean.mean proves τ(V_w(t)) = exp(−t‖w‖²/2) directly for the dyadic limit, using the variance of each increment and the cubic remainder of the exponential. UnitaryCorrelation.correlation proves τ(V_w(t)* V_z(t)) = exp(−t‖z−w‖²/2), with * denoting adjoint, directly from the mixed dyadic products. CocyclePath.U specializes these paths to the regular cocycles, with adaptedness, continuity, first variation in the original noise, and τ(V_g(t)* V_h(t)) = τ(V_{g⁻¹h}(t)). CocyclePath.defect identifies the squared scalar defect used for the rotation estimate. RotatedGrid proves joint freeness of the rotated increments with the initial past and a uniform operator norm bound for the step sums on every strictly increasing nonnegative grid. RotatedLimit.motion constructs each adapted rotated coordinate as the L² limit of dyadic adapted sums in the concrete group von Neumann algebra, bounded by 2√t. RotationMoments.coordinate and trace prove equality of the joint *-moments of the original and rotated motions at arbitrary finite sets of times. RotationGraph proves L² isometry and independence from the polynomial expression. RotationMoments.polynomial_equiv gives the trace-preserving *-isomorphism of polynomial algebras up to each time. RotationHistory.free gives joint freeness of the rotated increments with the full original past. RotatedLaw.law verifies all assumptions of the step isometry. ReverseIntegral proves convergence of the inverse rotation and RotationRecovery.equal proves filtration equality provided the unitaries belong to the rotated filtration. DyadicPrefix.node identifies the limit of products stopped at each dyadic time with the unitary constructed directly on that interval. PrefixBound.uniform bounds their L² error by a constant times 2^(−d/2), uniformly in the stopping index on the grid of depth d. RotationMap.extend gives the trace-preserving isomorphism onto the rotated filtration at each time. ActionCandidate.alpha combines translation with rotation by the fixed path V_g. It preserves the trace, maps the past into itself, acts as prescribed on the original coordinates and agrees at different horizons. FusionLimit.rotated proves L² convergence of products rotated by discrete prefixes to V_g* V_gh. ShiftProduct.shift identifies the translated unitary path with the path driven by c(gh) − c(g). NormPair extends the discrete trace isometry to norm limits, including exponentials. ActionMultiplication.multiplication proves V_gh(t) = V_g(t) α_g(V_h(t)) for every regular cocycle and t ≥ 0. The proof uses uniform prefix estimates, the step isometry and distances to polynomials in dyadic Brownian coordinates to identify the discrete limit with the filtration map. BrownianAction.action is a group homomorphism into trace-preserving star automorphisms at each time. These actions agree on shorter intervals, shift the rotated Brownian motions, and satisfy the unitary cocycle identity. RotationStable.preserves verifies preservation of the rotated subalgebras. AllTimes.action extends the compatible automorphisms to the bounded L² closure of the increasing union, with the group law and trace preservation. GlobalAction verifies the restrictions, invariance of both filtrations, shift of the rotated motions, and the unitary cocycle identity. BrownianCrossed.embedding gives the twisted embedding in the regular crossed product. For the smaller crossed product the inverse rotation realizes the base algebra with the required covariance and canonical trace. OrbitCovariance.copy identifies the common copy of L(G). RotatedProduct.identification proves freeness and equality of the two generated algebras in this tracial realization, without filtration equality.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "Amplification",
+        "CrossedEmbedding",
+        "FibreUnitary",
+        "FreeConjugation",
+        "Fubini",
+        "RegularCopy",
+        "FieldWick",
+        "FieldBound",
+        "FieldSeries",
+        "FieldLaw",
+        "FieldClosure",
+        "FieldJet",
+        "TimeVectors",
+        "TimeChannels",
+        "TimeIncrements",
+        "BrownianNoise",
+        "TimeRestriction",
+        "BrownianGrid",
+        "FreeTranslate",
+        "BrownianOrbit",
+        "KernelAction",
+        "DrivingField",
+        "DriverPath",
+        "SplitExp",
+        "SplitTrace",
+        "SplitRefinement",
+        "BlockSpan",
+        "BlockFree",
+        "BlockPast",
+        "BlockProduct",
+        "ProductGrid",
+        "DyadicTrace",
+        "DyadicMesh",
+        "DyadicUnitary",
+        "DyadicLimit",
+        "SplitLinear",
+        "DyadicVariation",
+        "TimePast",
+        "AdaptedLimit",
+        "FinitePast",
+        "PastEndpoints",
+        "HistoryGrid",
+        "HistoryFree",
+        "BrownianLaw",
+        "DyadicContinuity",
+        "ContinuousLimit",
+        "CubicExp",
+        "TraceEuler",
+        "DriverVariance",
+        "GridFactor",
+        "EulerScalar",
+        "UnitaryMean",
+        "MixedExp",
+        "MixedProduct",
+        "MixedIncrement",
+        "UnitaryCorrelation",
+        "CocycleWeights",
+        "CocyclePath",
+        "SuccessiveLayers",
+        "StepRotation",
+        "RotationBound",
+        "RotatedGrid",
+        "RotationDistance",
+        "MeshSample",
+        "RotationCauchy",
+        "RotatedLimit",
+        "GridLaw",
+        "CommonRefinement",
+        "CommonLimit",
+        "TraceSequence",
+        "JointRotation",
+        "RotationMoments",
+        "RotationGraph",
+        "RawRotation",
+        "PastLaw",
+        "TailGrid",
+        "FreshRotation",
+        "RotationHistory",
+        "RotatedLaw",
+        "ReverseIntegral",
+        "RotationRecovery",
+        "TraceTriangle",
+        "LocalSplit",
+        "BlockSplit",
+        "MeshBlock",
+        "PrefixLimit",
+        "DyadicPrefix",
+        "PrefixBound",
+        "ClosureEquiv",
+        "ClosedRotation",
+        "TraceGraph",
+        "TraceGraphLimit",
+        "GraphConsistency",
+        "RotationMap",
+        "ShiftPast",
+        "ActionCandidate",
+        "ProductFusion",
+        "FusionStep",
+        "FusionLimit",
+        "DriverShift",
+        "ShiftProduct",
+        "NormPair",
+        "PrefixTurn",
+        "StoppedNoise",
+        "PrefixError",
+        "PrefixNoise",
+        "PrefixPair",
+        "PairTest",
+        "PairIdentification",
+        "DyadicSpan",
+        "RotationTests",
+        "ActionMultiplication",
+        "RotationComposition",
+        "RotationChain",
+        "RotationImage",
+        "RelativeRotation",
+        "RotationAction",
+        "ActionLaw",
+        "BrownianAction",
+        "GeneratedImage",
+        "RotationStable",
+        "UnionAction",
+        "ClosureAction",
+        "FiltrationAction",
+        "AllTimes",
+        "GlobalAction",
+        "IdentityBlocks",
+        "IdentityNoise",
+        "OrbitGeneration",
+        "ChannelImage",
+        "ChannelPullback",
+        "OrbitCovariance",
+        "RotatedProduct",
+        "RegularCrossed",
+        "BrownianCrossed"
+      ],
+      "source": [
+        [
+          808,
+          850
+        ]
+      ],
+      "formula": "",
+      "endpoints": [
+        "RotatedLaw.law",
+        "GlobalAction.cocycle",
+        "GlobalAction.shifted",
+        "GlobalAction.trace",
+        "GlobalAction.invariant",
+        "BrownianCrossed.embedding",
+        "OrbitCovariance.action",
+        "OrbitCovariance.copy",
+        "OrbitCovariance.orthogonal",
+        "OrbitCovariance.injective",
+        "ChannelPullback.trace",
+        "RotatedProduct.identification"
+      ],
+      "anchors": {
+        "lem:unitary": "3.2"
+      }
+    },
+    {
+      "id": "3.3",
+      "section": "3",
+      "ref": "Lemma 3.3",
+      "pages": "11",
+      "title": "The Jones projection estimate",
+      "claim": "Distance squared to an invariant subalgebra is symmetric and satisfies the same weighted estimate as a squared displacement.",
+      "proved": "Inclusion.jones proves symmetry and the weighted distance bound for every unitary family satisfying the multiplication identity in the concrete tracial representation. Lean constructs the expectation by weak compactness and separation, then realizes the cyclic kernel from the expected Gram matrix. BrownianJones.estimate specializes the estimate to the constructed action for any invariant subalgebra of the time stage closed under bounded L² limits. This uses the verified action and cocycle of Lemma 3.2 independently of its crossed-product conclusions.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "Transfer.to_jones",
+        "Transfer.mass_summable",
+        "Jones",
+        "OrderTransfer",
+        "GramTrace",
+        "PositiveKernel",
+        "CPGram",
+        "ExpectationGram",
+        "DistanceTest.estimate",
+        "TraceDistance",
+        "JonesDistance",
+        "WeakOperators",
+        "TraceProjection",
+        "Inclusion",
+        "BrownianJones"
+      ],
+      "source": [
+        [
+          862,
+          893
+        ]
+      ],
+      "formula": "½ ‖ρ(g)e − e‖² = dist₂(V_g(t), D)²",
+      "endpoints": [
+        "BrownianJones.estimate"
+      ],
+      "anchors": {
+        "lem:jones": "3.3",
+        "eq:jones": "3.3"
+      }
+    },
+    {
+      "id": "3.4",
+      "section": "3",
+      "ref": "Lemma 3.4",
+      "pages": "4, 11–12",
+      "title": "Recovery of the filtration",
+      "claim": "The universal inequality forces equality of the original and rotated filtrations.",
+      "proved": "MildIdentity.filtration proves ℬₜ = 𝒲ₜ for the constructed processes from the real regular cocycles and universal Laplacian inequality, with a symmetric finite generating set. MildIdentity.mild proves convergence of the rotated sums by controlling finite changes of coordinates and choosing a diagonal sequence using the uniform L² tail estimate. The recovery argument uses the verified action and Brownian laws of Lemma 3.2, the distance estimate, free future projection, and Gronwall. No crossed-product identification is needed.",
+      "todo": "",
+      "deps": [
+        "3.3"
+      ],
+      "modules": [
+        "Splitting",
+        "Regular.inverse_and_distance",
+        "Recovery",
+        "Aggregate",
+        "Filtration",
+        "InverseRotation",
+        "StepIsometry",
+        "BrownianRecovery",
+        "FreeProjection",
+        "FutureProjection",
+        "IncrementLaw",
+        "LossContinuity",
+        "ProjectedLimit",
+        "StochasticRecovery",
+        "FiltrationDistance",
+        "QuotientDistance",
+        "ActionQuotient",
+        "BrownianQuotient",
+        "LocalRecovery",
+        "LocalMild",
+        "TimeFuture",
+        "GridFuture",
+        "FutureLaw",
+        "TraceBall",
+        "MildRecovery",
+        "MildDamping",
+        "MildOrthogonal",
+        "MildSum",
+        "MildBound",
+        "MildLimit",
+        "MildEndpoint",
+        "MildProduct",
+        "MartingaleSum",
+        "DriverCentered",
+        "MildPath",
+        "WeightedRotation",
+        "FiniteChange",
+        "IntegralTail",
+        "MildDiagonal",
+        "MildWeights",
+        "MildDriver",
+        "MildMotion",
+        "MildIdentity"
+      ],
+      "source": [
+        [
+          323,
+          329
+        ],
+        [
+          894,
+          943
+        ]
+      ],
+      "formula": "ℬₜ = 𝒲ₜ",
+      "endpoints": [
+        "MildIdentity.mild",
+        "MildIdentity.membership",
+        "MildIdentity.filtration"
+      ],
+      "anchors": {
+        "lem:ident": "3.4",
+        "eq:projected": "3.4",
+        "eq:split": "3.5",
+        "eq:recover": "1.2"
+      }
+    },
+    {
+      "id": "3.5",
+      "section": "3",
+      "ref": "Remark 3.5",
+      "pages": "12–13",
+      "title": "Explosion and the distance to the rotated algebra",
+      "claim": "The explosion probability equals the squared distance from Vg(t) to the rotated algebra. This interpretation is independent of the proof of Theorem 3.1.",
+      "proved": "Marked splits preserve the ordered product and increase length by one. The cocycle rows give the total rate. Deleting identities intertwines the full and suppressed generators on bounded tests. The first-jump law and no-jump atom sum to one, even at zero rate. Conditioning on the first split defines unique measurable finite-count masses by convolution of the two descendant laws. Their sum is at most one. The resulting count distribution assigns the remaining mass to infinity. The scalar trace square is the zero-split probability. Simple Wigner integrals are orthogonal by degree and by position of the latest increment, even across different partitions. Each positive degree is spanned by its position subspaces. Parseval holds for the closures by position and by degree. Given equality of the degree masses with the count law, the explosion probability is the squared distance to the closed span of simple Wigner integrals. For self-adjoint increments satisfying the covariance and Brownian norm bound, dyadic cancellation gives equality of the closed spans of simple integrals and Brownian polynomials. The rotated process satisfies these hypotheses by moment comparison. The closed chaos span is its past in tracial L². Projection to a fixed degree stabilizes once the input is adapted. The projected Itô isometry holds for every position, first on finite step sums and then in the limit under continuity and a summable bound. Equivariance identifies the right coefficient. Summing over positions gives the split recursion and hence the count probability in every degree. The atom at infinity equals the squared distance, independently of the universal inequality. Zero explosion probability is equivalent to membership in the rotated algebra.",
+      "todo": "",
+      "deps": [
+        "3.2"
+      ],
+      "modules": [
+        "JumpRates",
+        "SuppressedJumps",
+        "HoldingLaw",
+        "FirstSplit",
+        "SplitCounts",
+        "SplitDistribution",
+        "ScalarChaos",
+        "ChaosInterval",
+        "ChaosWord",
+        "ChaosPosition",
+        "LayerParseval",
+        "ChaosParseval",
+        "ChaosDefect",
+        "ChaosBisection",
+        "ChaosDiagonal",
+        "ChaosContraction",
+        "ChaosMultiply",
+        "ChaosDensity",
+        "RotatedBounds",
+        "ChaosPast",
+        "ChaosExpectation",
+        "RotatedChaos",
+        "ChaosTruncate",
+        "ChaosCovariance",
+        "ChaosApprox",
+        "ChaosPiece",
+        "ChaosStep",
+        "ChaosIntegral",
+        "ChaosShift",
+        "ChaosInvariant",
+        "ChaosCoefficient",
+        "ChaosDensitySum",
+        "ChaosConvolution",
+        "ChaosRecursion",
+        "Explosion"
+      ],
+      "source": [
+        [
+          977,
+          1007
+        ]
+      ],
+      "formula": "ℙ_g(Jₜ = ∞) = dist₂(V_g(t), ℬₜ)²",
+      "endpoints": [
+        "Explosion.recursion",
+        "Explosion.count",
+        "Explosion.distance",
+        "Explosion.recovery"
+      ],
+      "anchors": {
+        "eq:survive": "3.6"
+      }
+    },
+    {
+      "id": "4.1",
+      "section": "4",
+      "ref": "Proposition 4.1",
+      "pages": "13–15",
+      "title": "The microstates packing estimate",
+      "claim": "For a self-adjoint tuple in an embeddable tracial algebra, a law-preserving perturbation with quadratic remainder gives a lower bound by the rank of its semicircular first variation.",
+      "proved": "Proposition41.packing obtains microstates from the trace-preserving embedding, transports the closed row span onto the generated bimodule, and proves the support trace equals its dimension and is at most δ₀. Spatial matrices use strong closure in the product-trace representation. δ₀ uses Jung’s fixed-cutoff packing definition. The equivalence with the entropy-volume definition is outside this convention.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "Clouds",
+        "Packing",
+        "AsymptoticPacking",
+        "MatrixTuple",
+        "MicrostateProfile",
+        "SmallBall",
+        "GaussianPacking",
+        "SingularDirections",
+        "UniformLift",
+        "PackingReduction",
+        "RankStability",
+        "SpectralTransfer",
+        "ComplexTrace",
+        "MatrixAction",
+        "PolynomialAction",
+        "GramAction",
+        "HilbertSchmidt",
+        "MomentSpace",
+        "PolynomialPacking",
+        "RowTest",
+        "RowDimension",
+        "RowPacking",
+        "AlgebraAction",
+        "NoiseCovariance",
+        "RealPolynomial",
+        "FreeRowPacking",
+        "TracialAction",
+        "PolynomialRows",
+        "GNSPacking",
+        "ComplexRows",
+        "RightAction",
+        "RowOrbit",
+        "BimodulePacking",
+        "RowApproximation",
+        "QuadraticVariation",
+        "JointTrace",
+        "JointLift",
+        "VariationPacking",
+        "PolynomialModel",
+        "BoundedModel",
+        "TraceClip",
+        "PolynomialClip",
+        "ClippedModel",
+        "WordContinuity",
+        "FiniteTolerance",
+        "ApproxLift",
+        "GeneratedPacking",
+        "GeneratedCore",
+        "LawNorm",
+        "VonNeumannPacking",
+        "GUE",
+        "HighProbability",
+        "JointProbability",
+        "GUEPacking",
+        "OperatorNet",
+        "GaussianTail",
+        "MatrixCoefficient",
+        "GUENorm",
+        "SecondMoment",
+        "TraceProducts",
+        "ProductPacking",
+        "AllMoments",
+        "TraceIntegrability",
+        "TraceRecursion",
+        "TraceLimit",
+        "RecursiveProducts",
+        "CyclicRecursion",
+        "RecursionPacking",
+        "SteinMoments",
+        "GaussianRefresh",
+        "SteinPolynomial",
+        "GaussianStein",
+        "EntryDerivative",
+        "GaussianEntry",
+        "WordDerivative",
+        "TraceDerivative",
+        "TraceContraction",
+        "SplitJoin",
+        "GaussianRule",
+        "SemicircularPacking",
+        "WickChain",
+        "WickExpansion",
+        "WickRule",
+        "WickPacking",
+        "GramEquivalence",
+        "CoarseGram",
+        "CoarseIsometry",
+        "CoarseAction",
+        "CoarseRank",
+        "CoarseSupport",
+        "CoarsePacking",
+        "Jung",
+        "JungPacking",
+        "QuotientLift",
+        "MatrixTower",
+        "UltraModels",
+        "SpatialRows",
+        "Proposition41"
+      ],
+      "source": [
+        [
+          1010,
+          1038
+        ],
+        [
+          1040,
+          1161
+        ]
+      ],
+      "formula": "δ₀(X) ≥ rank_B T",
+      "endpoints": [
+        "Proposition41.packing",
+        "Jung.deltaZero_eq",
+        "UltraModels.of_embedding",
+        "SpatialRows.right_matrix",
+        "CoarseRank.transport",
+        "CoarseSupport.rank_eq"
+      ],
+      "anchors": {
+        "prop:packing": "4.1",
+        "eq:packing": "4.1",
+        "sec:pack": "4"
+      }
+    },
+    {
+      "id": "finite",
+      "section": "4",
+      "ref": "Subsection 4.3 · cases (1) and (2)",
+      "pages": "16",
+      "title": "Two criteria for a finite relator test",
+      "claim": "Each of the rational relation module and discrete kernel dimension hypotheses gives a finite set of relators determining all regular cocycles.",
+      "proved": "In case (1), finite generation means that the translates of finitely many vectors span the rationalized abelianization. Tensor induction replaces these vectors by actual relator images. In case (2), the signed Fox rows are realized over ℤG. Strict trace increase on nested kernels lets us minimize the scaled dimension over finite subsystems.",
+      "deps": [
+        "columns",
+        "fox"
+      ],
+      "modules": [
+        "FiniteRelations",
+        "DiscreteDimension",
+        "IntegralRows",
+        "RelationModule",
+        "RationalTest",
+        "FiniteTest.of_presentation",
+        "FiniteTest.of_rational",
+        "FiniteTest.of_discrete",
+        "FiniteTest.matrix_kernel"
+      ],
+      "endpoints": [
+        "RationalTest.finite_relators",
+        "IntegralRows.finite_relators",
+        "FiniteTest.of_rational",
+        "FiniteTest.of_discrete",
+        "FiniteTest.matrix_kernel"
+      ],
+      "source": [
+        [
+          1210,
+          1238
+        ]
+      ],
+      "formula": "",
+      "todo": "",
+      "anchors": {
+        "sec:extensions": "4.3"
+      }
+    },
+    {
+      "id": "4.3",
+      "section": "4",
+      "ref": "Subsection 4.3 · application",
+      "pages": "16",
+      "title": "Weakening finite presentation",
+      "claim": "A finite test for regular cocycles can replace finite presentation in the applicable dimension statements.",
+      "proved": "KernelInequality.cocycles supplies the full-rank cocycles and the maximal operator inequality under the weaker finite test. The selected words need not present the group. FinitePacking.lower uses the test in the lower bound. FiniteDimensionFormula.equality combines it with the entropy upper bound for the same test. The rational and discrete cases follow without logarithmic integrability.",
+      "todo": "",
+      "deps": [
+        "finite",
+        "2.8",
+        "3.4",
+        "4.1"
+      ],
+      "modules": [
+        "FiniteTest.of_matrix_estimates",
+        "UniversalVector.cocycles",
+        "KernelInequality.cocycles",
+        "FinitePacking",
+        "FiniteDimensionFormula"
+      ],
+      "source": [
+        [
+          1210,
+          1238
+        ]
+      ],
+      "formula": "",
+      "endpoints": [
+        "FiniteDimensionFormula.equality",
+        "FiniteDimensionFormula.rational",
+        "FiniteDimensionFormula.discrete"
+      ],
+      "anchors": {
+        "sec:extensions": "4.3"
+      }
+    },
+    {
+      "id": "4.4",
+      "section": "4",
+      "ref": "Corollary 4.4",
+      "pages": "16",
+      "title": "The determinant-conjecture version",
+      "claim": "For infinite finitely generated G with a finite relator criterion, embeddability and the determinant conjecture, β₁⁽²⁾ vanishes exactly when L(G) is strongly 1-bounded.",
+      "proved": "FiniteCriterion.criterion proves the equivalence with finite orbital packing. FiniteCriterion.generators gives the ordinary packing bound for every finite self-adjoint generating tuple. DeterminantCriterion.of_embedding derives both from an embedding and the finite cocycle test. The only determinant input is logarithmic integrability on the positive spectrum of integral matrices, a weaker assumption than the determinant conjecture.",
+      "todo": "",
+      "deps": [
+        "4.3"
+      ],
+      "modules": [
+        "FiniteCriterion",
+        "DeterminantCriterion"
+      ],
+      "source": [
+        [
+          1239,
+          1260
+        ]
+      ],
+      "formula": "",
+      "endpoints": [
+        "FiniteCriterion.criterion",
+        "FiniteCriterion.generators",
+        "DeterminantCriterion.of_embedding"
+      ],
+      "anchors": {
+        "cor:det": "4.4"
+      }
+    },
+    {
+      "id": "Bprime",
+      "section": "5",
+      "ref": "Theorem B′ · core of Theorem 5.1",
+      "title": "Two groups with the same factor and vanishing first Betti number",
+      "claim": "Countable ICC groups Λ and Γ are LEF and sofic. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.",
+      "todo": "",
+      "deps": [
+        "5.2",
+        "5.3",
+        "5.4",
+        "lef"
+      ],
+      "modules": [
+        "LimitStages",
+        "Examples",
+        "ExampleLimits",
+        "FactorICC",
+        "Prime",
+        "Vanishing",
+        "Presentation",
+        "LimitLift",
+        "UnboundedFinite",
+        "DirectPrime"
+      ],
+      "proved": "DirectPrime.pair proves B′ with no external hypothesis. Both limits are countable, ICC, LEF and sofic, have factor L(ℱ₂), and have vanishing first L²-Betti number. The quotient limit is finitely generated. If finitely presented, it would embed in a stage, impossible since its finite subgroups have unbounded order. The injection limit has a strict exhaustion by finitely generated virtually free groups. DirectPrime.numerical uses the finite-restriction definition of the Betti number.",
+      "endpoints": [
+        "DirectPrime.pair",
+        "DirectPrime.numerical"
+      ],
+      "formula": "",
+      "pages": "1, 16–17",
+      "source": [
+        [
+          112,
+          124
+        ],
+        [
+          1262,
+          1275
+        ],
+        [
+          1331,
+          1348
+        ]
+      ],
+      "anchors": {}
+    },
+    {
+      "id": "B",
+      "section": "5",
+      "ref": "Theorem B · Theorem 5.1",
+      "title": "Two groups with the same free group factor",
+      "claim": "Countable ICC groups Λ and Γ are LEF, sofic and non-treeable. Both have vanishing first L²-Betti number and group factor L(ℱ₂). Λ is finitely generated but not finitely presented. Γ is a strictly increasing union of finitely generated virtually free groups.",
+      "todo": "Apply the trace bound to translated constraints with different activation events. Count one constraint per exceptional path to obtain a regular cocycle. Then use sparse vertex marks for amenability.",
+      "deps": [
+        "Bprime"
+      ],
+      "modules": [
+        "Treeability",
+        "FreeCones",
+        "InvariantMean",
+        "MeanPair",
+        "MeanUnitary",
+        "MeanMask",
+        "MeanTransfer",
+        "TreeablePair",
+        "TreeSlope",
+        "TreeAverage",
+        "TreeWalk",
+        "ColumnTrace",
+        "ColumnBudget",
+        "ColumnLimit",
+        "MeanLimit"
+      ],
+      "proved": "TreeablePair.conditional upgrades the unconditional theorem B′. Lean derives nonamenability from the tracial factor identification and the free group paradoxical decomposition. The only explicit input is the treeability criterion. For a contractive walk with deterministic steps on branches and symmetric steps along a two-sided chain, Cesàro averages of every bounded function become independent of the starting vertex on each connected component. For covariant rectangular fields, the expected trace of the closed range is bounded by the sum of the individual column activation probabilities. Fatou and convergence of increasing projections extend finite trace budgets to countable families. MeanLimit constructs an invariant mean from asymptotically invariant averages.",
+      "endpoints": [],
+      "formula": "",
+      "pages": "1, 16–17",
+      "source": [
+        [
+          112,
+          124
+        ],
+        [
+          1262,
+          1275
+        ],
+        [
+          1331,
+          1348
+        ]
+      ],
+      "anchors": {
+        "thm:counter": "B",
+        "thm:examples": "5.1",
+        "sec:examples": "5"
+      }
+    },
+    {
+      "id": "5.2",
+      "section": "5",
+      "ref": "Lemma 5.2",
+      "title": "Connecting maps",
+      "claim": "The virtually free stages Gₙ have factor L(ℱ₂). On every finite subset of the group algebra a trace-preserving isomorphism can be approximated in L² by the linear extension of a connecting map of either type extending the prescribed inclusion of Aₙ.",
+      "todo": "",
+      "deps": [
+        "5.9",
+        "5.10"
+      ],
+      "modules": [
+        "StagePairs",
+        "StageInclusion",
+        "StageCosets",
+        "StageModel",
+        "StageFinite",
+        "CosetEmbedding",
+        "StageBridge",
+        "StageGeneration",
+        "InjectiveStep",
+        "SurjectiveStep",
+        "Transvection",
+        "LocalTriple",
+        "LocalInclusion",
+        "ConnectingMaps",
+        "StageTests",
+        "FreeICC",
+        "StageICC",
+        "StageFactor",
+        "StepTransfer",
+        "StepComparison",
+        "StageUnion",
+        "StagePushout",
+        "CommonStage",
+        "FreshStage",
+        "StageBase",
+        "StageProduct",
+        "JointStage",
+        "StageTwist",
+        "NextAmalgam",
+        "CommonAmalgam",
+        "PingLabels",
+        "PingAction",
+        "AmalgamColor",
+        "AmalgamForm",
+        "AmalgamCenter",
+        "AmalgamTrace",
+        "AmalgamTotal",
+        "CosetFibres",
+        "SubgroupCopy",
+        "CopyDensity",
+        "AmalgamMove",
+        "AmalgamIso",
+        "ProductCopy",
+        "ProductTotal",
+        "ProductIso",
+        "PairAmalgam",
+        "PairIso",
+        "StageDiagram",
+        "StageLift",
+        "StageWords",
+        "StageTail",
+        "StageEstimates",
+        "StageApprox",
+        "StageReduction",
+        "ConnectingResult",
+        "RelativeStage",
+        "AbsoluteStage",
+        "AttachFree",
+        "StageAttachment",
+        "CenteredProduct",
+        "TracialDiagram",
+        "StageFactors",
+        "CharacterBlocks",
+        "DirectSlice",
+        "DirectSumFormula",
+        "BlockAssembly",
+        "BlockTrace",
+        "AbelianProduct",
+        "StageSplit",
+        "CharacterCorner",
+        "CornerWord",
+        "CornerFamily",
+        "StageCorners",
+        "CornerPath",
+        "PathReduction",
+        "PathCompression",
+        "PathFreeness",
+        "SummandFree",
+        "MomentClosure",
+        "ClosedSeparation",
+        "StageSeparation",
+        "CornerMarginal",
+        "TraceFromCorner",
+        "CornerUniqueness",
+        "PairedLaw",
+        "AttachmentLaw",
+        "FamilyLaw",
+        "DensePair",
+        "DenseBicommutant",
+        "DenseExtension",
+        "FamilyExtension",
+        "AttachmentModel",
+        "GroupAttachments",
+        "AttachmentReduction",
+        "ProjectionConjugacy",
+        "RotateSummands",
+        "MoveModel",
+        "EqualSupports",
+        "SingleCornerStage",
+        "JointCornerWord",
+        "CommonFreeness",
+        "FreeBlocks",
+        "CornerRepresentation",
+        "CombinedRepresentation",
+        "CombinedLaw",
+        "CornerGroupClosure",
+        "RowClosure",
+        "BundledCorner",
+        "BundleApplications",
+        "BoundedClosure",
+        "GroupPiece",
+        "PairedGroup",
+        "BundleComparison",
+        "BundledReduction",
+        "ScalarReference",
+        "RankGrouping",
+        "RankCoefficient",
+        "RankCore",
+        "RankMoments",
+        "RankIso",
+        "ProjectionCorner",
+        "CornerTrace",
+        "CornerShift",
+        "CornerCuts",
+        "CornerLaw",
+        "CornerJet",
+        "CornerFrame",
+        "CornerClosure",
+        "CyclicHaar",
+        "SupportedHaar",
+        "FrameLaw",
+        "FrameTransfer",
+        "RepPiece",
+        "RepMatch",
+        "FiniteHaar",
+        "RankFrame",
+        "TowerGraph",
+        "RowGraph",
+        "AttachmentGraph",
+        "GraphClosure",
+        "GraphCompletion",
+        "StageGraph",
+        "StageComplement",
+        "EntryPair",
+        "EntryCuts",
+        "EntryTransport",
+        "EntryLaw",
+        "EntryGeneration",
+        "EntryBasis",
+        "EntryBundle",
+        "CharacterBundle",
+        "RankChange",
+        "FinalStage",
+        "DoubleAttachment",
+        "FreshIso"
+      ],
+      "proved": "FreshIso.connecting proves the full connecting lemma. A normalized self-adjoint change of matrix entries compresses a generating free semicircular family to one corner. The character projections have equal trace, so in the ICC base they can all be moved to this corner. The rank isomorphism gives the second stage. For the finite base, doubling the three letters gives a second presentation with an ICC base and leaves the factor unchanged. Finite conjugacy and the shuffle then give both types of one-step approximation on finite group algebra tests.",
+      "endpoints": [
+        "FreshIso.connecting"
+      ],
+      "formula": "",
+      "pages": "16–18, 20–21",
+      "source": [
+        [
+          1277,
+          1311
+        ],
+        [
+          1419,
+          1451
+        ],
+        [
+          1610,
+          1692
+        ]
+      ],
+      "anchors": {
+        "lem:connecting": "5.2",
+        "eq:step": "5.1",
+        "eq:stages": "5.2",
+        "eq:quotient": "5.4"
+      }
+    },
+    {
+      "id": "5.3",
+      "section": "5",
+      "ref": "Lemma 5.3",
+      "title": "Passage to the limit",
+      "claim": "Recursive choices of finite tests and tolerances give L(Λ) ≅ L(Γ) ≅ L(ℱ₂).",
+      "todo": "",
+      "deps": [
+        "5.2"
+      ],
+      "modules": [
+        "Intertwining",
+        "TestSchedule",
+        "TestPropagation",
+        "GeneratorLimit",
+        "RingLimit",
+        "UnitaryLimit",
+        "TraceUnitary",
+        "TracialLimit",
+        "RegularBasis",
+        "RegularExtension",
+        "StageChain",
+        "LimitIsomorphism",
+        "RecursiveLimit",
+        "CanonicalTrace",
+        "StageDensity",
+        "StageIdentification",
+        "ChooseSystem",
+        "Passage",
+        "ConnectingLimits"
+      ],
+      "proved": "ConnectingLimits applies the checked one-step estimates to the two recursive systems. The resulting limit isomorphisms preserve the canonical traces. The Hilbert basis of limits of group elements intertwines the regular actions, identifying both group factors with L(ℱ₂).",
+      "endpoints": [
+        "ConnectingLimits.tracial",
+        "ConnectingLimits.both"
+      ],
+      "formula": "",
+      "pages": "17–18",
+      "source": [
+        [
+          1313,
+          1320
+        ],
+        [
+          1384,
+          1417
+        ]
+      ],
+      "anchors": {
+        "lem:intertwine": "5.3"
+      }
+    },
+    {
+      "id": "5.4",
+      "section": "5",
+      "ref": "Lemma 5.4",
+      "title": "Cohomology of the limits",
+      "claim": "Both limits have vanishing first L²-Betti number for every choice of the indicated connecting maps.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "StageCocycle",
+        "FixedAverage",
+        "StageCoordinates",
+        "StageRank",
+        "FiniteRestriction",
+        "RestrictionRank",
+        "RestrictionBoundary",
+        "RestrictionClosure",
+        "StageImage",
+        "LimitCohomology",
+        "RestrictionBetti",
+        "BettiAgreement",
+        "LimitBetti"
+      ],
+      "proved": "Averaging on Aₙ gives an explicit primitive. The six residual values are Dₙ-fixed and together with the primitive determine the restriction. The projection onto the seven coordinates has trace 1 + 6·2⁻ⁿ. The same upper bound holds for the rank of every bounded equivariant restriction map into these coordinates. Evaluation on any finite tuple in the stage image factors through seven coordinates by a bounded equivariant map. The closed space of restrictions has trace at most 1 + 6·2⁻ⁿ. Each Aₙ embeds in the limit. Every fixed finite tuple lies in all sufficiently late stage images. If the tuple generates an infinite subgroup, its closed coboundaries have trace one and exhaust the closed space of restrictions by faithfulness. For finite subgroups averaging suffices. Lean proves uniform approximation by coboundaries on every finite set for all systems agreeing on Aₙ. The numerical dimension is the supremum over finite tuples of the dimension of closed cocycle restrictions modulo closed coboundaries. Lean proves vanishing equivalent to uniform approximation on finite sets, proves agreement with the generating tuple definition for finitely generated groups, and obtains zero for both limits.",
+      "endpoints": [
+        "LimitCohomology.vanishes",
+        "RestrictionBetti.vanishing",
+        "BettiAgreement.agrees",
+        "LimitBetti.zero"
+      ],
+      "formula": "",
+      "pages": "17",
+      "source": [
+        [
+          1323,
+          1329
+        ],
+        [
+          1352,
+          1382
+        ]
+      ],
+      "anchors": {
+        "lem:limitcohom": "5.4"
+      }
+    },
+    {
+      "id": "lef",
+      "section": "5",
+      "ref": "Theorem 5.1 · LEF step",
+      "title": "Local embeddings into finite groups",
+      "claim": "Every sequential direct limit of residually finite groups is locally embeddable into finite groups. Every LEF group is sofic. Both stage systems therefore have LEF and sofic limits.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "LocalModels",
+        "LimitModels",
+        "Sofic",
+        "Residual"
+      ],
+      "proved": "Lift the finite multiplication table to a common stage, move forward until all required products agree, then separate the distinct entries in a finite quotient. The finite quotient acts by left translation. The resulting permutations have zero multiplication errors and zero coincidences for distinct test elements. A finite path in the free group extends to permutations separating the given word from the identity. Multiplying subgroup indices transfers residual finiteness to virtually free groups. Residual.limits requires no assumption on the stage maps beyond the directed system laws.",
+      "endpoints": [
+        "LimitModels.lef",
+        "Sofic.of_lef",
+        "Residual.limits"
+      ],
+      "formula": "",
+      "pages": "17",
+      "source": [
+        [
+          1339,
+          1347
+        ]
+      ],
+      "anchors": {}
+    },
+    {
+      "id": "5.9",
+      "section": "5",
+      "ref": "Lemma 5.9",
+      "title": "Approximation over a finite-dimensional algebra",
+      "claim": "For copies P and Q of L(ℱ∞) containing B with the same trace, the inclusion Q → P ∗_B Q is a pointwise L² limit of trace-preserving isomorphisms fixing B.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "FreeShuffle",
+        "ShuffleLimit",
+        "ShuffleDiagram",
+        "ShuffleDensity",
+        "ShuffleExtension",
+        "ShuffleApprox",
+        "ICCAverage",
+        "TraceDetect",
+        "CornerAverage",
+        "MaxGraph",
+        "GraphExtension",
+        "MaxIntertwiner",
+        "ResidualCorners",
+        "FiniteConjugacy",
+        "ShufflePointwise",
+        "ScalarDiagram",
+        "ScalarSeparation",
+        "ScalarAttachment",
+        "CyclicRoot",
+        "CyclicSlices",
+        "RegularSlices",
+        "FiniteUnits",
+        "FinitePermutation",
+        "FiniteInside",
+        "FiniteAlignment",
+        "CountableInside",
+        "DoubleFree",
+        "FreePair",
+        "FreePartner",
+        "GeneratorDensity",
+        "ScalarGeneration",
+        "FreeBasis",
+        "BasisComparison",
+        "BasisShuffle",
+        "ImageBasis",
+        "AmalgamRuns",
+        "TwoBases",
+        "AmalgamShuffle",
+        "BasisFromCopy",
+        "FiniteTraceBasis",
+        "BasisAverage",
+        "BaseConjugacy",
+        "TraceOnto",
+        "BasisTransport",
+        "RelativeApproximation",
+        "Repack",
+        "CutJet",
+        "CutRouting",
+        "CutCovariance",
+        "JetLinear",
+        "JetNormal",
+        "JetAction",
+        "JetFree",
+        "JetSupport",
+        "JetUnion",
+        "JetRepack",
+        "JetWick",
+        "CornerWick",
+        "CornerAction",
+        "AbelianShift",
+        "HigherWick",
+        "WickWords",
+        "WickCuts",
+        "WickFree",
+        "WickSpan",
+        "WickOutput",
+        "AbelianWick",
+        "WickMoments",
+        "SemicirclePhase",
+        "WickNorm",
+        "WickCalculus",
+        "WickHaar",
+        "WickRecover",
+        "WickGeneration",
+        "WickJoint",
+        "WickBasis",
+        "AbelianBasis",
+        "WickLimit",
+        "CircleApprox",
+        "CircleProduct",
+        "CircleCauchy",
+        "CircleModel",
+        "CirclePolynomial",
+        "SampleGenerator",
+        "UniformCircle",
+        "CyclicFamily",
+        "CountableWick",
+        "SplitWick",
+        "FirstCoordinate",
+        "WeightedArcs",
+        "ArcProjection",
+        "ArcSample",
+        "ArcWick",
+        "ArcRecovery",
+        "DiagonalMap",
+        "AbelianModel",
+        "FiniteGelfand",
+        "AbelianApproximation",
+        "EdgeShift",
+        "EdgeCuts",
+        "EdgeLaw",
+        "EdgeFamily",
+        "EdgeWick",
+        "EdgeMoments",
+        "EdgeTrace",
+        "EdgeBound",
+        "EdgeCalculus",
+        "EdgeFold",
+        "EdgeInterval",
+        "EdgeRecovery",
+        "EdgeFoldLaw",
+        "SignApprox",
+        "SignLimit",
+        "SignPolar",
+        "EdgeUnit",
+        "MinimalAction",
+        "MinimalLaw",
+        "MinimalShift",
+        "FreshWords",
+        "FreshPair",
+        "MatrixFrame",
+        "MatrixEdge",
+        "MatrixRow",
+        "MatrixPersistence",
+        "MatrixAssembly",
+        "WeightedBlocks",
+        "FiniteMasa",
+        "FiniteDiagonal",
+        "CornerLink",
+        "MatrixData",
+        "BlockEntry",
+        "BlockMap",
+        "FiniteApproximation"
+      ],
+      "proved": "FiniteApproximation.pointwise proves Lemma 5.9 for any common finite-dimensional tracial algebra. FiniteApproximation.model provides the generating free complement. The hypotheses on the target specify the tracial von Neumann amalgamated free product by joint generation, freeness over the base, and completeness of its bounded trace GNS realization. Explicit reindexing of two countable free bases fixes any prescribed initial segment. The corresponding free group isomorphisms eventually agree on every word. With the trace-preserving extensions, density of the polynomial algebra gives simultaneous approximation on finite sets. For group amalgams with specified relative free complements, the shuffle extends to a tracial isomorphism fixing the base and approximating the inclusion on any prescribed finite set of group-ring tests. In an ICC group factor the finite subgroup representations admit a nonzero intertwiner between commuting corners with matching characters and nonzero common trace. FiniteConjugacy.conjugate proves unitary conjugacy for finite group representations of equal character in an ICC group factor. ShufflePointwise.pointwise gives a sequence of base-fixing tracial isomorphisms converging in L² on the entire algebra to the canonical inclusion for countable ICC group amalgams with abstract tracial identifications of both sides with L(B ∗ ℱ∞). ScalarDiagram.reference verifies the scalar free product decomposition of the reference group factor. Mixed centered moments extend to the ambient L² closures of both sets by separate trace duality. ScalarSeparation.reference realizes the reference factor for any finite group in the same corner framework as the stages, with a single projection of weight one. The shared compression and closure proofs are counted once under Lemma 5.2. The joint law comparison under 5.2 includes a one-element family with unit projection, so it also applies to ordinary free products. ScalarAttachment.reference and FamilyExtension.unique apply the shared normal extension theorem to the scalar reference model. The shared extension theorem is counted under Lemma 5.2. BundleApplications.reference checks the same combination theorem for the scalar reference with unit support. The proof is counted under 5.2. BundleComparison.compare now handles uniqueness directly from the group generators at unit support. FiniteInside.free constructs trace-preserving embeddings of L(B) for every finite group B into any nonabelian free group factor. FiniteAlignment.align proves unitary conjugacy for arbitrary embeddings with the same trace into an ICC group factor. FreePartner.rankTwo and countableRank give a freely independent copy of L(ℱ∞) for every prescribed trace-preserving copy of a finite group algebra in either factor. ScalarGeneration.identify proves the desired comparison if the joint algebra approximates the ambient generators. AmalgamShuffle.pointwise proves the full approximation step over any tracial base once generating free complements are given, using scalar vanishing on alternating products centered over the base and normal tracial realizations. It fixes the base pointwise and gives one sequence converging on every element. BasisFromCopy.present obtains the group presentation from a generating free copy. BaseConjugacy.conjugate proves unitary conjugacy of equal-trace embeddings of arbitrary finite-dimensional tracial algebras in ICC group factors by averaging over a trace-orthonormal basis. BasisTransport.factor and RelativeApproximation.pointwise reduce the two choices of complements to one model for the given base and trace. TraceOnto.transport supplies the trace GNS identification of Q. Repack.generates recovers the original generators after shifting diagonal blocks. CutCovariance.recombine proves the scalar Schwinger–Dyson equations for the new family from the block equations for the initial variable and scalar equations for the rest. JetUnion.combine extends local integration by parts through free independence. JetRepack.equations applies the extension to the diagonal and scalar variables with the Section 3 definition of freeness. AbelianShift.repack proves the scalar trace equations, self-adjointness and recovery over an abelian base from ordinary semicircular moments and freeness, with variance equal to the trace of each diagonal block. WickOutput.free derives algebraic freeness from the scalar Schwinger–Dyson identity. AbelianWick.complement produces a free standard semicircular family with the same generated star algebra over the base under the abelian input moment and independence hypotheses. WickMoments identifies Wick and Fock moments. WickNorm and WickCalculus give the trace-preserving circle calculus. WickHaar.haar and WickGeneration.generates turn each standard semicircular variable into a Haar unitary and recover the variable in the L² closure of its powers. WickBasis.exists_group converts a generating countable semicircular complement over any base into a free group complement. AbelianBasis.complement combines this with block rearrangement under the abelian input assumptions, reusing the reduced free group words from 5.2. UniformCircle.convert_generator replaces any Haar generator by a standard semicircular variable with precisely the same tracial closure, using bounded measurable circle calculus and completeness. CountableWick.family realizes a generating free semicircular family in L(ℱ∞). FirstCoordinate.complement reduces the finite abelian case to a weighted partition and a corner variable recovering the first Haar unitary. AbelianApproximation.pointwise proves the assertion for every finite-dimensional commutative base with faithful trace. Weighted circle intervals give projections with the prescribed traces. Scaled quantiles satisfy the corner Wick identities and recover the original generator. Gelfand duality removes the diagonalization hypothesis. EdgeFamily.split separates one off-diagonal pair from a family satisfying the scalar Schwinger–Dyson equations. The shifted semicircular family is free from the enlarged base, with joint generation unchanged. EdgeCalculus.normalized proves the standard semicircular law of the normalized off-diagonal operator against each of the two equal-weight corner traces. EdgeBound.bound and EdgeCalculus.circleTrace extend the computation to continuous functions. EdgeUnit.split obtains a matrix unit v with vv*=p and v*v=q and a self-adjoint variable whose p-corner has the semicircular law. Together they recover the original normalized operator in tracial closure. MatrixRow.attach joins an isolated projection to a minimal projection of the same trace, preserving minimality of the latter and a generating free semicircular family over the enlarged algebra. MatrixAssembly.assemble and WeightedBlocks.build construct all prescribed blocks in the countably generated free group factor, with their diagonal traces, linking partial isometries and generating free semicircular family.",
+      "endpoints": [
+        "FiniteApproximation.model",
+        "FiniteApproximation.pointwise"
+      ],
+      "formula": "",
+      "pages": "18–19",
+      "source": [
+        [
+          1453,
+          1479
+        ]
+      ],
+      "anchors": {
+        "lem:finiteaap": "5.9",
+        "sec:words": "5.8"
+      }
+    },
+    {
+      "id": "5.10",
+      "section": "5",
+      "ref": "Lemma 5.10",
+      "title": "Approximation by group words",
+      "claim": "For N = L(ℱ₉ ⋊ Sym(3)), an isomorphism N → N ∗ L(ℱ₃) fixing L(Sym(3)) can approximately fix the three original letters while taking three words in the free subgroup near the new generators.",
+      "todo": "",
+      "deps": [],
+      "modules": [
+        "CrossedCocycle",
+        "StageExtension",
+        "LocalWords",
+        "InfiniteShift",
+        "LocalDensity",
+        "FlowComparison",
+        "WordFlow",
+        "WordApproximation",
+        "ThreeSteps",
+        "WordRetraction",
+        "NormalApproximation",
+        "LocalGram",
+        "RealCocycle",
+        "WordCapture",
+        "WordSelection",
+        "CocycleDerivative",
+        "DiagonalNorm",
+        "CyclicCancellation",
+        "ConjugateNorm",
+        "WordMovement",
+        "CyclicTrace",
+        "WordReduction",
+        "CoreTrace",
+        "DerivationDescent",
+        "CocycleGraph",
+        "GraphTrace",
+        "CoreDerivation",
+        "CocycleFlow",
+        "FiniteCore",
+        "WordShear",
+        "WordAssembly",
+        "NielsenShear",
+        "RegularAutomorphism",
+        "FactorShear",
+        "JointFlow",
+        "DenseImplementation",
+        "SpatialFlow",
+        "CoreRange",
+        "FlowComposition",
+        "FactorStep",
+        "AmplifiedRange",
+        "LongWords",
+        "JointApproximation",
+        "WordAAP",
+        "JointAAP",
+        "DirectAAP",
+        "RingDensity",
+        "FiniteBase",
+        "RegularBase",
+        "JointBase",
+        "JointRelative",
+        "LogCore",
+        "JointLogs",
+        "CoprodHead",
+        "AlternatingTrace",
+        "CoprodFree",
+        "HaarReduction",
+        "ArgCut",
+        "ArgOperator",
+        "StrongExp",
+        "ArgLimit",
+        "ShiftRange",
+        "ArgClosed",
+        "HaarLog",
+        "WordIsomorphism",
+        "RepresentedGroup",
+        "WordEndpoint"
+      ],
+      "proved": "WordIsomorphism.simultaneous proves both estimates for arbitrary positive tolerance in the joint regular representation. WordAssembly.strip keeps the words in the free subgroup. The trace preserving isomorphism fixes the whole finite base. HaarLog.logarithm constructs the centered skew-adjoint logarithms by bounded strong limits. The proof derives relative AAP directly and does not depend on Lemma 5.9. RepresentedGroup.regularIso identifies the source with L(G_*) on every group unitary. WordEndpoint.words gives the two strict estimates for the resulting trace-preserving isomorphism to L(G_* ∗ ℱ₃), the group model of the free product.",
+      "endpoints": [
+        "WordIsomorphism.simultaneous",
+        "WordEndpoint.words"
+      ],
+      "formula": "",
+      "pages": "19–20",
+      "source": [
+        [
+          1480,
+          1608
+        ]
+      ],
+      "anchors": {
+        "lem:words": "5.10",
+        "eq:localgroup": "5.3"
+      }
+    }
+  ]
+}
